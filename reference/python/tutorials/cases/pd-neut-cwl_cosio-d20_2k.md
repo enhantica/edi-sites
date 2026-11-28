@@ -183,7 +183,7 @@ project.display.fit.results()
 edi fit: project pd-neut-cwl_cosio-d20_2k, 1438 pts fitted / 1506 loaded, 10 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                        11.38        35.86
-      1      0.024      5.97         9.88   72.5% ↓
+      1      0.023      5.97         9.88   72.5% ↓
       2      0.029      5.97         9.88   
   done · converged · 2 iters · reduced χ² 9.88 · Rwp 5.97 % · 0.03 s
 ```
@@ -218,7 +218,7 @@ project.display.fit.results()
 edi fit: project pd-neut-cwl_cosio-d20_2k, 1438 pts fitted / 1506 loaded, 26 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                         5.97         9.99
-      1      0.031      5.65         8.93   10.6% ↓
+      1      0.032      5.65         8.93   10.6% ↓
   done · converged · 1 iters · reduced χ² 8.93 · Rwp 5.65 % · 0.04 s
 ```
 
@@ -335,14 +335,14 @@ edi fit: project pd-neut-cwl_cosio-d20_2k, 1438 pts fitted / 1506 loaded, 47 fre
       1      0.201      5.51         8.62   2.8% ↓
       2      0.207      5.44         8.41   2.4% ↓
       3      0.213      5.43         8.39   0.2% ↓
-      4      0.218      5.36         8.17   2.7% ↓
+      4      0.219      5.36         8.17   2.7% ↓
       5      0.224      5.20         7.69   5.8% ↓
       6      0.230      4.91         6.85   11.0% ↓
       7      0.237      4.85         6.68   2.4% ↓
       8      0.243      4.71         6.31   5.6% ↓
       9      0.250      4.71         6.30   0.2% ↓
-     10      0.258      4.70         6.29   0.2% ↓
-     11      0.265      4.70         6.28   0.1% ↓
+     10      0.257      4.70         6.29   0.2% ↓
+     11      0.264      4.70         6.28   0.1% ↓
      12      0.272      4.70         6.27   0.1% ↓
      13      0.279      4.70         6.27   0.1% ↓
      14      0.286      4.69         6.26   0.1% ↓
