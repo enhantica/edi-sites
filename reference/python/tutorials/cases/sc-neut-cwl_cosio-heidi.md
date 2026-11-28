@@ -1,7 +1,7 @@
 Canonical page: https://easydiffraction.org/python/tutorials/cases/sc-neut-cwl_cosio-heidi/
 
 <div class="ed-tutorial-buttons" markdown>
-[:simple-googlecolab: Open in Google Colab](https://colab.research.google.com/github/enhantica/edi/blob/18b5e8a6f4157afb78cfbdc8dbca6a2062da614b/docs/user/tutorials/sc-neut-cwl_cosio-heidi.ipynb){ .md-button .ed-tutorial-button target="_blank" rel="noopener" }
+[:simple-googlecolab: Open in Google Colab](https://colab.research.google.com/github/enhantica/edi/blob/852cf784b49aa68534e98415278cd01dc187c62f/docs/user/tutorials/sc-neut-cwl_cosio-heidi.ipynb){ .md-button .ed-tutorial-button target="_blank" rel="noopener" }
 [:fa5-download: Download Notebook](https://easydiffraction.org/assets/tutorials/notebooks/sc-neut-cwl_cosio-heidi.ipynb){ .md-button .ed-tutorial-button download }
 </div>
 
@@ -265,8 +265,8 @@ project.display.fit.results()
 edi fit: project cosio_heidi, 1624 pts fitted / 1624 loaded, 46 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                          7.67         0.77
-      1      0.028       6.15         0.50   35.6% ↓
-  done · converged · 1 iters · reduced χ² 0.50 · wR(F²) 6.15 % · 0.03 s
+      1      0.032       6.15         0.50   35.6% ↓
+  done · converged · 1 iters · reduced χ² 0.50 · wR(F²) 6.15 % · 0.04 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -298,7 +298,7 @@ project.display.fit.results()
 edi fit: project cosio_heidi, 1624 pts fitted / 1624 loaded, 46 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                          6.15         0.50
-      1      0.016       6.15         0.50   
+      1      0.017       6.15         0.50   
 edi fit: project cosio_heidi, 1465 pts fitted / 1465 loaded, 1 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                         36.92        69.94
@@ -335,11 +335,11 @@ project.display.fit.results()
 edi fit: project cosio_heidi, 1624 pts fitted / 1624 loaded, 46 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                          6.15         0.50
-      1      0.021       6.15         0.50   
+      1      0.020       6.15         0.50   
 edi fit: project cosio_heidi, 1465 pts fitted / 1465 loaded, 12 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                          8.90         4.09
-      1      0.013       8.78         3.98   2.7% ↓
+      1      0.014       8.78         3.98   2.7% ↓
   done · converged · 2 iters · reduced χ² 2.17 · wR(F²) 8.28 % · 0.04 s
 ```
 
@@ -381,11 +381,11 @@ project.display.fit.results()
 edi fit: project cosio_heidi, 1624 pts fitted / 1624 loaded, 46 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                          6.15         0.50
-      1      0.026       6.15         0.50   
+      1      0.027       6.15         0.50   
 edi fit: project cosio_heidi, 1465 pts fitted / 1465 loaded, 18 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                          8.78         4.00
-      1      0.012       6.58         2.25   43.9% ↓
+      1      0.014       6.58         2.25   43.9% ↓
   done · converged · 2 iters · reduced χ² 1.33 · wR(F²) 6.49 % · 0.05 s
 ```
 
@@ -425,12 +425,12 @@ project.display.fit.results()
 edi fit: project cosio_heidi, 1624 pts fitted / 1624 loaded, 46 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                          6.15         0.50
-      1      0.026       6.15         0.50   
+      1      0.027       6.15         0.50   
 edi fit: project cosio_heidi, 1465 pts fitted / 1465 loaded, 46 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                          6.58         2.29
-      1      0.025       3.79         0.76   66.7% ↓
-  done · converged · 2 iters · reduced χ² 0.62 · wR(F²) 4.41 % · 0.06 s
+      1      0.032       3.79         0.76   66.7% ↓
+  done · converged · 2 iters · reduced χ² 0.62 · wR(F²) 4.41 % · 0.07 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -503,7 +503,7 @@ project.display.fit.results()
 edi fit: project cosio_heidi, 1624 pts fitted / 1624 loaded, 46 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                          6.15         0.50
-      1      0.029       6.15         0.50   
+      1      0.028       6.15         0.50   
 edi fit: project cosio_heidi, 1465 pts fitted / 1465 loaded, 46 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                          3.79         0.76
@@ -511,8 +511,8 @@ edi fit: project cosio_heidi, 1465 pts fitted / 1465 loaded, 46 free
 edi fit: project cosio_heidi, 1424 pts fitted / 1424 loaded, 12 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                         13.12         7.21
-      1      0.014      13.01         7.08   1.7% ↓
-  done · converged · 3 iters · reduced χ² 2.69 · wR(F²) 8.75 % · 0.08 s
+      1      0.013      13.01         7.08   1.7% ↓
+  done · converged · 3 iters · reduced χ² 2.69 · wR(F²) 8.75 % · 0.07 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -550,15 +550,15 @@ project.display.fit.results()
 edi fit: project cosio_heidi, 1624 pts fitted / 1624 loaded, 46 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                          6.15         0.50
-      1      0.026       6.15         0.50   
+      1      0.025       6.15         0.50   
 edi fit: project cosio_heidi, 1465 pts fitted / 1465 loaded, 46 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                          3.79         0.76
-      1      0.017       3.79         0.76   
+      1      0.020       3.79         0.76   
 edi fit: project cosio_heidi, 1424 pts fitted / 1424 loaded, 18 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                         13.01         7.11
-      1      0.013      11.88         5.93   16.6% ↓
+      1      0.014      11.88         5.93   16.6% ↓
   done · converged · 3 iters · reduced χ² 2.32 · wR(F²) 8.12 % · 0.07 s
 ```
 
@@ -598,15 +598,15 @@ project.display.fit.results()
 edi fit: project cosio_heidi, 1624 pts fitted / 1624 loaded, 46 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                          6.15         0.50
-      1      0.028       6.15         0.50   
+      1      0.030       6.15         0.50   
 edi fit: project cosio_heidi, 1465 pts fitted / 1465 loaded, 46 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                          3.79         0.76
-      1      0.021       3.79         0.76   
+      1      0.018       3.79         0.76   
 edi fit: project cosio_heidi, 1424 pts fitted / 1424 loaded, 46 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                         11.88         6.05
-      1      0.026      10.51         4.74   21.6% ↓
+      1      0.027      10.51         4.74   21.6% ↓
   done · converged · 3 iters · reduced χ² 1.92 · wR(F²) 7.36 % · 0.09 s
 ```
 
@@ -650,7 +650,7 @@ project.display.fit.results()
 edi fit: project cosio_heidi, 1624 pts fitted / 1624 loaded, 46 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                          6.15         0.50
-      1      0.028       6.15         0.50   
+      1      0.026       6.15         0.50   
 edi fit: project cosio_heidi, 1465 pts fitted / 1465 loaded, 46 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                          3.79         0.76
@@ -658,9 +658,9 @@ edi fit: project cosio_heidi, 1465 pts fitted / 1465 loaded, 46 free
 edi fit: project cosio_heidi, 1424 pts fitted / 1424 loaded, 50 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                         10.51         4.76
-      1      0.059       3.77         0.61   87.1% ↓
-      2      0.070       3.77         0.61   
-  done · converged · 4 iters · reduced χ² 0.62 · wR(F²) 4.18 % · 0.14 s
+      1      0.051       3.77         0.61   87.1% ↓
+      2      0.059       3.77         0.61   
+  done · converged · 4 iters · reduced χ² 0.62 · wR(F²) 4.18 % · 0.13 s
 ```
 
 <div class="ed-notebook-output" markdown="0">

@@ -10,7 +10,7 @@ Changes in published EasyDiffraction releases, newest first. The labels show whi
 - **:simple-python: cli-py**{ .ed-release-interface } Affects the CLI installed from the Python package
 - **:fa5-terminal: cli**{ .ed-release-interface } Affects the standalone CLI executable
 
-## [EasyDiffraction 26.17 (27 Nov 2026)](https://github.com/enhantica/edi/releases/tag/v26.17)
+## [v26.17 · 27 Nov 2026](https://github.com/enhantica/edi/releases/tag/v26.17)
 
 **Added**
 
@@ -30,7 +30,7 @@ Changes in published EasyDiffraction releases, newest first. The labels show whi
 
 ---
 
-## [v2026.11.31 (25 Nov)](https://github.com/enhantica/edi/releases/tag/v2026.11.31)
+## [v2026.11.31 · 25 Nov 2026](https://github.com/enhantica/edi/releases/tag/v2026.11.31)
 
 **Fixed**
 
@@ -45,7 +45,7 @@ Changes in published EasyDiffraction releases, newest first. The labels show whi
 
 ---
 
-## [v2026.11.30 (25 Nov)](https://github.com/enhantica/edi/releases/tag/v2026.11.30)
+## [v2026.11.30 · 25 Nov 2026](https://github.com/enhantica/edi/releases/tag/v2026.11.30)
 
 **Added**
 
@@ -66,7 +66,7 @@ Changes in published EasyDiffraction releases, newest first. The labels show whi
 
 ---
 
-## [v2026.11.29 (19 Nov)](https://github.com/enhantica/edi/releases/tag/v2026.11.29)
+## [v2026.11.29 · 19 Nov 2026](https://github.com/enhantica/edi/releases/tag/v2026.11.29)
 
 **Fixed**
 
@@ -76,7 +76,7 @@ Changes in published EasyDiffraction releases, newest first. The labels show whi
 
 ---
 
-## [v2026.11.28 (19 Nov)](https://github.com/enhantica/edi/releases/tag/v2026.11.28)
+## [v2026.11.28 · 19 Nov 2026](https://github.com/enhantica/edi/releases/tag/v2026.11.28)
 
 **Fixed**
 
@@ -86,7 +86,7 @@ Changes in published EasyDiffraction releases, newest first. The labels show whi
 
 ---
 
-## [v2026.11.27 (19 Nov)](https://github.com/enhantica/edi/releases/tag/v2026.11.27)
+## [v2026.11.27 · 19 Nov 2026](https://github.com/enhantica/edi/releases/tag/v2026.11.27)
 
 **Added**
 
@@ -103,7 +103,7 @@ Changes in published EasyDiffraction releases, newest first. The labels show whi
 
 ---
 
-## [v2026.11.24 (18 Nov)](https://github.com/enhantica/edi/releases/tag/v2026.11.24)
+## [v2026.11.24 · 18 Nov 2026](https://github.com/enhantica/edi/releases/tag/v2026.11.24)
 
 **Added**
 
@@ -122,7 +122,7 @@ Changes in published EasyDiffraction releases, newest first. The labels show whi
 
 ---
 
-## [v2026.11.22 (17 Nov)](https://github.com/enhantica/edi/releases/tag/v2026.11.22)
+## [v2026.11.22 · 17 Nov 2026](https://github.com/enhantica/edi/releases/tag/v2026.11.22)
 
 **Added**
 
@@ -137,7 +137,7 @@ Changes in published EasyDiffraction releases, newest first. The labels show whi
 
 ---
 
-## [v2026.11.20 (16 Nov)](https://github.com/enhantica/edi/releases/tag/v2026.11.20)
+## [v2026.11.20 · 16 Nov 2026](https://github.com/enhantica/edi/releases/tag/v2026.11.20)
 
 **Added**
 
@@ -156,7 +156,7 @@ Changes in published EasyDiffraction releases, newest first. The labels show whi
 
 ---
 
-## [v2026.11.14 (13 Nov)](https://github.com/enhantica/edi/releases/tag/v2026.11.14)
+## [v2026.11.14 · 13 Nov 2026](https://github.com/enhantica/edi/releases/tag/v2026.11.14)
 
 **Fixed**
 
@@ -166,7 +166,7 @@ Changes in published EasyDiffraction releases, newest first. The labels show whi
 
 ---
 
-## [v2026.11.13 (12 Nov)](https://github.com/enhantica/edi/releases/tag/v2026.11.13)
+## [v2026.11.13 · 12 Nov 2026](https://github.com/enhantica/edi/releases/tag/v2026.11.13)
 
 **Fixed**
 
@@ -181,7 +181,7 @@ Changes in published EasyDiffraction releases, newest first. The labels show whi
 
 ---
 
-## [v2026.11.12 (12 Nov)](https://github.com/enhantica/edi/releases/tag/v2026.11.12)
+## [v2026.11.12 · 12 Nov 2026](https://github.com/enhantica/edi/releases/tag/v2026.11.12)
 
 **Added**
 
@@ -195,7 +195,7 @@ Changes in published EasyDiffraction releases, newest first. The labels show whi
 
 ---
 
-## [v2026.11.11 (11 Nov)](https://github.com/enhantica/edi/releases/tag/v2026.11.11)
+## [v2026.11.11 · 11 Nov 2026](https://github.com/enhantica/edi/releases/tag/v2026.11.11)
 
 **Fixed**
 
@@ -205,7 +205,7 @@ Changes in published EasyDiffraction releases, newest first. The labels show whi
 
 ---
 
-## [v2026.11.10 (11 Nov)](https://github.com/enhantica/edi/releases/tag/v2026.11.10)
+## [v2026.11.10 · 11 Nov 2026](https://github.com/enhantica/edi/releases/tag/v2026.11.10)
 
 **Added**
 
@@ -215,7 +215,7 @@ Changes in published EasyDiffraction releases, newest first. The labels show whi
 
 ---
 
-## [v2026.11.9 (11 Nov)](https://github.com/enhantica/edi/releases/tag/v2026.11.9)
+## [v2026.11.9 · 11 Nov 2026](https://github.com/enhantica/edi/releases/tag/v2026.11.9)
 
 **Added**
 
@@ -225,7 +225,7 @@ Changes in published EasyDiffraction releases, newest first. The labels show whi
 
 ---
 
-## [v2026.11.8 (11 Nov)](https://github.com/enhantica/edi/releases/tag/v2026.11.8)
+## [v2026.11.8 · 11 Nov 2026](https://github.com/enhantica/edi/releases/tag/v2026.11.8)
 
 **Added**
 
@@ -235,7 +235,7 @@ Changes in published EasyDiffraction releases, newest first. The labels show whi
 
 ---
 
-## [v2026.11.0 (10 Nov)](https://github.com/enhantica/edi/releases/tag/v2026.11.0)
+## [v2026.11.0 · 10 Nov 2026](https://github.com/enhantica/edi/releases/tag/v2026.11.0)
 
 **Added**
 
