@@ -1,7 +1,7 @@
 Canonical page: https://easydiffraction.org/python/tutorials/cases/pd-neut-tof_ncaf-wish/
 
 <div class="ed-tutorial-buttons" markdown>
-[:simple-googlecolab: Open in Google Colab](https://colab.research.google.com/github/enhantica/edi/blob/852cf784b49aa68534e98415278cd01dc187c62f/docs/user/tutorials/pd-neut-tof_ncaf-wish.ipynb){ .md-button .ed-tutorial-button target="_blank" rel="noopener" }
+[:simple-googlecolab: Open in Google Colab](https://colab.research.google.com/github/enhantica/edi/blob/d1bf310ca11938ca2429fc295d4e4e472bbdf810/docs/user/tutorials/pd-neut-tof_ncaf-wish.ipynb){ .md-button .ed-tutorial-button target="_blank" rel="noopener" }
 [:fa5-download: Download Notebook](https://easydiffraction.org/assets/tutorials/notebooks/pd-neut-tof_ncaf-wish.ipynb){ .md-button .ed-tutorial-button download }
 </div>
 
@@ -430,13 +430,13 @@ project.display.fit.results()
 edi fit: joint project pd-neut-tof_ncaf-wish, 5 banks (wish_1_10, wish_2_9, wish_3_8, wish_4_7, wish_5_6), 18973 pts fitted / 20475 loaded, 15 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                        29.70       140.21
-      1      0.767     19.91        62.98   55.1% ↓
-      2      0.852     19.90        62.95   
-      3      0.971     19.90        62.95   
-      4      1.090     19.90        62.95   
-      5      1.210     19.90        62.95   
-      6      1.383     19.90        62.95   
-  done · converged · 6 iters · reduced χ² 62.95 · Rwp 19.90 % · 1.50 s
+      1      1.106     19.91        62.98   55.1% ↓
+      2      1.229     19.90        62.95   
+      3      1.401     19.90        62.95   
+      4      1.573     19.90        62.95   
+      5      1.745     19.90        62.95   
+      6      1.996     19.90        62.95   
+  done · converged · 6 iters · reduced χ² 62.95 · Rwp 19.90 % · 2.17 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -511,8 +511,8 @@ project.display.fit.results()
 edi fit: joint project pd-neut-tof_ncaf-wish, 5 banks (wish_1_10, wish_2_9, wish_3_8, wish_4_7, wish_5_6), 18973 pts fitted / 20475 loaded, 149 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                        19.90        63.39
-      1      1.266     13.97        31.21   50.8% ↓
-  done · converged · 1 iters · reduced χ² 31.21 · Rwp 13.97 % · 1.46 s
+      1      1.787     13.97        31.21   50.8% ↓
+  done · converged · 1 iters · reduced χ² 31.21 · Rwp 13.97 % · 2.05 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -595,19 +595,19 @@ project.display.fit.results()
 edi fit: joint project pd-neut-tof_ncaf-wish, 5 banks (wish_1_10, wish_2_9, wish_3_8, wish_4_7, wish_5_6), 18973 pts fitted / 20475 loaded, 165 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                        13.97        31.24
-      1      1.225     10.41        17.36   44.4% ↓
-      2      1.371     10.30        17.00   2.1% ↓
-      3      1.518     10.26        16.85   0.9% ↓
-      4      1.665     10.24        16.80   0.3% ↓
-      5      1.814     10.23        16.78   0.1% ↓
-      6      1.971     10.23        16.77   
-      7      2.120     10.23        16.77   
-      8      2.312     10.23        16.77   
-      9      2.503     10.23        16.77   
-     10      2.694     10.23        16.77   
-     11      2.883     10.23        16.77   
-     12      3.150     10.23        16.77   
-  done · converged · 12 iters · reduced χ² 16.77 · Rwp 10.23 % · 3.38 s
+      1      1.733     10.41        17.36   44.4% ↓
+      2      1.945     10.30        17.00   2.1% ↓
+      3      2.155     10.26        16.85   0.9% ↓
+      4      2.365     10.24        16.80   0.3% ↓
+      5      2.576     10.23        16.78   0.1% ↓
+      6      2.788     10.23        16.77   
+      7      2.998     10.23        16.77   
+      8      3.273     10.23        16.77   
+      9      3.546     10.23        16.77   
+     10      3.821     10.23        16.77   
+     11      4.094     10.23        16.77   
+     12      4.487     10.23        16.77   
+  done · converged · 12 iters · reduced χ² 16.77 · Rwp 10.23 % · 4.81 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -648,20 +648,20 @@ project.display.fit.results()
 edi fit: joint project pd-neut-tof_ncaf-wish, 5 banks (wish_1_10, wish_2_9, wish_3_8, wish_4_7, wish_5_6), 18973 pts fitted / 20475 loaded, 172 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                        10.23        16.78
-      1      1.458     10.00        16.02   4.5% ↓
-      2      1.666     10.00        16.02   
-      3      1.872     10.00        16.02   
-      4      2.078     10.00        16.02   
-      5      2.288     10.00        16.02   
-      6      2.499     10.00        16.02   
-      7      2.662     10.00        16.01   
-      8      2.825      9.99        16.00   0.1% ↓
-      9      2.987      9.99        15.98   0.2% ↓
-     10      3.152      9.98        15.96   0.1% ↓
-     11      3.318      9.97        15.93   0.2% ↓
-     12      3.534      9.97        15.93   
-     13      3.839      9.97        15.93   
-  done · converged · 13 iters · reduced χ² 15.93 · Rwp 9.97 % · 4.10 s
+      1      2.103     10.00        16.02   4.5% ↓
+      2      2.405     10.00        16.02   
+      3      2.702     10.00        16.02   
+      4      3.001     10.00        16.02   
+      5      3.298     10.00        16.02   
+      6      3.596     10.00        16.02   
+      7      3.828     10.00        16.01   
+      8      4.055      9.99        16.00   0.1% ↓
+      9      4.285      9.99        15.98   0.2% ↓
+     10      4.516      9.98        15.96   0.1% ↓
+     11      4.751      9.97        15.93   0.2% ↓
+     12      5.056      9.97        15.93   
+     13      5.497      9.97        15.93   
+  done · converged · 13 iters · reduced χ² 15.93 · Rwp 9.97 % · 5.86 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -693,8 +693,8 @@ project.display.fit.results()
 edi fit: joint project pd-neut-tof_ncaf-wish, 5 banks (wish_1_10, wish_2_9, wish_3_8, wish_4_7, wish_5_6), 18973 pts fitted / 20475 loaded, 173 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                         9.97        15.93
-      1      2.122      9.97        15.93   
-  done · converged · 1 iters · reduced χ² 15.93 · Rwp 9.97 % · 2.50 s
+      1      3.407      9.97        15.93   
+  done · converged · 1 iters · reduced χ² 15.93 · Rwp 9.97 % · 4.00 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -764,10 +764,10 @@ project.display.fit.results()
 edi fit: joint project pd-neut-tof_ncaf-wish, 5 banks (wish_1_10, wish_2_9, wish_3_8, wish_4_7, wish_5_6), 18973 pts fitted / 20475 loaded, 177 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                         9.97        15.94
-      1      1.839      9.91        15.74   1.2% ↓
-      2      2.049      9.91        15.74   
-      3      2.347      9.91        15.74   
-  done · converged · 3 iters · reduced χ² 15.74 · Rwp 9.91 % · 2.61 s
+      1      2.758      9.91        15.74   1.2% ↓
+      2      3.059      9.91        15.74   
+      3      3.492      9.91        15.74   
+  done · converged · 3 iters · reduced χ² 15.74 · Rwp 9.91 % · 3.85 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -833,10 +833,10 @@ project.display.fit.results()
 edi fit: joint project pd-neut-tof_ncaf-wish, 5 banks (wish_1_10, wish_2_9, wish_3_8, wish_4_7, wish_5_6), 18973 pts fitted / 20475 loaded, 187 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                         9.91        15.75
-      1      1.952      8.07        10.43   33.8% ↓
-      2      2.177      8.07        10.43   
-      3      2.481      8.07        10.43   
-  done · converged · 3 iters · reduced χ² 10.43 · Rwp 8.07 % · 2.81 s
+      1      2.893      8.07        10.43   33.8% ↓
+      2      3.213      8.07        10.43   
+      3      3.651      8.07        10.43   
+  done · converged · 3 iters · reduced χ² 10.43 · Rwp 8.07 % · 4.10 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -899,9 +899,9 @@ project.display.fit.results()
 edi fit: joint project pd-neut-tof_ncaf-wish, 5 banks (wish_1_10, wish_2_9, wish_3_8, wish_4_7, wish_5_6), 18973 pts fitted / 20475 loaded, 193 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                         8.07        10.43
-      1     14.893      7.69         9.50   9.0% ↓
-      2     15.480      7.69         9.50   
-  done · converged · 2 iters · reduced χ² 9.50 · Rwp 7.69 % · 16.00 s
+      1     25.521      7.69         9.50   9.0% ↓
+      2     26.463      7.69         9.50   
+  done · converged · 2 iters · reduced χ² 9.50 · Rwp 7.69 % · 27.28 s
 ```
 
 <div class="ed-notebook-output" markdown="0">

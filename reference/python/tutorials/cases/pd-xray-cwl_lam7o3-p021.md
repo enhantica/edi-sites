@@ -1,7 +1,7 @@
 Canonical page: https://easydiffraction.org/python/tutorials/cases/pd-xray-cwl_lam7o3-p021/
 
 <div class="ed-tutorial-buttons" markdown>
-[:simple-googlecolab: Open in Google Colab](https://colab.research.google.com/github/enhantica/edi/blob/852cf784b49aa68534e98415278cd01dc187c62f/docs/user/tutorials/pd-xray-cwl_lam7o3-p021.ipynb){ .md-button .ed-tutorial-button target="_blank" rel="noopener" }
+[:simple-googlecolab: Open in Google Colab](https://colab.research.google.com/github/enhantica/edi/blob/d1bf310ca11938ca2429fc295d4e4e472bbdf810/docs/user/tutorials/pd-xray-cwl_lam7o3-p021.ipynb){ .md-button .ed-tutorial-button target="_blank" rel="noopener" }
 [:fa5-download: Download Notebook](https://easydiffraction.org/assets/tutorials/notebooks/pd-xray-cwl_lam7o3-p021.ipynb){ .md-button .ed-tutorial-button download }
 </div>
 
@@ -179,23 +179,23 @@ project.display.fit.results()
 edi fit: project pd-xray-cwl_lam7o3-p021, 1236 pts fitted / 1396 loaded, 5 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                        60.60       246.85
-      1      0.024     34.19        78.59   68.2% ↓
-      2      0.028     33.91        77.28   1.7% ↓
-      3      0.032     33.81        76.83   0.6% ↓
-      4      0.035     33.76        76.62   0.3% ↓
-      5      0.039     33.73        76.49   0.2% ↓
-      6      0.042     33.72        76.41   0.1% ↓
-      7      0.046     33.70        76.35   0.1% ↓
-      8      0.049     33.69        76.31   0.1% ↓
-      9      0.053     33.69        76.29   
-     10      0.056     33.68        76.27   
-     11      0.060     33.68        76.26   
-     12      0.064     33.68        76.25   
-     13      0.068     33.68        76.25   
-     14      0.072     33.68        76.24   
-     15      0.076     33.68        76.24   
-     16      0.081     33.68        76.24   
-  done · converged · 16 iters · reduced χ² 76.24 · Rwp 33.68 % · 0.08 s
+      1      0.043     34.19        78.59   68.2% ↓
+      2      0.049     33.91        77.28   1.7% ↓
+      3      0.055     33.81        76.83   0.6% ↓
+      4      0.061     33.76        76.62   0.3% ↓
+      5      0.067     33.73        76.49   0.2% ↓
+      6      0.073     33.72        76.41   0.1% ↓
+      7      0.079     33.70        76.35   0.1% ↓
+      8      0.085     33.69        76.31   0.1% ↓
+      9      0.091     33.69        76.29   
+     10      0.097     33.68        76.27   
+     11      0.103     33.68        76.26   
+     12      0.111     33.68        76.25   
+     13      0.118     33.68        76.25   
+     14      0.125     33.68        76.24   
+     15      0.132     33.68        76.24   
+     16      0.141     33.68        76.24   
+  done · converged · 16 iters · reduced χ² 76.24 · Rwp 33.68 % · 0.15 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -226,18 +226,18 @@ project.display.fit.results()
 edi fit: project pd-xray-cwl_lam7o3-p021, 1236 pts fitted / 1396 loaded, 25 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                        33.68        77.50
-      1      0.029     10.53         7.58   90.2% ↓
-      2      0.033     10.53         7.57   
-      3      0.037     10.53         7.57   
-      4      0.040     10.53         7.57   
-      5      0.044     10.53         7.57   
-      6      0.048     10.53         7.57   
-      7      0.052     10.53         7.57   
-      8      0.055     10.52         7.57   
-      9      0.059     10.52         7.57   
-     10      0.064     10.52         7.57   
-     11      0.070     10.52         7.57   
-  done · converged · 11 iters · reduced χ² 7.57 · Rwp 10.52 % · 0.07 s
+      1      0.046     10.53         7.58   90.2% ↓
+      2      0.052     10.53         7.57   
+      3      0.058     10.53         7.57   
+      4      0.064     10.53         7.57   
+      5      0.070     10.53         7.57   
+      6      0.076     10.53         7.57   
+      7      0.083     10.53         7.57   
+      8      0.089     10.52         7.57   
+      9      0.095     10.52         7.57   
+     10      0.102     10.52         7.57   
+     11      0.111     10.52         7.57   
+  done · converged · 11 iters · reduced χ² 7.57 · Rwp 10.52 % · 0.12 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -275,31 +275,31 @@ project.display.fit.results()
 edi fit: project pd-xray-cwl_lam7o3-p021, 1236 pts fitted / 1396 loaded, 29 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                        10.52         7.59
-      1      0.035      5.89         2.38   68.7% ↓
-      2      0.041      5.77         2.29   3.9% ↓
-      3      0.046      5.74         2.26   1.1% ↓
-      4      0.057      5.64         2.18   3.5% ↓
-      5      0.064      5.30         1.92   11.8% ↓
-      6      0.070      4.77         1.56   19.0% ↓
-      7      0.076      4.13         1.17   24.9% ↓
-      8      0.081      3.65         0.91   22.1% ↓
-      9      0.086      3.59         0.88   3.1% ↓
-     10      0.091      3.57         0.87   1.3% ↓
-     11      0.096      3.56         0.87   0.2% ↓
-     12      0.100      3.56         0.87   0.1% ↓
-     13      0.105      3.56         0.87   0.1% ↓
-     14      0.110      3.55         0.86   0.4% ↓
-     15      0.115      3.53         0.86   1.1% ↓
-     16      0.119      3.49         0.83   2.5% ↓
-     17      0.124      3.42         0.80   3.7% ↓
-     18      0.129      3.35         0.77   4.3% ↓
-     19      0.134      3.22         0.71   7.4% ↓
-     20      0.138      3.01         0.62   12.7% ↓
-     21      0.143      2.83         0.55   11.3% ↓
-     22      0.148      2.79         0.54   2.8% ↓
-     23      0.152      2.79         0.53   0.1% ↓
-     24      0.159      2.79         0.53   
-  done · converged · 24 iters · reduced χ² 0.53 · Rwp 2.79 % · 0.16 s
+      1      0.058      5.89         2.38   68.7% ↓
+      2      0.067      5.77         2.29   3.9% ↓
+      3      0.077      5.74         2.26   1.1% ↓
+      4      0.097      5.64         2.18   3.5% ↓
+      5      0.108      5.30         1.92   11.8% ↓
+      6      0.117      4.77         1.56   19.0% ↓
+      7      0.127      4.13         1.17   24.9% ↓
+      8      0.135      3.65         0.91   22.1% ↓
+      9      0.143      3.59         0.88   3.1% ↓
+     10      0.151      3.57         0.87   1.3% ↓
+     11      0.159      3.56         0.87   0.2% ↓
+     12      0.167      3.56         0.87   0.1% ↓
+     13      0.175      3.56         0.87   0.1% ↓
+     14      0.183      3.55         0.86   0.4% ↓
+     15      0.191      3.53         0.86   1.1% ↓
+     16      0.200      3.49         0.83   2.5% ↓
+     17      0.208      3.42         0.80   3.7% ↓
+     18      0.216      3.35         0.77   4.3% ↓
+     19      0.224      3.22         0.71   7.4% ↓
+     20      0.231      3.01         0.62   12.7% ↓
+     21      0.239      2.83         0.55   11.3% ↓
+     22      0.247      2.79         0.54   2.8% ↓
+     23      0.254      2.79         0.53   0.1% ↓
+     24      0.266      2.79         0.53   
+  done · converged · 24 iters · reduced χ² 0.53 · Rwp 2.79 % · 0.27 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -334,8 +334,8 @@ project.display.fit.results()
 edi fit: project pd-xray-cwl_lam7o3-p021, 1236 pts fitted / 1396 loaded, 29 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                         4.03         1.11
-      1      0.041      2.71         0.50   54.7% ↓
-  done · converged · 1 iters · reduced χ² 0.50 · Rwp 2.71 % · 0.05 s
+      1      0.070      2.71         0.50   54.7% ↓
+  done · converged · 1 iters · reduced χ² 0.50 · Rwp 2.71 % · 0.08 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -367,18 +367,18 @@ project.display.fit.results()
 edi fit: project pd-xray-cwl_lam7o3-p021, 1236 pts fitted / 1396 loaded, 36 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                         2.71         0.51
-      1      0.048      1.78         0.22   56.9% ↓
-      2      0.054      1.78         0.22   0.1% ↓
-      3      0.061      1.78         0.22   0.4% ↓
-      4      0.068      1.77         0.22   1.1% ↓
-      5      0.074      1.75         0.21   2.4% ↓
-      6      0.081      1.71         0.20   3.5% ↓
-      7      0.088      1.69         0.20   2.8% ↓
-      8      0.094      1.68         0.19   1.1% ↓
-      9      0.101      1.68         0.19   0.2% ↓
-     10      0.107      1.68         0.19   
-     11      0.116      1.68         0.19   
-  done · converged · 11 iters · reduced χ² 0.19 · Rwp 1.68 % · 0.12 s
+      1      0.072      1.78         0.22   56.9% ↓
+      2      0.082      1.78         0.22   0.1% ↓
+      3      0.092      1.78         0.22   0.4% ↓
+      4      0.101      1.77         0.22   1.1% ↓
+      5      0.111      1.75         0.21   2.4% ↓
+      6      0.121      1.71         0.20   3.5% ↓
+      7      0.131      1.69         0.20   2.8% ↓
+      8      0.140      1.68         0.19   1.1% ↓
+      9      0.150      1.68         0.19   0.2% ↓
+     10      0.159      1.68         0.19   
+     11      0.173      1.68         0.19   
+  done · converged · 11 iters · reduced χ² 0.19 · Rwp 1.68 % · 0.18 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -412,17 +412,17 @@ project.display.fit.results()
 edi fit: project pd-xray-cwl_lam7o3-p021, 1236 pts fitted / 1396 loaded, 39 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                         1.68         0.19
-      1      0.051      1.60         0.18   8.9% ↓
-      2      0.059      1.60         0.18   0.2% ↓
-      3      0.066      1.60         0.18   0.1% ↓
-      4      0.073      1.60         0.18   0.3% ↓
-      5      0.080      1.59         0.18   0.7% ↓
-      6      0.087      1.58         0.17   1.0% ↓
-      7      0.094      1.58         0.17   0.9% ↓
-      8      0.101      1.57         0.17   0.4% ↓
-      9      0.108      1.57         0.17   0.1% ↓
-     10      0.117      1.57         0.17   
-  done · converged · 10 iters · reduced χ² 0.17 · Rwp 1.57 % · 0.13 s
+      1      0.077      1.60         0.18   8.9% ↓
+      2      0.088      1.60         0.18   0.2% ↓
+      3      0.098      1.60         0.18   0.1% ↓
+      4      0.108      1.60         0.18   0.3% ↓
+      5      0.118      1.59         0.18   0.7% ↓
+      6      0.128      1.58         0.17   1.0% ↓
+      7      0.139      1.58         0.17   0.9% ↓
+      8      0.149      1.57         0.17   0.4% ↓
+      9      0.159      1.57         0.17   0.1% ↓
+     10      0.173      1.57         0.17   
+  done · converged · 10 iters · reduced χ² 0.17 · Rwp 1.57 % · 0.18 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
