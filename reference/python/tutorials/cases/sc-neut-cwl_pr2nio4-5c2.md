@@ -1,7 +1,7 @@
 Canonical page: https://easydiffraction.org/python/tutorials/cases/sc-neut-cwl_pr2nio4-5c2/
 
 <div class="ed-tutorial-buttons" markdown>
-[:simple-googlecolab: Open in Google Colab](https://colab.research.google.com/github/enhantica/edi/blob/d1bf310ca11938ca2429fc295d4e4e472bbdf810/docs/user/tutorials/sc-neut-cwl_pr2nio4-5c2.ipynb){ .md-button .ed-tutorial-button target="_blank" rel="noopener" }
+[:simple-googlecolab: Open in Google Colab](https://colab.research.google.com/github/enhantica/edi/blob/b05676305a9947fe669d6f80aac5db89371c63ee/docs/user/tutorials/sc-neut-cwl_pr2nio4-5c2.ipynb){ .md-button .ed-tutorial-button target="_blank" rel="noopener" }
 [:fa5-download: Download Notebook](https://easydiffraction.org/assets/tutorials/notebooks/sc-neut-cwl_pr2nio4-5c2.ipynb){ .md-button .ed-tutorial-button download }
 </div>
 
@@ -193,7 +193,7 @@ project.display.fit.results()
 edi fit: project sc-neut-cwl_pr2nio4-5c2, 198 pts fitted / 198 loaded, 7 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                         46.58      1069.84
-      1      0.008      46.52      1066.80   0.3% ↓
+      1      0.009      46.52      1066.80   0.3% ↓
   done · converged · 1 iters · reduced χ² 1066.80 · wR(F²) 46.52 % · 0.01 s
 ```
 
@@ -236,12 +236,12 @@ edi fit: project sc-neut-cwl_pr2nio4-5c2, 198 pts fitted / 198 loaded, 23 free
    iter   time (s) wR(F²) (%)  reduced χ²   change
                         46.52      1164.34
       1      0.011       4.29         9.88   99.2% ↓
-      2      0.014       4.27         9.79   0.9% ↓
-      3      0.016       4.26         9.76   0.3% ↓
-      4      0.018       4.26         9.75   0.1% ↓
-      5      0.020       4.26         9.75   
-      6      0.023       4.26         9.75   
-  done · converged · 6 iters · reduced χ² 9.75 · wR(F²) 4.26 % · 0.03 s
+      2      0.013       4.27         9.79   0.9% ↓
+      3      0.015       4.26         9.76   0.3% ↓
+      4      0.017       4.26         9.75   0.1% ↓
+      5      0.019       4.26         9.75   
+      6      0.021       4.26         9.75   
+  done · converged · 6 iters · reduced χ² 9.75 · wR(F²) 4.26 % · 0.02 s
 ```
 
 <div class="ed-notebook-output" markdown="0">

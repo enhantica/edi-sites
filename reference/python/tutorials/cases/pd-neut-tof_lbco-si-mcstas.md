@@ -1,7 +1,7 @@
 Canonical page: https://easydiffraction.org/python/tutorials/cases/pd-neut-tof_lbco-si-mcstas/
 
 <div class="ed-tutorial-buttons" markdown>
-[:simple-googlecolab: Open in Google Colab](https://colab.research.google.com/github/enhantica/edi/blob/d1bf310ca11938ca2429fc295d4e4e472bbdf810/docs/user/tutorials/pd-neut-tof_lbco-si-mcstas.ipynb){ .md-button .ed-tutorial-button target="_blank" rel="noopener" }
+[:simple-googlecolab: Open in Google Colab](https://colab.research.google.com/github/enhantica/edi/blob/b05676305a9947fe669d6f80aac5db89371c63ee/docs/user/tutorials/pd-neut-tof_lbco-si-mcstas.ipynb){ .md-button .ed-tutorial-button target="_blank" rel="noopener" }
 [:fa5-download: Download Notebook](https://easydiffraction.org/assets/tutorials/notebooks/pd-neut-tof_lbco-si-mcstas.ipynb){ .md-button .ed-tutorial-button download }
 </div>
 
@@ -147,8 +147,8 @@ project.display.fit.results()
 edi fit: project pd-neut-tof_lbco-si-mcstas, 633 pts fitted / 1000 loaded, 4 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                        50.18       398.16
-      1      0.572     23.12        84.52   78.8% ↓
-  done · converged · 1 iters · reduced χ² 84.52 · Rwp 23.12 % · 0.62 s
+      1      0.559     23.12        84.52   78.8% ↓
+  done · converged · 1 iters · reduced χ² 84.52 · Rwp 23.12 % · 0.60 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -179,7 +179,7 @@ project.display.fit.results()
 edi fit: project pd-neut-tof_lbco-si-mcstas, 633 pts fitted / 1000 loaded, 17 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                        23.12        86.31
-      1      0.606     21.09        71.82   16.8% ↓
+      1      0.602     21.09        71.82   16.8% ↓
   done · converged · 1 iters · reduced χ² 71.82 · Rwp 21.09 % · 0.65 s
 ```
 
@@ -212,14 +212,14 @@ project.display.fit.results()
 edi fit: project pd-neut-tof_lbco-si-mcstas, 633 pts fitted / 1000 loaded, 20 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                        21.09        72.17
-      1      0.622     21.02        71.67   0.7% ↓
-      2      0.697     21.00        71.52   0.2% ↓
-      3      0.772     20.95        71.22   0.4% ↓
-      4      0.848     20.90        70.86   0.5% ↓
-      5      0.923     20.88        70.73   0.2% ↓
-      6      1.032     20.88        70.73   
-      7      1.133     20.88        70.73   
-  done · converged · 7 iters · reduced χ² 70.73 · Rwp 20.88 % · 1.18 s
+      1      0.611     21.02        71.67   0.7% ↓
+      2      0.685     21.00        71.52   0.2% ↓
+      3      0.761     20.95        71.22   0.4% ↓
+      4      0.834     20.90        70.86   0.5% ↓
+      5      0.908     20.88        70.73   0.2% ↓
+      6      1.013     20.88        70.73   
+      7      1.111     20.88        70.73   
+  done · converged · 7 iters · reduced χ² 70.73 · Rwp 20.88 % · 1.15 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -251,8 +251,8 @@ project.display.fit.results()
 edi fit: project pd-neut-tof_lbco-si-mcstas, 633 pts fitted / 1000 loaded, 23 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                        20.88        71.07
-      1      0.155     20.86        70.91   0.2% ↓
-  done · converged · 1 iters · reduced χ² 70.91 · Rwp 20.86 % · 0.17 s
+      1      0.151     20.86        70.91   0.2% ↓
+  done · converged · 1 iters · reduced χ² 70.91 · Rwp 20.86 % · 0.16 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -285,15 +285,15 @@ project.display.fit.results()
 edi fit: project pd-neut-tof_lbco-si-mcstas, 633 pts fitted / 1000 loaded, 25 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                        20.86        71.15
-      1      0.140      5.50         4.94   93.1% ↓
-      2      0.153      5.38         4.74   4.0% ↓
-      3      0.166      5.27         4.54   4.3% ↓
-      4      0.179      5.13         4.30   5.2% ↓
-      5      0.193      5.06         4.18   2.8% ↓
-      6      0.207      5.04         4.16   0.6% ↓
-      7      0.221      5.04         4.16   
-      8      0.261      5.04         4.16   
-  done · converged · 8 iters · reduced χ² 4.16 · Rwp 5.04 % · 0.27 s
+      1      0.122      5.50         4.94   93.1% ↓
+      2      0.135      5.38         4.74   4.0% ↓
+      3      0.148      5.27         4.54   4.3% ↓
+      4      0.161      5.13         4.30   5.2% ↓
+      5      0.174      5.06         4.18   2.8% ↓
+      6      0.188      5.04         4.16   0.6% ↓
+      7      0.201      5.04         4.16   
+      8      0.243      5.04         4.16   
+  done · converged · 8 iters · reduced χ² 4.16 · Rwp 5.04 % · 0.25 s
 ```
 
 <div class="ed-notebook-output" markdown="0">

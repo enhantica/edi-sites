@@ -1,7 +1,7 @@
 Canonical page: https://easydiffraction.org/python/tutorials/cases/pd-neut-xray-cwl_pbso4-d1a-lab/
 
 <div class="ed-tutorial-buttons" markdown>
-[:simple-googlecolab: Open in Google Colab](https://colab.research.google.com/github/enhantica/edi/blob/d1bf310ca11938ca2429fc295d4e4e472bbdf810/docs/user/tutorials/pd-neut-xray-cwl_pbso4-d1a-lab.ipynb){ .md-button .ed-tutorial-button target="_blank" rel="noopener" }
+[:simple-googlecolab: Open in Google Colab](https://colab.research.google.com/github/enhantica/edi/blob/b05676305a9947fe669d6f80aac5db89371c63ee/docs/user/tutorials/pd-neut-xray-cwl_pbso4-d1a-lab.ipynb){ .md-button .ed-tutorial-button target="_blank" rel="noopener" }
 [:fa5-download: Download Notebook](https://easydiffraction.org/assets/tutorials/notebooks/pd-neut-xray-cwl_pbso4-d1a-lab.ipynb){ .md-button .ed-tutorial-button download }
 </div>
 
@@ -181,33 +181,33 @@ project.display.fit.results()
 edi fit: joint project pd-neut-xray-cwl_pbso4-d1a-lab, 2 banks (d1a, lab), 8709 pts fitted / 8911 loaded, 7 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                        64.60       483.00
-      1      0.363     27.86        89.85   81.4% ↓
-      2      0.408     27.34        86.55   3.7% ↓
-      3      0.451     26.85        83.45   3.6% ↓
-      4      0.494     26.38        80.57   3.4% ↓
-      5      0.538     25.95        77.92   3.3% ↓
-      6      0.581     25.50        75.27   3.4% ↓
-      7      0.624     25.02        72.45   3.7% ↓
-      8      0.667     24.52        69.58   4.0% ↓
-      9      0.710     24.01        66.72   4.1% ↓
-     10      0.753     23.47        63.76   4.4% ↓
-     11      0.796     22.90        60.71   4.8% ↓
-     12      0.839     22.34        57.76   4.9% ↓
-     13      0.882     21.80        55.02   4.7% ↓
-     14      0.924     21.31        52.56   4.5% ↓
-     15      0.967     20.89        50.52   3.9% ↓
-     16      1.010     20.57        48.98   3.0% ↓
-     17      1.053     20.35        47.92   2.2% ↓
-     18      1.095     20.21        47.26   1.4% ↓
-     19      1.138     20.12        46.87   0.8% ↓
-     20      1.181     20.08        46.66   0.5% ↓
-     21      1.223     20.05        46.54   0.2% ↓
-     22      1.266     20.04        46.48   0.1% ↓
-     23      1.309     20.03        46.46   0.1% ↓
-     24      1.352     20.03        46.44   
-     25      1.395     20.03        46.43   
-     26      1.482     20.03        46.43   
-  done · converged · 26 iters · reduced χ² 46.43 · Rwp 20.03 % · 1.53 s
+      1      0.383     27.86        89.85   81.4% ↓
+      2      0.432     27.34        86.55   3.7% ↓
+      3      0.476     26.85        83.45   3.6% ↓
+      4      0.520     26.38        80.57   3.4% ↓
+      5      0.563     25.95        77.92   3.3% ↓
+      6      0.607     25.50        75.27   3.4% ↓
+      7      0.651     25.02        72.45   3.7% ↓
+      8      0.694     24.52        69.58   4.0% ↓
+      9      0.738     24.01        66.72   4.1% ↓
+     10      0.781     23.47        63.76   4.4% ↓
+     11      0.824     22.90        60.71   4.8% ↓
+     12      0.868     22.34        57.76   4.9% ↓
+     13      0.911     21.80        55.02   4.7% ↓
+     14      0.954     21.31        52.56   4.5% ↓
+     15      0.996     20.89        50.52   3.9% ↓
+     16      1.039     20.57        48.98   3.0% ↓
+     17      1.082     20.35        47.92   2.2% ↓
+     18      1.125     20.21        47.26   1.4% ↓
+     19      1.167     20.12        46.87   0.8% ↓
+     20      1.210     20.08        46.66   0.5% ↓
+     21      1.253     20.05        46.54   0.2% ↓
+     22      1.296     20.04        46.48   0.1% ↓
+     23      1.339     20.03        46.46   0.1% ↓
+     24      1.382     20.03        46.44   
+     25      1.430     20.03        46.43   
+     26      1.521     20.03        46.43   
+  done · converged · 26 iters · reduced χ² 46.43 · Rwp 20.03 % · 1.57 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -250,9 +250,9 @@ project.display.fit.results()
 edi fit: joint project pd-neut-xray-cwl_pbso4-d1a-lab, 2 banks (d1a, lab), 8709 pts fitted / 8911 loaded, 21 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                        20.03        46.51
-      1      0.435     19.11        42.33   9.0% ↓
-      2      0.514     19.11        42.33   
-  done · converged · 2 iters · reduced χ² 42.33 · Rwp 19.11 % · 0.57 s
+      1      0.444     19.11        42.33   9.0% ↓
+      2      0.523     19.11        42.33   
+  done · converged · 2 iters · reduced χ² 42.33 · Rwp 19.11 % · 0.58 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -300,16 +300,16 @@ project.display.fit.results()
 edi fit: joint project pd-neut-xray-cwl_pbso4-d1a-lab, 2 banks (d1a, lab), 8709 pts fitted / 8911 loaded, 29 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                        19.11        42.37
-      1      0.604     11.62        15.68   63.0% ↓
-      2      0.718     11.49        15.31   2.3% ↓
-      3      0.845     11.42        15.14   1.1% ↓
-      4      0.983     11.40        15.08   0.4% ↓
-      5      1.126     11.39        15.06   0.1% ↓
-      6      1.274     11.39        15.05   
-      7      1.457     11.39        15.05   
-      8      1.643     11.39        15.05   
-      9      1.897     11.39        15.05   
-  done · converged · 9 iters · reduced χ² 15.05 · Rwp 11.39 % · 2.08 s
+      1      0.608     11.62        15.68   63.0% ↓
+      2      0.723     11.49        15.31   2.3% ↓
+      3      0.851     11.42        15.14   1.1% ↓
+      4      0.989     11.40        15.08   0.4% ↓
+      5      1.133     11.39        15.06   0.1% ↓
+      6      1.287     11.39        15.05   
+      7      1.481     11.39        15.05   
+      8      1.668     11.39        15.05   
+      9      1.913     11.39        15.05   
+  done · converged · 9 iters · reduced χ² 15.05 · Rwp 11.39 % · 2.11 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -355,13 +355,13 @@ project.display.fit.results()
 edi fit: joint project pd-neut-xray-cwl_pbso4-d1a-lab, 2 banks (d1a, lab), 8709 pts fitted / 8911 loaded, 33 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                        11.39        15.06
-      1      1.068      9.65        10.81   28.2% ↓
-      2      1.160      9.64        10.79   0.2% ↓
-      3      1.243      9.64        10.79   
-      4      1.343      9.64        10.79   
-      5      1.445      9.64        10.79   
-      6      1.583      9.64        10.79   
-  done · converged · 6 iters · reduced χ² 10.79 · Rwp 9.64 % · 1.68 s
+      1      1.089      9.65        10.81   28.2% ↓
+      2      1.174      9.64        10.79   0.2% ↓
+      3      1.257      9.64        10.79   
+      4      1.363      9.64        10.79   
+      5      1.465      9.64        10.79   
+      6      1.604      9.64        10.79   
+  done · converged · 6 iters · reduced χ² 10.79 · Rwp 9.64 % · 1.71 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -402,8 +402,8 @@ project.display.fit.results()
 edi fit: joint project pd-neut-xray-cwl_pbso4-d1a-lab, 2 banks (d1a, lab), 8709 pts fitted / 8911 loaded, 35 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                         9.64        10.79
-      1      0.807      9.45        10.37   3.9% ↓
-  done · converged · 1 iters · reduced χ² 10.37 · Rwp 9.45 % · 0.92 s
+      1      0.824      9.45        10.37   3.9% ↓
+  done · converged · 1 iters · reduced χ² 10.37 · Rwp 9.45 % · 0.93 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -446,8 +446,8 @@ project.display.fit.results()
 edi fit: joint project pd-neut-xray-cwl_pbso4-d1a-lab, 2 banks (d1a, lab), 8709 pts fitted / 8911 loaded, 46 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                         9.45        10.39
-      1      1.038      8.47         8.34   19.7% ↓
-  done · converged · 1 iters · reduced χ² 8.34 · Rwp 8.47 % · 1.18 s
+      1      1.034      8.47         8.34   19.7% ↓
+  done · converged · 1 iters · reduced χ² 8.34 · Rwp 8.47 % · 1.17 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -486,9 +486,9 @@ project.display.fit.results()
 edi fit: joint project pd-neut-xray-cwl_pbso4-d1a-lab, 2 banks (d1a, lab), 8709 pts fitted / 8911 loaded, 51 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                         8.47         8.34
-      1      0.686      5.80         3.92   53.1% ↓
-      2      0.802      5.80         3.92   
-  done · converged · 2 iters · reduced χ² 3.92 · Rwp 5.80 % · 0.89 s
+      1      0.687      5.80         3.92   53.1% ↓
+      2      0.810      5.80         3.92   
+  done · converged · 2 iters · reduced χ² 3.92 · Rwp 5.80 % · 0.90 s
 ```
 
 <div class="ed-notebook-output" markdown="0">

@@ -1,7 +1,7 @@
 Canonical page: https://easydiffraction.org/python/tutorials/cases/pd-neut-cwl_lmo-echidna/
 
 <div class="ed-tutorial-buttons" markdown>
-[:simple-googlecolab: Open in Google Colab](https://colab.research.google.com/github/enhantica/edi/blob/d1bf310ca11938ca2429fc295d4e4e472bbdf810/docs/user/tutorials/pd-neut-cwl_lmo-echidna.ipynb){ .md-button .ed-tutorial-button target="_blank" rel="noopener" }
+[:simple-googlecolab: Open in Google Colab](https://colab.research.google.com/github/enhantica/edi/blob/b05676305a9947fe669d6f80aac5db89371c63ee/docs/user/tutorials/pd-neut-cwl_lmo-echidna.ipynb){ .md-button .ed-tutorial-button target="_blank" rel="noopener" }
 [:fa5-download: Download Notebook](https://easydiffraction.org/assets/tutorials/notebooks/pd-neut-cwl_lmo-echidna.ipynb){ .md-button .ed-tutorial-button download }
 </div>
 
@@ -171,7 +171,7 @@ project.display.fit.results()
 edi fit: project pd-neut-cwl_lmo-echidna, 3002 pts fitted / 3200 loaded, 4 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                        29.38        81.99
-      1      0.028      8.05         6.16   92.5% ↓
+      1      0.029      8.05         6.16   92.5% ↓
   done · converged · 1 iters · reduced χ² 6.16 · Rwp 8.05 % · 0.03 s
 ```
 
@@ -206,8 +206,8 @@ project.display.fit.results()
 edi fit: project pd-neut-cwl_lmo-echidna, 3002 pts fitted / 3200 loaded, 6 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                         8.05         6.16
-      1      0.024      8.04         6.14   0.3% ↓
-  done · converged · 1 iters · reduced χ² 6.14 · Rwp 8.04 % · 0.03 s
+      1      0.031      8.04         6.14   0.3% ↓
+  done · converged · 1 iters · reduced χ² 6.14 · Rwp 8.04 % · 0.04 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -277,8 +277,8 @@ project.display.fit.results()
 edi fit: project pd-neut-cwl_lmo-echidna, 3002 pts fitted / 3200 loaded, 19 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                         6.46         3.99
-      1      0.037      6.39         3.90   2.2% ↓
-  done · converged · 1 iters · reduced χ² 3.90 · Rwp 6.39 % · 0.04 s
+      1      0.029      6.39         3.90   2.2% ↓
+  done · converged · 1 iters · reduced χ² 3.90 · Rwp 6.39 % · 0.03 s
 ```
 
 <div class="ed-notebook-output" markdown="0">
@@ -379,7 +379,7 @@ project.display.fit.results()
 edi fit: project pd-neut-cwl_lmo-echidna, 3002 pts fitted / 3200 loaded, 24 free
    iter   time (s)   Rwp (%)  reduced χ²   change
                         5.31         2.70
-      1      0.038      4.99         2.39   11.5% ↓
+      1      0.032      4.99         2.39   11.5% ↓
   done · converged · 1 iters · reduced χ² 2.39 · Rwp 4.99 % · 0.04 s
 ```
 
