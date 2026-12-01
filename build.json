@@ -1,7 +1,7 @@
 {
-  "multithread": "multithread-9d10b274c3da",
+  "multithread": "multithread-7b84bd1e35fd",
   "release": {
-    "version": "26.17",
-    "commit": "de5c88b3d26d62ce4dd473cedd76ce0b79f19554"
+    "version": "26.18",
+    "commit": "7be7828c5a8e9782df9b30f6d8162acc7931c90c"
   }
 }
