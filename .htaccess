@@ -1,0 +1,10 @@
+RewriteEngine On
+# repository/linux-x86_64/redirect.htaccess
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^repository/linux-x86_64/(org\.easydiffraction(?:\.[A-Za-z0-9_-]+)+)/((?:[0-9]{4}\.(?:0[1-9]|1[0-2])\.(?:0|[1-9][0-9]*)|[1-9][0-9]\.[1-9][0-9]*))([A-Za-z][A-Za-z0-9._-]*\.7z)$ https://github.com/enhantica/edi/releases/download/v$2/component-linux-x86_64-$1-$2$3 [R=302,L]
+# repository/macos-arm64/redirect.htaccess
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^repository/macos-arm64/(org\.easydiffraction(?:\.[A-Za-z0-9_-]+)+)/((?:[0-9]{4}\.(?:0[1-9]|1[0-2])\.(?:0|[1-9][0-9]*)|[1-9][0-9]\.[1-9][0-9]*))([A-Za-z][A-Za-z0-9._-]*\.7z)$ https://github.com/enhantica/edi/releases/download/v$2/component-macos-arm64-$1-$2$3 [R=302,L]
+# repository/windows-x86_64/redirect.htaccess
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^repository/windows-x86_64/(org\.easydiffraction(?:\.[A-Za-z0-9_-]+)+)/((?:[0-9]{4}\.(?:0[1-9]|1[0-2])\.(?:0|[1-9][0-9]*)|[1-9][0-9]\.[1-9][0-9]*))([A-Za-z][A-Za-z0-9._-]*\.7z)$ https://github.com/enhantica/edi/releases/download/v$2/component-windows-x86_64-$1-$2$3 [R=302,L]

@@ -522,6 +522,99 @@
           }
         ]
       }
+    },
+    {
+      "version": "26.18",
+      "date": "2026-12-01",
+      "commit": "7be7828c5a8e9782df9b30f6d8162acc7931c90c",
+      "notes": {
+        "Added": [
+          {
+            "title": "Add voice input to the desktop assistant",
+            "pull_request": 191,
+            "interfaces": [
+              "desktop"
+            ]
+          },
+          {
+            "title": "Release 26.18",
+            "pull_request": 214,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ]
+          }
+        ],
+        "Fixed": [
+          {
+            "title": "Open published CIF files with their values",
+            "pull_request": 190,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ]
+          },
+          {
+            "title": "Read symlinks in 7z archives with newer 7-Zip versions",
+            "pull_request": 198,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ]
+          },
+          {
+            "title": "Let the window be moved from the Windows title strip",
+            "pull_request": 207,
+            "interfaces": [
+              "desktop"
+            ]
+          }
+        ],
+        "Changed": [
+          {
+            "title": "Fetch crysta with edi's own app key",
+            "pull_request": 197,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ]
+          },
+          {
+            "title": "Install crysta's build environment under the output filter",
+            "pull_request": 199,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ]
+          },
+          {
+            "title": "Shorter release titles",
+            "pull_request": 203,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ]
+          }
+        ]
+      }
     }
   ]
 }
