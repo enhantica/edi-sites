@@ -482,17 +482,34 @@
         "Added": [
           {
             "title": "This update is EasyDiffraction 26.18: releases are now numbered by year (26.17, 27.1, ...)",
-            "pull_request": 191
+            "pull_request": 214
           },
           {
-            "title": "Add voice input to the desktop assistant",
-            "pull_request": 191,
+            "title": "The AI assistant can use Claude and GitHub Copilot (including GitHub Enterprise Cloud accounts) as well as ChatGPT, each signed in with your own plan; the installer has one checkbox per assistant",
+            "pull_request": 214,
             "interfaces": [
               "desktop"
-            ]
+            ],
+            "link": false
           },
           {
-            "title": "Release 26.18",
+            "title": "Add several assistant accounts and switch between them in one account table under Connect; each account keeps its own conversations",
+            "pull_request": 214,
+            "interfaces": [
+              "desktop"
+            ],
+            "link": false
+          },
+          {
+            "title": "Speak to the assistant: press the microphone, talk, and edit the text before sending. Speech is recognised on your computer. Tick Voice input in the installer or add it later with the Maintenance Tool",
+            "pull_request": 214,
+            "interfaces": [
+              "desktop"
+            ],
+            "link": false
+          },
+          {
+            "title": "Type IV magnetic space groups (with anti-translations, as in k = \u00bd antiferromagnets): each site gets its BNS Wyckoff letter and the ties the group allows",
             "pull_request": 214,
             "interfaces": [
               "desktop",
@@ -500,73 +517,229 @@
               "python",
               "cli-python",
               "cli-standalone"
-            ]
+            ],
+            "link": false
+          },
+          {
+            "title": "Magnetic symmetry analysis on the Structure page lists the magnetic space groups a propagation vector allows and adds the ones you pick as magnetic structures",
+            "pull_request": 214,
+            "interfaces": [
+              "desktop",
+              "web"
+            ],
+            "link": false
+          },
+          {
+            "title": "k-vector search on the Experiment page: mark the peaks a fit leaves unexplained and Find k ranks the propagation vectors that index them",
+            "pull_request": 214,
+            "interfaces": [
+              "desktop",
+              "web"
+            ],
+            "link": false
+          },
+          {
+            "title": "Le Bail and Pawley fits: a new Calculation column on the Structure page switches each structure between Rietveld, Le Bail and Pawley. Atoms, displacements and moments are kept and come back when you switch to Rietveld",
+            "pull_request": 214,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "Extracted intensities show on the Experiment page and are saved with the project; Pawley intensities appear as one row in the Parameters table",
+            "pull_request": 214,
+            "interfaces": [
+              "desktop",
+              "web"
+            ],
+            "link": false
+          },
+          {
+            "title": "FullProf profile-matching phases (Jbt=2) open as Le Bail structures, and Le Bail structures, magnetic ones included, export to FullProf",
+            "pull_request": 214,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "Fit all patterns of a scan as one fit: choose Joint: all patterns as one fit as the fitting mode",
+            "pull_request": 214,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "Share a parameter so it takes one value for every pattern of a scan or every experiment of a joint fit, with the new Shared column beside Free, or `parameter.shared` in Python",
+            "pull_request": 214,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "Help and feedback can attach the AI assistant's work report with a checkbox",
+            "pull_request": 214,
+            "interfaces": [
+              "desktop"
+            ],
+            "link": false
+          },
+          {
+            "title": "In December, the logo wears a hat on Home, in the intro, on the web app's loading screen and on the website, and snow falls on Home",
+            "pull_request": 214,
+            "interfaces": [
+              "desktop",
+              "web"
+            ],
+            "link": false
           }
         ],
         "Fixed": [
           {
-            "title": "Open published CIF files with their values",
-            "pull_request": 190,
+            "title": "On Windows, folder, file and user names with letters outside ASCII open and save correctly and can no longer close the app",
+            "pull_request": 214,
             "interfaces": [
               "desktop",
-              "web",
               "python",
               "cli-python",
               "cli-standalone"
-            ]
+            ],
+            "link": false
           },
           {
-            "title": "Read symlinks in 7z archives with newer 7-Zip versions",
-            "pull_request": 198,
+            "title": "A large data file no longer ends the web app's tab",
+            "pull_request": 214,
             "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ]
+              "web"
+            ],
+            "link": false
           },
           {
-            "title": "Let the window be moved from the Windows title strip",
-            "pull_request": 207,
+            "title": "On Windows the window can be dragged, snapped and maximised from the app bar",
+            "pull_request": 214,
             "interfaces": [
               "desktop"
-            ]
+            ],
+            "link": false
+          },
+          {
+            "title": "CIF files from the Crystallography Open Database open with their values: setting suffixes, unquoted values and deuterium are read, and magnetic symbols are refused with a reason",
+            "pull_request": 214,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "The assistant reopens your last conversation after a failed start instead of starting a new one",
+            "pull_request": 214,
+            "interfaces": [
+              "desktop"
+            ],
+            "link": false
+          },
+          {
+            "title": "Undoing a fit shows the restored fit's result in the status bar instead of hiding it",
+            "pull_request": 214,
+            "interfaces": [
+              "desktop",
+              "web"
+            ],
+            "link": false
           }
         ],
         "Changed": [
           {
-            "title": "Fetch crysta with edi's own app key",
-            "pull_request": 197,
+            "title": "Updates can now download only the components that changed. The update from 26.17 to 26.18 still downloads everything, because 26.17 has no record of its components; from 26.18 on, an update downloads only what changed",
+            "pull_request": 214,
             "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ]
+              "desktop"
+            ],
+            "link": false
           },
           {
-            "title": "Install crysta's build environment under the output filter",
-            "pull_request": 199,
+            "title": "Measured data loads in the background, with a progress line and Cancel, so a large file no longer freezes the window",
+            "pull_request": 214,
             "interfaces": [
               "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ]
+              "web"
+            ],
+            "link": false
           },
           {
-            "title": "Shorter release titles",
-            "pull_request": 203,
+            "title": "One Cores for fitting setting in Preferences, Performance, set to every core by default, replaces Parallel fits in a scan",
+            "pull_request": 214,
             "interfaces": [
               "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ]
+              "web"
+            ],
+            "link": false
+          },
+          {
+            "title": "A scan fit no longer changes the template, and fitting a fitted scan again starts each file from its own latest result",
+            "pull_request": 214,
+            "interfaces": [
+              "desktop",
+              "web"
+            ],
+            "link": false
+          },
+          {
+            "title": "The Same for all column for joint fits is now Shared, and the Evolution tab's Shared choice is now Common",
+            "pull_request": 214,
+            "interfaces": [
+              "desktop",
+              "web"
+            ],
+            "link": false
+          },
+          {
+            "title": "The web app runs in one browser tab at a time; another tab asks you to close the first one and try again",
+            "pull_request": 214,
+            "interfaces": [
+              "web"
+            ],
+            "link": false
+          },
+          {
+            "title": "The web app refuses data files over 50 MB; open larger files in the desktop app",
+            "pull_request": 214,
+            "interfaces": [
+              "web"
+            ],
+            "link": false
+          },
+          {
+            "title": "Every built-in tutorial opens with a short introduction before its first step",
+            "pull_request": 214,
+            "interfaces": [
+              "desktop",
+              "web"
+            ],
+            "link": false
           }
         ]
       }
