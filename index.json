@@ -641,6 +641,34 @@
    ]
   },
   {
+   "id": "pd-neut-tof_si-sepd_ikeda-carpenter-si",
+   "kind": "structure",
+   "name": "Silicon [Fd-3m]",
+   "description": "Silicon standard · Ikeda–Carpenter profile · Time-of-flight neutron powder data",
+   "formula": "Si",
+   "elements": [
+    "Si"
+   ],
+   "space_group": "F d -3 m",
+   "cell": [
+    5.431,
+    5.431,
+    5.431,
+    90.0,
+    90.0,
+    90.0
+   ],
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "structures/pd-neut-tof_si-sepd_ikeda-carpenter-si.edi",
+     "format": "edi",
+     "sha256": "1923e98e340ce5c3a6eb8f1febb921014d10df79310fab98574e8c0b6bd68bbd",
+     "bytes": 448
+    }
+   ]
+  },
+  {
    "id": "pd-neut-xray-cwl_pbso4-d1a-lab-pbso4",
    "kind": "structure",
    "name": "PbSO₄ [Pnma]",
@@ -1638,6 +1666,32 @@
    ]
   },
   {
+   "id": "pd-neut-tof_si-sepd_ikeda-carpenter-sepd",
+   "kind": "experiment",
+   "name": "Silicon [Fd-3m]",
+   "description": "Silicon standard · Ikeda–Carpenter profile · Time-of-flight neutron powder data",
+   "formula": "Si",
+   "elements": [
+    "Si"
+   ],
+   "radiation": "neutron",
+   "technique": "powder time-of-flight",
+   "instrument": "SEPD",
+   "facility": "Argonne",
+   "source": "EasyDiffraction",
+   "structures": [
+    "pd-neut-tof_si-sepd_ikeda-carpenter-si"
+   ],
+   "files": [
+    {
+     "path": "experiments/pd-neut-tof_si-sepd_ikeda-carpenter-sepd.edi",
+     "format": "edi",
+     "sha256": "3eb2e6d877ff7ca7bcd71d4d4d32c9fee5b9da6390e0812064841ffa9b4bbccf",
+     "bytes": 97296
+    }
+   ]
+  },
+  {
    "id": "pd-neut-xray-cwl_pbso4-d1a-lab-d1a",
    "kind": "experiment",
    "name": "PbSO₄ [Pnma]",
@@ -2629,6 +2683,29 @@
    "files": [
     {
      "path": "data/pd-neut-tof_si-sepd-sepd.xye",
+     "format": "xye",
+     "sha256": "f832db3d56b8d5e635d41fa6aca627f1d18f130b91b7e716c7e0fffe6ca12a0d",
+     "bytes": 95744
+    }
+   ]
+  },
+  {
+   "id": "pd-neut-tof_si-sepd_ikeda-carpenter-sepd-data",
+   "kind": "data",
+   "name": "Silicon [Fd-3m]",
+   "description": "Silicon standard · Ikeda–Carpenter profile · Time-of-flight neutron powder data",
+   "formula": "Si",
+   "elements": [
+    "Si"
+   ],
+   "radiation": "neutron",
+   "technique": "powder time-of-flight",
+   "instrument": "SEPD",
+   "facility": "Argonne",
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "data/pd-neut-tof_si-sepd_ikeda-carpenter-sepd.xye",
      "format": "xye",
      "sha256": "f832db3d56b8d5e635d41fa6aca627f1d18f130b91b7e716c7e0fffe6ca12a0d",
      "bytes": 95744
@@ -4622,6 +4699,29 @@
      "cli_docs": "docs/user/cli/pd-neut-tof_si-sepd/index.md"
     }
    }
+  },
+  {
+   "id": "pd-neut-tof_si-sepd_ikeda-carpenter",
+   "kind": "project",
+   "name": "Silicon [Fd-3m]",
+   "description": "Silicon standard · Ikeda–Carpenter profile · Time-of-flight neutron powder data",
+   "formula": "Si",
+   "elements": [
+    "Si"
+   ],
+   "radiation": "neutron",
+   "technique": "powder time-of-flight",
+   "instrument": "SEPD",
+   "facility": "Argonne",
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "projects/pd-neut-tof_si-sepd_ikeda-carpenter.zip",
+     "format": "zip",
+     "sha256": "80db68fa992a09bb0b96f024c483c5d7ef5f7983dc9e57cf6358bf25e636d876",
+     "bytes": 33367
+    }
+   ]
   },
   {
    "id": "pd-neut-xray-cwl_pbso4-d1a-lab",
