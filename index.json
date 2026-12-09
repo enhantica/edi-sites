@@ -350,6 +350,34 @@
    ]
   },
   {
+   "id": "pd-neut-cwl_nio-d20_synthetic-nio",
+   "kind": "structure",
+   "name": "NiO [C_c2/c]",
+   "description": "Simulated pattern · Type IV magnetic structure, k = (½, ½, ½)",
+   "formula": "Ni O",
+   "elements": [
+    "Ni",
+    "O"
+   ],
+   "cell": [
+    8.35,
+    8.35,
+    8.35,
+    90.0,
+    90.0,
+    90.0
+   ],
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "structures/pd-neut-cwl_nio-d20_synthetic-nio.edi",
+     "format": "edi",
+     "sha256": "1a0219e3552dd263cd1a9263801499ce2bec72f3b870f70fe2848ffa4e3460cf",
+     "bytes": 2484
+    }
+   ]
+  },
+  {
    "id": "pd-neut-cwl_y2o3-spodi-y2o3",
    "kind": "structure",
    "name": "Y₂O₃ [Ia-3]",
@@ -549,6 +577,65 @@
      "format": "edi",
      "sha256": "e522aa57216921efff6bb4fea6ccd7d8797e2bf930138579513d4bcd05a62d92",
      "bytes": 441
+    }
+   ]
+  },
+  {
+   "id": "pd-neut-tof_ho2bacuo5-wish-Ho2BaCuO5",
+   "kind": "structure",
+   "name": "Ho₂BaCuO₅ [P2₁'/c] / Ho₂O₃ [Ia-3]",
+   "description": "Four detector bank pairs fitted jointly · Magnetic and displacive symmetry-mode amplitudes · FullProf's example",
+   "formula": "Ba Cu Ho O",
+   "elements": [
+    "Ba",
+    "Cu",
+    "Ho",
+    "O"
+   ],
+   "cell": [
+    12.1614,
+    11.3081,
+    7.11298,
+    90.0,
+    90.0,
+    90.0
+   ],
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "structures/pd-neut-tof_ho2bacuo5-wish-Ho2BaCuO5.edi",
+     "format": "edi",
+     "sha256": "fc55e21ab897830f5ba82f07ce0d13f1a4430d797a067a217f42416b70ceb1e1",
+     "bytes": 15477
+    }
+   ]
+  },
+  {
+   "id": "pd-neut-tof_ho2bacuo5-wish-Ho2O3",
+   "kind": "structure",
+   "name": "Ho₂BaCuO₅ [P2₁'/c] / Ho₂O₃ [Ia-3]",
+   "description": "Four detector bank pairs fitted jointly · Magnetic and displacive symmetry-mode amplitudes · FullProf's example",
+   "formula": "Ho O",
+   "elements": [
+    "Ho",
+    "O"
+   ],
+   "space_group": "I a -3",
+   "cell": [
+    10.5767,
+    10.5767,
+    10.5767,
+    90.0,
+    90.0,
+    90.0
+   ],
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "structures/pd-neut-tof_ho2bacuo5-wish-Ho2O3.edi",
+     "format": "edi",
+     "sha256": "12d3fb6e681932b114ce2edeb3d972d1579a3823a236e97d4890c9135462cd3a",
+     "bytes": 598
     }
    ]
   },
@@ -1357,6 +1444,33 @@
    ]
   },
   {
+   "id": "pd-neut-cwl_nio-d20_synthetic-d20",
+   "kind": "experiment",
+   "name": "NiO [C_c2/c]",
+   "description": "Simulated pattern · Type IV magnetic structure, k = (½, ½, ½)",
+   "formula": "Ni O",
+   "elements": [
+    "Ni",
+    "O"
+   ],
+   "radiation": "neutron",
+   "technique": "powder constant wavelength",
+   "instrument": "D20",
+   "facility": "ILL",
+   "source": "EasyDiffraction",
+   "structures": [
+    "pd-neut-cwl_nio-d20_synthetic-nio"
+   ],
+   "files": [
+    {
+     "path": "experiments/pd-neut-cwl_nio-d20_synthetic-d20.edi",
+     "format": "edi",
+     "sha256": "9c387a2ec1ec047d26f61c888d07749bca4059cf0571fd1239b59b79f4cbada3",
+     "bytes": 23507
+    }
+   ]
+  },
+  {
    "id": "pd-neut-cwl_y2o3-spodi-spodi",
    "kind": "experiment",
    "name": "Y₂O₃ [Ia-3]",
@@ -1518,6 +1632,126 @@
      "format": "edi",
      "sha256": "5bc7d0bae0bd20214d4939b442b4594fe47b8cc0b169ff015ec3b5cc58f01357",
      "bytes": 180093
+    }
+   ]
+  },
+  {
+   "id": "pd-neut-tof_ho2bacuo5-wish-wish_2_9",
+   "kind": "experiment",
+   "name": "Ho₂BaCuO₅ [P2₁'/c] / Ho₂O₃ [Ia-3]",
+   "description": "Four detector bank pairs fitted jointly · Magnetic and displacive symmetry-mode amplitudes · FullProf's example",
+   "formula": "Ba Cu Ho O",
+   "elements": [
+    "Ba",
+    "Cu",
+    "Ho",
+    "O"
+   ],
+   "radiation": "neutron",
+   "technique": "powder time-of-flight",
+   "instrument": "WISH",
+   "facility": "ISIS",
+   "source": "EasyDiffraction",
+   "structures": [
+    "pd-neut-tof_ho2bacuo5-wish-Ho2BaCuO5",
+    "pd-neut-tof_ho2bacuo5-wish-Ho2O3"
+   ],
+   "files": [
+    {
+     "path": "experiments/pd-neut-tof_ho2bacuo5-wish-wish_2_9.edi",
+     "format": "edi",
+     "sha256": "79ebe83fca3846e392f5824a1a262d84d4541491124f2035d6c00a9afe9b972c",
+     "bytes": 226395
+    }
+   ]
+  },
+  {
+   "id": "pd-neut-tof_ho2bacuo5-wish-wish_3_8",
+   "kind": "experiment",
+   "name": "Ho₂BaCuO₅ [P2₁'/c] / Ho₂O₃ [Ia-3]",
+   "description": "Four detector bank pairs fitted jointly · Magnetic and displacive symmetry-mode amplitudes · FullProf's example",
+   "formula": "Ba Cu Ho O",
+   "elements": [
+    "Ba",
+    "Cu",
+    "Ho",
+    "O"
+   ],
+   "radiation": "neutron",
+   "technique": "powder time-of-flight",
+   "instrument": "WISH",
+   "facility": "ISIS",
+   "source": "EasyDiffraction",
+   "structures": [
+    "pd-neut-tof_ho2bacuo5-wish-Ho2BaCuO5",
+    "pd-neut-tof_ho2bacuo5-wish-Ho2O3"
+   ],
+   "files": [
+    {
+     "path": "experiments/pd-neut-tof_ho2bacuo5-wish-wish_3_8.edi",
+     "format": "edi",
+     "sha256": "ddd19d02e8269159d88d5624406ba42fd994fc3a18b2137ce3af17290986fa04",
+     "bytes": 214578
+    }
+   ]
+  },
+  {
+   "id": "pd-neut-tof_ho2bacuo5-wish-wish_4_7",
+   "kind": "experiment",
+   "name": "Ho₂BaCuO₅ [P2₁'/c] / Ho₂O₃ [Ia-3]",
+   "description": "Four detector bank pairs fitted jointly · Magnetic and displacive symmetry-mode amplitudes · FullProf's example",
+   "formula": "Ba Cu Ho O",
+   "elements": [
+    "Ba",
+    "Cu",
+    "Ho",
+    "O"
+   ],
+   "radiation": "neutron",
+   "technique": "powder time-of-flight",
+   "instrument": "WISH",
+   "facility": "ISIS",
+   "source": "EasyDiffraction",
+   "structures": [
+    "pd-neut-tof_ho2bacuo5-wish-Ho2BaCuO5",
+    "pd-neut-tof_ho2bacuo5-wish-Ho2O3"
+   ],
+   "files": [
+    {
+     "path": "experiments/pd-neut-tof_ho2bacuo5-wish-wish_4_7.edi",
+     "format": "edi",
+     "sha256": "b11f83d6b51a701b7642d54c23e42ece8c6910beed83281f2d9ea79174d62309",
+     "bytes": 218668
+    }
+   ]
+  },
+  {
+   "id": "pd-neut-tof_ho2bacuo5-wish-wish_5_6",
+   "kind": "experiment",
+   "name": "Ho₂BaCuO₅ [P2₁'/c] / Ho₂O₃ [Ia-3]",
+   "description": "Four detector bank pairs fitted jointly · Magnetic and displacive symmetry-mode amplitudes · FullProf's example",
+   "formula": "Ba Cu Ho O",
+   "elements": [
+    "Ba",
+    "Cu",
+    "Ho",
+    "O"
+   ],
+   "radiation": "neutron",
+   "technique": "powder time-of-flight",
+   "instrument": "WISH",
+   "facility": "ISIS",
+   "source": "EasyDiffraction",
+   "structures": [
+    "pd-neut-tof_ho2bacuo5-wish-Ho2BaCuO5",
+    "pd-neut-tof_ho2bacuo5-wish-Ho2O3"
+   ],
+   "files": [
+    {
+     "path": "experiments/pd-neut-tof_ho2bacuo5-wish-wish_5_6.edi",
+     "format": "edi",
+     "sha256": "36554d95336738b4a161f4719eb9e1617cc3f209b386712bee25a815d78efc4c",
+     "bytes": 222240
     }
    ]
   },
@@ -3722,6 +3956,30 @@
    ]
   },
   {
+   "id": "pd-neut-cwl_nio-d20_synthetic-d20-data",
+   "kind": "data",
+   "name": "NiO [C_c2/c]",
+   "description": "Simulated pattern · Type IV magnetic structure, k = (½, ½, ½)",
+   "formula": "Ni O",
+   "elements": [
+    "Ni",
+    "O"
+   ],
+   "radiation": "neutron",
+   "technique": "powder constant wavelength",
+   "instrument": "D20",
+   "facility": "ILL",
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "data/pd-neut-cwl_nio-d20_synthetic-d20.xye",
+     "format": "xye",
+     "sha256": "8f98481db705756f567751996ad57882f6ca82af30d72a6b54d7891459d7ceda",
+     "bytes": 22682
+    }
+   ]
+  },
+  {
    "id": "pd-neut-cwl_y2o3-spodi-spodi-data",
    "kind": "data",
    "name": "Y₂O₃ [Ia-3]",
@@ -3862,6 +4120,110 @@
      "format": "xye",
      "sha256": "fd4cff5a4fad656c540b0b50b1d0a1c584cf0b2e7653f36f90bb9270f8c6fc69",
      "bytes": 178306
+    }
+   ]
+  },
+  {
+   "id": "pd-neut-tof_ho2bacuo5-wish-wish_2_9-data",
+   "kind": "data",
+   "name": "Ho₂BaCuO₅ [P2₁'/c] / Ho₂O₃ [Ia-3]",
+   "description": "Four detector bank pairs fitted jointly · Magnetic and displacive symmetry-mode amplitudes · FullProf's example",
+   "formula": "Ba Cu Ho O",
+   "elements": [
+    "Ba",
+    "Cu",
+    "Ho",
+    "O"
+   ],
+   "radiation": "neutron",
+   "technique": "powder time-of-flight",
+   "instrument": "WISH",
+   "facility": "ISIS",
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "data/pd-neut-tof_ho2bacuo5-wish-wish_2_9.xye",
+     "format": "xye",
+     "sha256": "0a25f9846b4ad93671c08f725bb8728a610e1b68cdb87eeff256a3593b86848a",
+     "bytes": 203624
+    }
+   ]
+  },
+  {
+   "id": "pd-neut-tof_ho2bacuo5-wish-wish_3_8-data",
+   "kind": "data",
+   "name": "Ho₂BaCuO₅ [P2₁'/c] / Ho₂O₃ [Ia-3]",
+   "description": "Four detector bank pairs fitted jointly · Magnetic and displacive symmetry-mode amplitudes · FullProf's example",
+   "formula": "Ba Cu Ho O",
+   "elements": [
+    "Ba",
+    "Cu",
+    "Ho",
+    "O"
+   ],
+   "radiation": "neutron",
+   "technique": "powder time-of-flight",
+   "instrument": "WISH",
+   "facility": "ISIS",
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "data/pd-neut-tof_ho2bacuo5-wish-wish_3_8.xye",
+     "format": "xye",
+     "sha256": "e04495a3be86a528dfa43f435f6d13ed0f8917dba80f0c7671b272e61c5dada9",
+     "bytes": 193209
+    }
+   ]
+  },
+  {
+   "id": "pd-neut-tof_ho2bacuo5-wish-wish_4_7-data",
+   "kind": "data",
+   "name": "Ho₂BaCuO₅ [P2₁'/c] / Ho₂O₃ [Ia-3]",
+   "description": "Four detector bank pairs fitted jointly · Magnetic and displacive symmetry-mode amplitudes · FullProf's example",
+   "formula": "Ba Cu Ho O",
+   "elements": [
+    "Ba",
+    "Cu",
+    "Ho",
+    "O"
+   ],
+   "radiation": "neutron",
+   "technique": "powder time-of-flight",
+   "instrument": "WISH",
+   "facility": "ISIS",
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "data/pd-neut-tof_ho2bacuo5-wish-wish_4_7.xye",
+     "format": "xye",
+     "sha256": "5e6079f43c2a7a3dbd1c991716200f106435a949f4fa9a2cc719e33b21966198",
+     "bytes": 196388
+    }
+   ]
+  },
+  {
+   "id": "pd-neut-tof_ho2bacuo5-wish-wish_5_6-data",
+   "kind": "data",
+   "name": "Ho₂BaCuO₅ [P2₁'/c] / Ho₂O₃ [Ia-3]",
+   "description": "Four detector bank pairs fitted jointly · Magnetic and displacive symmetry-mode amplitudes · FullProf's example",
+   "formula": "Ba Cu Ho O",
+   "elements": [
+    "Ba",
+    "Cu",
+    "Ho",
+    "O"
+   ],
+   "radiation": "neutron",
+   "technique": "powder time-of-flight",
+   "instrument": "WISH",
+   "facility": "ISIS",
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "data/pd-neut-tof_ho2bacuo5-wish-wish_5_6.xye",
+     "format": "xye",
+     "sha256": "abe47bb7ee660e8f1d94e2bf0cf015040ea9afa5371bf739eae95a936badc9db",
+     "bytes": 199456
     }
    ]
   },
@@ -5358,6 +5720,119 @@
    }
   },
   {
+   "id": "pd-neut-cwl_nio-d20_synthetic",
+   "kind": "project",
+   "name": "NiO [C_c2/c]",
+   "description": "Simulated pattern · Type IV magnetic structure, k = (½, ½, ½)",
+   "formula": "Ni O",
+   "elements": [
+    "Ni",
+    "O"
+   ],
+   "radiation": "neutron",
+   "technique": "powder constant wavelength",
+   "instrument": "D20",
+   "facility": "ILL",
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "projects/pd-neut-cwl_nio-d20_synthetic.zip",
+     "format": "zip",
+     "sha256": "deb1230ab132d7243e57ece9f84d907cd4c00ea6bf139a422aede733f849871b",
+     "bytes": 8725
+    }
+   ],
+   "case": {
+    "schema": "edi-case/1",
+    "id": "pd-neut-cwl_nio-d20_synthetic",
+    "order": 7,
+    "provenance": "# pd-neut-cwl_nio-d20_synthetic: provenance\n\nThis case holds a **simulated** pattern, not a measurement. edi calculated it from the model below and counting noise\nwas added, so the fit can be checked against the values the pattern came from.\n\n## Sources\n\n- **Data:** simulated, in the `_data` loop of `project/experiments/d20.edi` (1401 points, sha256 of the file as\n  written `3af147f8abc444a3ba6cd79b6c86553adb48c7df784dd3bddd1c27b2712f23b2`), licence BSD-3-Clause as the rest of\n  edi. `tools/cli_projects/build_nio_d20_synthetic.py` writes the whole project: it calculates the generating model\n  below with `python -m edi calc` (crysta `98b5fbb0`), draws Poisson counts from the calculated intensity with\n  NumPy's `default_rng(20261201)`, and gives each point the square root of its counts as its uncertainty. Running it\n  again writes the same file.\n- **Model:** the magnetic structure of NiO as MAGNDATA entry 1.6 describes it (Bilbao Crystallographic Server,\n  https://www.cryst.ehu.eus/magndata/, cited as S. V. Gallego et al., J. Appl. Cryst. 49 (2016) 1750–1776,\n  doi:10.1107/S1600576716012863), from E. Ressouche, N. Kernavanois, L.-P. Regnault and J.-Y. Henry, Physica B\n  385–386 (2006) 394, doi:10.1016/j.physb.2006.05.082. The structure file is written for edi from those published\n  values; the MAGNDATA file itself is not copied. The parent group is Fm-3m (225) with a = 4.175 Å; the magnetic cell\n  is 2a × 2b × 2c (a = 8.35 Å) with k = (½, ½, ½), and the magnetic space group is C_c2/c (BNS 15.90), a Type IV\n  group: 16 of its 32 centring translations reverse time. Ni sits at (0, 0, 0) and O at (¾, ½, 0). The moment follows\n  the published direction (1, 1, −2), on the symmetry form (My, My, Mz). MAGNDATA gives the direction with an\n  arbitrary length; the length used here, 1.91 μB, is chosen for the simulation, close to the values reported for\n  NiO.\n- **Form factor:** Ni²⁺ in the dipole approximation with the ⟨j2⟩ term at 0, so ⟨j0⟩ alone.\n\n## Generating values\n\n| quantity | value |\n| --- | --- |\n| instrument | D20 (ILL) as a constant-wavelength neutron powder diffractometer, wavelength 1.87 Å, 2θ zero 0 |\n| 2θ range | 10° to 150° in steps of 0.1° |\n| profile | Thompson-Cox-Hastings pseudo-Voigt: U 0.27, V −0.59, W 0.41, X 0, Y 0.02, cut-off 8 FWHM |\n| background | flat, 300 counts (two line-segment points at 10° and 150°) |\n| scale | 0.1 |\n| cell | a = b = c = 8.35 Å |\n| displacements | Biso Ni 0.3 Å², O 0.4 Å² |\n| Ni moment | (0.78, 0.78, −1.56) μB, size 1.911 μB |\n\n## The start\n\nThe project starts with three groups of values moved away from the generating ones, and only those are free: the\nscale at 0.07, the Ni moment at (0.5, 0.5, −1.0) μB (the same direction, 1.225 μB), and the Gaussian width W at 0.6.\nW cannot start lower than about 0.33, because with U 0.27 and V −0.59 the Gaussian variance would turn negative near\n2θ = 95°. Everything else is fixed at its generating value.\n\n## Expected values\n\n`python -m edi fit --report machine` on a copy of the project (edi `f3322f55` with this case, crysta `98b5fbb0`)\nends `done` after 4 iterations with reduced χ² 1.0494 and Rwp 5.04 %:\n\n| parameter | generating | start | fitted |\n| --- | --- | --- | --- |\n| scale | 0.1 | 0.07 | 0.09987(28) |\n| W | 0.41 | 0.6 | 0.4093(7) |\n| Ni My (= Mx), μB | 0.78 | 0.5 | 0.72(11) |\n| Ni Mz, μB | −1.56 | −1.0 | −1.598(63) |\n| Ni moment size, μB | 1.911 | 1.225 | 1.896 |\n\n`expected.json` uses the generating values as the references, each within two of edi's standard uncertainties, with\nthe four free parameters. The iterations and reduced χ² are regression pins of edi's own fit.\n",
+    "title": "NiO on D20, simulated pattern",
+    "nav_title": "NiO pd-neut-cwl",
+    "diffraction_lib": {
+     "tutorial": "refine-cosio-d20",
+     "match": "follows"
+    },
+    "tags": [
+     {
+      "facet": "purpose",
+      "value": "refinement",
+      "label": "Fitting"
+     },
+     {
+      "facet": "fittingMode",
+      "value": "single",
+      "label": "Single dataset"
+     },
+     {
+      "facet": "sampleForm",
+      "value": "powder",
+      "label": "pd"
+     },
+     {
+      "facet": "probe",
+      "value": "neutron",
+      "label": "neut"
+     },
+     {
+      "facet": "beamMode",
+      "value": "constant wavelength",
+      "label": "cwl"
+     },
+     {
+      "facet": "scatteringType",
+      "value": "bragg",
+      "label": "Bragg"
+     },
+     {
+      "facet": "structure",
+      "value": "crystal",
+      "label": "Crystal structure"
+     },
+     {
+      "facet": "structure",
+      "value": "magnetic",
+      "label": "Magnetic structure"
+     }
+    ],
+    "structures": [
+     "pd-neut-cwl_nio-d20_synthetic-nio"
+    ],
+    "experiments": [
+     "pd-neut-cwl_nio-d20_synthetic-d20"
+    ],
+    "data": [
+     "pd-neut-cwl_nio-d20_synthetic-d20-data"
+    ],
+    "structure_from": "collection",
+    "data_from": [
+     "collection"
+    ],
+    "section": "Powder",
+    "section_icon": "chart-area",
+    "pin": {
+     "commit": "f3322f55b6bb633350aeedf5e1bb7dbec0f8b636",
+     "reason": "First fit of the new simulated case, measured with python -m edi fit --report machine linked against crysta 98b5fbb0. See PROVENANCE.md.",
+     "kind": "measured",
+     "values": {
+      "iterations": 4.0,
+      "reduced_chi_square": 1.049359238
+     }
+    },
+    "interfaces": [
+     "app",
+     "python",
+     "cli"
+    ],
+    "tutorials": {
+     "python": "docs/user/tutorials/pd-neut-cwl_nio-d20_synthetic.ipynb",
+     "app": "pd-neut-cwl_nio-d20_synthetic",
+     "app_docs": "website/surfaces/docs/application/tutorials/cases/pd-neut-cwl_nio-d20_synthetic.md",
+     "cli_docs": "docs/user/cli/pd-neut-cwl_nio-d20_synthetic/index.md"
+    }
+   }
+  },
+  {
    "id": "pd-neut-cwl_y2o3-spodi",
    "kind": "project",
    "name": "Y₂O₃ [Ia-3]",
@@ -5854,6 +6329,130 @@
      "app": "pd-neut-tof_ferrite-austenite-beer",
      "app_docs": "docs/user/app/pd-neut-tof_ferrite-austenite-beer.md",
      "cli_docs": "docs/user/cli/pd-neut-tof_ferrite-austenite-beer/index.md"
+    }
+   }
+  },
+  {
+   "id": "pd-neut-tof_ho2bacuo5-wish",
+   "kind": "project",
+   "name": "Ho₂BaCuO₅ [P2₁'/c] / Ho₂O₃ [Ia-3]",
+   "description": "Four detector bank pairs fitted jointly · Magnetic and displacive symmetry-mode amplitudes · FullProf's example",
+   "formula": "Ba Cu Ho O",
+   "elements": [
+    "Ba",
+    "Cu",
+    "Ho",
+    "O"
+   ],
+   "radiation": "neutron",
+   "technique": "powder time-of-flight",
+   "instrument": "WISH",
+   "facility": "ISIS",
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "projects/pd-neut-tof_ho2bacuo5-wish.zip",
+     "format": "zip",
+     "sha256": "5f861f3aa19b8adc1b81f6f0a9a26abfc36b12c3dd3a280d78daa451eca1a57b",
+     "bytes": 440766
+    }
+   ],
+   "case": {
+    "schema": "edi-case/1",
+    "id": "pd-neut-tof_ho2bacuo5-wish",
+    "order": 16,
+    "provenance": "# pd-neut-tof_ho2bacuo5-wish: provenance\n\nThis case is FullProf's own Ho<sub>2</sub>BaCuO<sub>5</sub> example, measured on WISH at ISIS at 1.5 K. edi opens it\nfrom FullProf's control file and data, and the reference values are FullProf's refinement of the same files.\n\n## Sources\n\n- **Archive:** `Examples/FP_test.tgz` of the FullProf Suite (https://www.ill.eu/sites/fullprof/php/downloads.html),\n  sha256 `454e9ef39c4f3151ff8efb0deebfca94c16aa68225d58ba43c47a4627a1ebf7c`, folder `Ho2BaCuO5/TOF/`. The files are\n  credited to FullProf (J. Rodríguez-Carvajal, ILL) and copied unchanged into `fullprof/`:\n\n| file | what it is | sha256 |\n| --- | --- | --- |\n| `Ho2BaCuO5_1p5K_modes.pcr` | FullProf's control file: both phases, four patterns, the refined state | `ca92625d945bba9f7ed23aa214808806016c94b0ae2765d02939c9ce2a654b37` |\n| `44565-5_6raw.gss` | WISH bank pair 5/6, 2θ 152.83° | `2709cff7d6ed136358ab9492390da27249134168d3bb48eebd7d4485b58f273f` |\n| `44565-4_7raw.gss` | WISH bank pair 4/7, 2θ 121.66° | `9bfadc37f3dc08ba76057a523c7b64415110c54473ebade58ed1f4c396a21946` |\n| `44565-3_8raw.gss` | WISH bank pair 3/8, 2θ 90° | `db31000d43c81e2a6d8d8a2a2a7e70a6021aa7516d5d4f58584ad7e9d4fc4319` |\n| `44565-2_9raw.gss` | WISH bank pair 2/9, 2θ 58.33° | `a7469795e4645ef93843bbc1e6de21f76e6b05b2baf101190590d0c98122b4fa` |\n| `TOF_irf_LookUpTable.irf` | WISH instrument resolution, lookup table | `60f40070bb9ac5bb33cf035568f2b3b547190c565eba7b3775db5eafbffe76e0` |\n| `TOF_irf_ShapePar.irf` | WISH instrument resolution, shape parameters | `148b718c514950b6d4839ae88977f663d98d3bb7529a30a4e4b53fb8f69c3641` |\n\n- **Project:** `project/` is what edi writes when it opens the control file (`edi.Project.load` on the `.pcr`, then\n  `save_as`). Three things were then set by hand: the project name, title and description in `project.edi`; each\n  experiment's name after its bank pair (`wish_5_6`, `wish_4_7`, `wish_3_8`, `wish_2_9`, in the order of the `.pcr`);\n  and each experiment's instrument (WISH, ISIS), dimensionality and polarisation. No physical value was changed.\n- **Model:** the nuclear structure is described by the displacive symmetry modes of the parent group Pnma, and the\n  magnetic order by the magnetic modes of the irreducible representations mY1 (k = (0, ½, 0)) and mGM4-, in the\n  magnetic space group P2<sub>1</sub>'/c (P112<sub>1</sub>'/a in the setting of the `.pcr`). Ho<sub>2</sub>O<sub>3</sub>\n  (Ia-3) is a small impurity phase.\n\n## Reference values\n\nFullProf 8.50 (Jun2026-ILL JRC) refined the control file as distributed. It reports 248 refined parameters and a\nglobal χ² of 24.0. FullProf states the magnetic amplitudes in its own convention. A magnetic mode acts on eight sites\nof the primitive magnetic cell, so edi's amplitude is FullProf's times √8, times the ratio of the fitted to the\nparent lattice length along that mode's axis. The standard uncertainties convert the same way. FullProf holds four\namplitudes at zero (A7, A10, A11, A12); the project keeps them fixed.\n\n| mode | FullProf name | FullProf | as edi states it | its uncertainty | edi fit |\n| --- | --- | --- | --- | --- | --- |\n| 1 | A1_mY1 | 0.5359(598) | 1.5155 | 0.1690 | 1.5171 |\n| 2 | A2_mY1 | 5.0264(2992) | 14.2105 | 0.8460 | 14.2277 |\n| 3 | A3_mY1 | −1.1253(751) | −3.1825 | 0.2125 | −3.1875 |\n| 4 | A4_mY1 | 0.0526(419) | 0.1488 | 0.1184 | 0.1479 |\n| 5 | A5_mY1 | −0.0346(215) | −0.0977 | 0.0609 | −0.1014 |\n| 6 | A6_mY1 | 0.0608(345) | 0.1718 | 0.0976 | 0.1778 |\n| 8 | A8_mY1 | −0.5843(434) | −1.6520 | 0.1227 | −1.6487 |\n| 9 | A9_mY1 | 0.0667(355) | 0.1887 | 0.1003 | 0.1917 |\n| 13 | A13_mGM4- | 2.4334(1478) | 6.8797 | 0.4177 | 6.8871 |\n| 14 | A14_mGM4- | 1.9651(1182) | 5.5578 | 0.3343 | 5.5594 |\n| 15 | A15_mGM4- | 0.9348(614) | 2.6428 | 0.1737 | 2.6475 |\n| 16 | A16_mGM4- | −8.6984(4999) | −24.6011 | 1.4139 | −24.6119 |\n| 17 | A17_mGM4- | −0.0285(232) | −0.0807 | 0.0656 | −0.0760 |\n| 18 | A18_mGM4- | 0.4495(321) | 1.2712 | 0.0909 | 1.2763 |\n\n## Expected values\n\n`python -m edi fit project --dry --report machine --verbosity full` (edi `b33c0787`, crysta `72fc164a`) fits the four\npatterns jointly with FullProf's 248 free parameters. It ends `done` after 1 iteration, on 13 426 of the 16 319\npoints (the others are in FullProf's excluded regions), with reduced χ² 5.732 and Rwp 3.16 %. It takes about one\nminute.\n\n`expected.json` uses FullProf's amplitudes as references, each within FullProf's own standard uncertainty, and\nFullProf's count of free parameters. Every amplitude lands within 0.07 of that uncertainty. The iterations, the\nfitted points, the reduced χ² and Rwp are regression pins of edi's own fit.\n\nedi's reduced χ² and FullProf's global χ² are not the same quantity, so they are not compared. FullProf 8.50 also\nevaluates the cylinder absorption of every pattern at the last pattern's angle, where edi uses each bank's own angle;\nthis moves the calculated profile of the high-angle banks by up to 2.7 % and is why the fit is compared on the\namplitudes, not on FullProf's calculated profile.\n",
+    "title": "Ho₂BaCuO₅ on WISH",
+    "nav_title": "Ho₂BaCuO₅ pd-neut-tof",
+    "diffraction_lib": {
+     "tutorial": "refine-ncaf-wish",
+     "match": "follows"
+    },
+    "tags": [
+     {
+      "facet": "purpose",
+      "value": "refinement",
+      "label": "Fitting"
+     },
+     {
+      "facet": "fittingMode",
+      "value": "joint",
+      "label": "Joint"
+     },
+     {
+      "facet": "sampleForm",
+      "value": "powder",
+      "label": "pd"
+     },
+     {
+      "facet": "probe",
+      "value": "neutron",
+      "label": "neut"
+     },
+     {
+      "facet": "beamMode",
+      "value": "time-of-flight",
+      "label": "tof"
+     },
+     {
+      "facet": "scatteringType",
+      "value": "bragg",
+      "label": "Bragg"
+     },
+     {
+      "facet": "structure",
+      "value": "crystal",
+      "label": "Crystal structure"
+     },
+     {
+      "facet": "structure",
+      "value": "magnetic",
+      "label": "Magnetic structure"
+     }
+    ],
+    "structures": [
+     "pd-neut-tof_ho2bacuo5-wish-Ho2BaCuO5",
+     "pd-neut-tof_ho2bacuo5-wish-Ho2O3"
+    ],
+    "experiments": [
+     "pd-neut-tof_ho2bacuo5-wish-wish_2_9",
+     "pd-neut-tof_ho2bacuo5-wish-wish_3_8",
+     "pd-neut-tof_ho2bacuo5-wish-wish_4_7",
+     "pd-neut-tof_ho2bacuo5-wish-wish_5_6"
+    ],
+    "data": [
+     "pd-neut-tof_ho2bacuo5-wish-wish_2_9-data",
+     "pd-neut-tof_ho2bacuo5-wish-wish_3_8-data",
+     "pd-neut-tof_ho2bacuo5-wish-wish_4_7-data",
+     "pd-neut-tof_ho2bacuo5-wish-wish_5_6-data"
+    ],
+    "structure_from": "collection",
+    "data_from": [
+     "collection"
+    ],
+    "section": "Multiple datasets",
+    "section_icon": "layer-group",
+    "pin": {
+     "commit": "b33c078761f25d7979211c203167be28151aac2d",
+     "reason": "First fit of the FullProf WISH example, measured with python -m edi fit --report machine linked against crysta 72fc164a2. See PROVENANCE.md.",
+     "kind": "measured",
+     "values": {
+      "iterations": 1.0,
+      "n_points_fitted": 13426.0,
+      "reduced_chi_square": 5.732052006,
+      "rwp": 0.03157760219
+     }
+    },
+    "interfaces": [
+     "app",
+     "python",
+     "cli"
+    ],
+    "tutorials": {
+     "python": "docs/user/tutorials/pd-neut-tof_ho2bacuo5-wish.ipynb",
+     "app": "pd-neut-tof_ho2bacuo5-wish",
+     "app_docs": "website/surfaces/docs/application/tutorials/cases/pd-neut-tof_ho2bacuo5-wish.md",
+     "cli_docs": "docs/user/cli/pd-neut-tof_ho2bacuo5-wish/index.md"
     }
    }
   },

@@ -1,0 +1,15 @@
+{
+ "id": "pd-neut-cwl_nio-d20_synthetic",
+ "elements": [
+  "Ni",
+  "O"
+ ],
+ "formula": "Ni O",
+ "name": "NiO [C_c2/c]",
+ "description": "Simulated pattern · Type IV magnetic structure, k = (½, ½, ½)",
+ "radiation": "neutron",
+ "technique": "powder constant wavelength",
+ "instrument": "D20",
+ "facility": "ILL",
+ "source": "EasyDiffraction"
+}

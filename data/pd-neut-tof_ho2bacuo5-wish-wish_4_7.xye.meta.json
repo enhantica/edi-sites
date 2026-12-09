@@ -1,0 +1,17 @@
+{
+ "id": "pd-neut-tof_ho2bacuo5-wish-wish_4_7-data",
+ "elements": [
+  "Ba",
+  "Cu",
+  "Ho",
+  "O"
+ ],
+ "formula": "Ba Cu Ho O",
+ "name": "Ho₂BaCuO₅ [P2₁'/c] / Ho₂O₃ [Ia-3]",
+ "description": "Four detector bank pairs fitted jointly · Magnetic and displacive symmetry-mode amplitudes · FullProf's example",
+ "radiation": "neutron",
+ "technique": "powder time-of-flight",
+ "instrument": "WISH",
+ "facility": "ISIS",
+ "source": "EasyDiffraction"
+}
