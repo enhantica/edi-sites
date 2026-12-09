@@ -8065,6 +8065,268 @@
      "bytes": 29985674
     }
    ]
+  },
+  {
+   "id": "pd-xray-cwl_ceo2-round-robin-annealed",
+   "kind": "structure",
+   "name": "CeO₂ [Fm-3m]",
+   "description": "Size-strain round robin · instrument from a standard",
+   "formula": "Ce O",
+   "elements": [
+    "Ce",
+    "O"
+   ],
+   "space_group": "F m -3 m",
+   "cell": [
+    5.411,
+    5.411,
+    5.411,
+    90.0,
+    90.0,
+    90.0
+   ],
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "structures/pd-xray-cwl_ceo2-round-robin-annealed.edi",
+     "format": "edi",
+     "sha256": "9a66dd50e567d14e82b5a1cdd0f2d31bcc2f11ea218207db69a073c68b5f9507",
+     "bytes": 529
+    }
+   ]
+  },
+  {
+   "id": "pd-xray-cwl_ceo2-round-robin-broadened",
+   "kind": "structure",
+   "name": "CeO₂ [Fm-3m]",
+   "description": "Size-strain round robin · instrument from a standard",
+   "formula": "Ce O",
+   "elements": [
+    "Ce",
+    "O"
+   ],
+   "space_group": "F m -3 m",
+   "cell": [
+    5.41293,
+    5.41293,
+    5.41293,
+    90.0,
+    90.0,
+    90.0
+   ],
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "structures/pd-xray-cwl_ceo2-round-robin-broadened.edi",
+     "format": "edi",
+     "sha256": "75bd37e43bc9b7128ee564feb53a56aa9ea5e46770700f55d8a52523a704ec7c",
+     "bytes": 536
+    }
+   ]
+  },
+  {
+   "id": "pd-xray-cwl_ceo2-round-robin-sample",
+   "kind": "experiment",
+   "name": "CeO₂ [Fm-3m]",
+   "description": "Size-strain round robin · instrument from a standard",
+   "formula": "Ce O",
+   "elements": [
+    "Ce",
+    "O"
+   ],
+   "radiation": "xray",
+   "technique": "powder constant wavelength",
+   "source": "EasyDiffraction",
+   "structures": [
+    "pd-xray-cwl_ceo2-round-robin-broadened"
+   ],
+   "files": [
+    {
+     "path": "experiments/pd-xray-cwl_ceo2-round-robin-sample.edi",
+     "format": "edi",
+     "sha256": "90f9b715d33fd7acdd18de104f54bfeb790e05c0cb62c6a16b99ef5c9374d088",
+     "bytes": 435040
+    }
+   ]
+  },
+  {
+   "id": "pd-xray-cwl_ceo2-round-robin-standard",
+   "kind": "experiment",
+   "name": "CeO₂ [Fm-3m]",
+   "description": "Size-strain round robin · instrument from a standard",
+   "formula": "Ce O",
+   "elements": [
+    "Ce",
+    "O"
+   ],
+   "radiation": "xray",
+   "technique": "powder constant wavelength",
+   "source": "EasyDiffraction",
+   "structures": [
+    "pd-xray-cwl_ceo2-round-robin-annealed"
+   ],
+   "files": [
+    {
+     "path": "experiments/pd-xray-cwl_ceo2-round-robin-standard.edi",
+     "format": "edi",
+     "sha256": "16addc8507658f8f4316d4655a2cfe3a2f720c5d2a574b2fd6ac1cb94fa1a698",
+     "bytes": 420661
+    }
+   ]
+  },
+  {
+   "id": "pd-xray-cwl_ceo2-round-robin-sample-data",
+   "kind": "data",
+   "name": "CeO₂ [Fm-3m]",
+   "description": "Size-strain round robin · instrument from a standard",
+   "formula": "Ce O",
+   "elements": [
+    "Ce",
+    "O"
+   ],
+   "radiation": "xray",
+   "technique": "powder constant wavelength",
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "data/pd-xray-cwl_ceo2-round-robin-sample.xye",
+     "format": "xye",
+     "sha256": "4248b6cec4d68b1a1ed3c20981f891bd5b6527879908d914f710d1c5170e05e1",
+     "bytes": 366903
+    }
+   ]
+  },
+  {
+   "id": "pd-xray-cwl_ceo2-round-robin-standard-data",
+   "kind": "data",
+   "name": "CeO₂ [Fm-3m]",
+   "description": "Size-strain round robin · instrument from a standard",
+   "formula": "Ce O",
+   "elements": [
+    "Ce",
+    "O"
+   ],
+   "radiation": "xray",
+   "technique": "powder constant wavelength",
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "data/pd-xray-cwl_ceo2-round-robin-standard.xye",
+     "format": "xye",
+     "sha256": "168d803cc3ce54885aa41459996f84cbdbe57db8b85935907738f6f91863c6a0",
+     "bytes": 352714
+    }
+   ]
+  },
+  {
+   "id": "pd-xray-cwl_ceo2-round-robin",
+   "kind": "project",
+   "name": "CeO₂ [Fm-3m]",
+   "description": "Size-strain round robin · instrument from a standard",
+   "formula": "Ce O",
+   "elements": [
+    "Ce",
+    "O"
+   ],
+   "radiation": "xray",
+   "technique": "powder constant wavelength",
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "projects/pd-xray-cwl_ceo2-round-robin.zip",
+     "format": "zip",
+     "sha256": "16634902073c74e16767742c179ee624738a75eb2c177a58e9dfa613c05399e7",
+     "bytes": 238146
+    }
+   ],
+   "case": {
+    "schema": "edi-case/1",
+    "id": "pd-xray-cwl_ceo2-round-robin",
+    "order": 20,
+    "provenance": "# pd-xray-cwl_ceo2-round-robin — provenance\n\n**Built, not copied**, by `tools/cli_projects/build_ceo2_round_robin.py` from two files of the round robin.\n\n## Sources\n\n| file | what | sha256 |\n| --- | --- | --- |\n| `lebailsh.xy` | the annealed standard measured in Le Mans: 13 001 points, 20° to 150° in steps of 0.01° | `68f40c766077489fc57f0a4de8f3e1ea689645bc8179ccbed8f56878e9722f5b` |\n| `lebailbr.xy` | the broadened sample measured in Le Mans, the same range and step | `60f6d32786d79b27600699619b2f98e80596a679bcdfab1bdf6c399d71b4b3e3` |\n\nThe files are the round robin's \"representative\" patterns, published with D. Balzar et al., J. Appl. Cryst. 37, 911\n(2004). Each uncertainty is the square root of its count.\n\n## The model\n\nThe structures are the round robin's: Fm-3m, a ≈ 5.41 Å, Ce on 4a and O on 8c, one structure per powder. The\ndisplacements are fixed at 0.3 and 0.6 Å²: fitted on these laboratory data without an absorption or roughness term,\nCe's goes negative. The instrument is the paper's Table 1: Cu Kα1 and Kα2 at the ratio 0.5 and a graphite\nmonochromator in the diffracted beam (2θ_M 26.57°). The profile is the TCH pseudo-Voigt; the background a 6-term\nChebyshev polynomial.\n\n## The start\n\nThe standard's U, V, W, X and Y, its scale, zero and background and the cell of **annealed** are free: 14\nparameters. The sample's parameters are fixed: its scale, zero, background and the cell of **broadened** at the values\nof the builder's fit of the sample with the instrument file, its widths at the defaults until the instrument file is\nloaded, Size L and Size G at 0.1° and 0.03°². The fitting mode is joint, the one the app offers for two experiments.\n\n## Expected values\n\n| quantity | kind | value | source |\n| --- | --- | --- | --- |\n| `n_points_fitted` | reference | 26002 | the points of the two files |\n| `n_free` | reference | 14 | this project's declaration |\n| `iterations`, `reduced_chi_square`, `rwp` | regression pin | 3, 16.79263271, 0.1743117428 | edi `python -m edi fit --dry --report machine`, measured 2026-12-05 |\n\nThe reduced chi-square includes the sample, whose widths are not yet the instrument's. The pins gate drift only.\n",
+    "title": "CeO₂ round robin on a laboratory diffractometer",
+    "nav_title": "CeO₂ round robin pd-xray-cwl",
+    "diffraction_lib": {
+     "tutorial": "refine-pbso4-xray",
+     "match": "follows"
+    },
+    "tags": [
+     {
+      "facet": "purpose",
+      "value": "refinement",
+      "label": "Fitting"
+     },
+     {
+      "facet": "fittingMode",
+      "value": "joint",
+      "label": "Joint"
+     },
+     {
+      "facet": "sampleForm",
+      "value": "powder",
+      "label": "pd"
+     },
+     {
+      "facet": "probe",
+      "value": "xray",
+      "label": "xray"
+     },
+     {
+      "facet": "beamMode",
+      "value": "constant wavelength",
+      "label": "cwl"
+     },
+     {
+      "facet": "scatteringType",
+      "value": "bragg",
+      "label": "Bragg"
+     },
+     {
+      "facet": "structure",
+      "value": "crystal",
+      "label": "Crystal structure"
+     }
+    ],
+    "structures": [
+     "pd-xray-cwl_ceo2-round-robin-annealed",
+     "pd-xray-cwl_ceo2-round-robin-broadened"
+    ],
+    "experiments": [
+     "pd-xray-cwl_ceo2-round-robin-sample",
+     "pd-xray-cwl_ceo2-round-robin-standard"
+    ],
+    "data": [
+     "pd-xray-cwl_ceo2-round-robin-sample-data",
+     "pd-xray-cwl_ceo2-round-robin-standard-data"
+    ],
+    "structure_from": "collection",
+    "data_from": [
+     "collection"
+    ],
+    "section": "Multiple datasets",
+    "section_icon": "layer-group",
+    "pin": {
+     "commit": "5c1d1ed4a0fbc0157c47eaa18387bda80c975508",
+     "reason": "First fit of the new round-robin case, measured with python -m edi fit --dry --report machine. See PROVENANCE.md.",
+     "kind": "measured",
+     "values": {
+      "iterations": 3.0,
+      "reduced_chi_square": 16.79263271,
+      "rwp": 0.1743117428
+     }
+    },
+    "interfaces": [
+     "app",
+     "python",
+     "cli"
+    ],
+    "tutorials": {
+     "python": "docs/user/tutorials/pd-xray-cwl_ceo2-round-robin.ipynb",
+     "app": "pd-xray-cwl_ceo2-round-robin",
+     "app_docs": "website/surfaces/docs/application/tutorials/cases/pd-xray-cwl_ceo2-round-robin.md",
+     "cli_docs": "docs/user/cli/pd-xray-cwl_ceo2-round-robin/index.md"
+    }
+   }
   }
  ]
 }
