@@ -1,0 +1,13 @@
+{
+ "elements": [
+  "Ce",
+  "O"
+ ],
+ "formula": "Ce O",
+ "name": "lemans.irf",
+ "description": "Size-strain round robin · the sample",
+ "radiation": "xray",
+ "technique": "powder constant wavelength",
+ "source": "EasyDiffraction",
+ "id": "pd-xray-cwl_ceo2-round-robin_sample-lemans"
+}

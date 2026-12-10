@@ -1,0 +1,13 @@
+{
+ "id": "pd-xray-cwl_ceo2-round-robin_sample-sample-data",
+ "elements": [
+  "Ce",
+  "O"
+ ],
+ "formula": "Ce O",
+ "name": "CeO₂ [Fm-3m]",
+ "description": "Size-strain round robin · the sample",
+ "radiation": "xray",
+ "technique": "powder constant wavelength",
+ "source": "EasyDiffraction"
+}
