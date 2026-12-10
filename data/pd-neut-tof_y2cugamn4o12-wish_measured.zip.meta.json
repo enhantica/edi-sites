@@ -1,0 +1,24 @@
+{
+ "id": "pd-neut-tof_y2cugamn4o12-wish_measured",
+ "elements": [
+  "Cu",
+  "Ga",
+  "Mn",
+  "O",
+  "Y"
+ ],
+ "formula": "Cu Ga Mn O Y",
+ "name": "Y₂CuGaMn₄O₁₂ [P4₂/nmc]",
+ "description": "160 GSAS files as measured · 32 temperatures × 5 bank pairs",
+ "radiation": "neutron",
+ "technique": "powder time-of-flight",
+ "instrument": "WISH",
+ "facility": "ISIS",
+ "source": "EasyDiffraction",
+ "authors": "A. A. Belik, D. D. Khalyavin, Y. Matsushita, K. Yamaura",
+ "journal": "Inorg. Chem.",
+ "volume": "61",
+ "first_page": "14428",
+ "year": "2022",
+ "doi": "10.1021/acs.inorgchem.2c02343"
+}

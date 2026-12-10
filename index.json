@@ -935,6 +935,78 @@
    ]
   },
   {
+   "id": "pd-neut-tof_y2cugamn4o12-wish_scan-32p-magnetic",
+   "kind": "structure",
+   "name": "Y₂CuGaMn₄O₁₂ [P4₂/nmc]",
+   "description": "Magnetic oxide · 32 temperatures × 4 banks · Joint fits",
+   "formula": "Cu Mn",
+   "elements": [
+    "Cu",
+    "Mn"
+   ],
+   "cell": [
+    7.329217,
+    7.329217,
+    7.655012,
+    90.0,
+    90.0,
+    90.0
+   ],
+   "source": "EasyDiffraction",
+   "authors": "A. A. Belik, D. D. Khalyavin, Y. Matsushita, K. Yamaura",
+   "journal": "Inorg. Chem.",
+   "volume": "61",
+   "first_page": "14428",
+   "year": "2022",
+   "doi": "10.1021/acs.inorgchem.2c02343",
+   "files": [
+    {
+     "path": "structures/pd-neut-tof_y2cugamn4o12-wish_scan-32p-magnetic.edi",
+     "format": "edi",
+     "sha256": "5c93880643cdf33fbffe4425b4db17d4d0e76289da69a8919de0e86a2a0e7d76",
+     "bytes": 6225
+    }
+   ]
+  },
+  {
+   "id": "pd-neut-tof_y2cugamn4o12-wish_scan-32p-y2cugamn4o12",
+   "kind": "structure",
+   "name": "Y₂CuGaMn₄O₁₂ [P4₂/nmc]",
+   "description": "Magnetic oxide · 32 temperatures × 4 banks · Joint fits",
+   "formula": "Cu Ga Mn O Y",
+   "elements": [
+    "Cu",
+    "Ga",
+    "Mn",
+    "O",
+    "Y"
+   ],
+   "space_group": "P 42/n m c",
+   "cell": [
+    7.329217,
+    7.329217,
+    7.655012,
+    90.0,
+    90.0,
+    90.0
+   ],
+   "source": "EasyDiffraction",
+   "authors": "A. A. Belik, D. D. Khalyavin, Y. Matsushita, K. Yamaura",
+   "journal": "Inorg. Chem.",
+   "volume": "61",
+   "first_page": "14428",
+   "year": "2022",
+   "doi": "10.1021/acs.inorgchem.2c02343",
+   "files": [
+    {
+     "path": "structures/pd-neut-tof_y2cugamn4o12-wish_scan-32p-y2cugamn4o12.edi",
+     "format": "edi",
+     "sha256": "96bc62e7ebe781118126b4a04cf3b7497ccf39dc06b30f2958784d6c55391d58",
+     "bytes": 13812
+    }
+   ]
+  },
+  {
    "id": "pd-neut-xray-cwl_pbso4-d1a-lab-pbso4",
    "kind": "structure",
    "name": "PbSO₄ [Pnma]",
@@ -2389,6 +2461,43 @@
      "format": "edi",
      "sha256": "3eb2e6d877ff7ca7bcd71d4d4d32c9fee5b9da6390e0812064841ffa9b4bbccf",
      "bytes": 97296
+    }
+   ]
+  },
+  {
+   "id": "pd-neut-tof_y2cugamn4o12-wish_scan-32p-wish",
+   "kind": "experiment",
+   "name": "Y₂CuGaMn₄O₁₂ [P4₂/nmc]",
+   "description": "Magnetic oxide · 32 temperatures × 4 banks · Joint fits",
+   "formula": "Cu Ga Mn O Y",
+   "elements": [
+    "Cu",
+    "Ga",
+    "Mn",
+    "O",
+    "Y"
+   ],
+   "radiation": "neutron",
+   "technique": "powder time-of-flight",
+   "instrument": "WISH",
+   "facility": "ISIS",
+   "source": "EasyDiffraction",
+   "authors": "A. A. Belik, D. D. Khalyavin, Y. Matsushita, K. Yamaura",
+   "journal": "Inorg. Chem.",
+   "volume": "61",
+   "first_page": "14428",
+   "year": "2022",
+   "doi": "10.1021/acs.inorgchem.2c02343",
+   "structures": [
+    "pd-neut-tof_y2cugamn4o12-wish_scan-32p-y2cugamn4o12",
+    "pd-neut-tof_y2cugamn4o12-wish_scan-32p-magnetic"
+   ],
+   "files": [
+    {
+     "path": "experiments/pd-neut-tof_y2cugamn4o12-wish_scan-32p-wish.edi",
+     "format": "edi",
+     "sha256": "3c0e31ae44bfe5c54e19b5f20679506c632704fbba0818f97886258fbf6006b7",
+     "bytes": 792449
     }
    ]
   },
@@ -5074,6 +5183,39 @@
      "format": "xye",
      "sha256": "f832db3d56b8d5e635d41fa6aca627f1d18f130b91b7e716c7e0fffe6ca12a0d",
      "bytes": 95744
+    }
+   ]
+  },
+  {
+   "id": "pd-neut-tof_y2cugamn4o12-wish_measured",
+   "kind": "data",
+   "name": "Y₂CuGaMn₄O₁₂ [P4₂/nmc]",
+   "description": "160 GSAS files as measured · 32 temperatures × 5 bank pairs",
+   "formula": "Cu Ga Mn O Y",
+   "elements": [
+    "Cu",
+    "Ga",
+    "Mn",
+    "O",
+    "Y"
+   ],
+   "radiation": "neutron",
+   "technique": "powder time-of-flight",
+   "instrument": "WISH",
+   "facility": "ISIS",
+   "source": "EasyDiffraction",
+   "authors": "A. A. Belik, D. D. Khalyavin, Y. Matsushita, K. Yamaura",
+   "journal": "Inorg. Chem.",
+   "volume": "61",
+   "first_page": "14428",
+   "year": "2022",
+   "doi": "10.1021/acs.inorgchem.2c02343",
+   "files": [
+    {
+     "path": "data/pd-neut-tof_y2cugamn4o12-wish_measured.zip",
+     "format": "zip",
+     "sha256": "16bfd449489c5760969bdd4beff4615089150b0ab4391a2458abf4bf7798bdde",
+     "bytes": 11792048
     }
    ]
   },
@@ -7973,6 +8115,39 @@
      "cli_docs": "docs/user/cli/pd-neut-tof_si-sepd_ikeda-carpenter/index.md"
     }
    }
+  },
+  {
+   "id": "pd-neut-tof_y2cugamn4o12-wish_scan-32p",
+   "kind": "project",
+   "name": "Y₂CuGaMn₄O₁₂ [P4₂/nmc]",
+   "description": "Magnetic oxide · 32 temperatures × 4 banks · Joint fits",
+   "formula": "Cu Ga Mn O Y",
+   "elements": [
+    "Cu",
+    "Ga",
+    "Mn",
+    "O",
+    "Y"
+   ],
+   "radiation": "neutron",
+   "technique": "powder time-of-flight",
+   "instrument": "WISH",
+   "facility": "ISIS",
+   "source": "EasyDiffraction",
+   "authors": "A. A. Belik, D. D. Khalyavin, Y. Matsushita, K. Yamaura",
+   "journal": "Inorg. Chem.",
+   "volume": "61",
+   "first_page": "14428",
+   "year": "2022",
+   "doi": "10.1021/acs.inorgchem.2c02343",
+   "files": [
+    {
+     "path": "projects/pd-neut-tof_y2cugamn4o12-wish_scan-32p.zip",
+     "format": "zip",
+     "sha256": "676b3b53f6b0e5b0cf5488a7cff6ad9bb9f3008669e1487a89ab98f5ed9ffc7e",
+     "bytes": 10816784
+    }
+   ]
   },
   {
    "id": "pd-neut-xray-cwl_pbso4-d1a-lab",
