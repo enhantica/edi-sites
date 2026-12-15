@@ -1,1997 +1,310 @@
 {
-  "schema": "edi.releases/1",
-  "baseline_commit": "2327853b85b27428dfaddab885b3a9a7c6ee5c69",
+  "schema": "edi.preview-releases/1",
+  "sequence": "calendar",
   "releases": [
     {
-      "version": "2026.11.0",
-      "date": "2026-11-10",
-      "commit": "e9334c7713570499c3a02e4010c0832ce46d44fd",
-      "notes": {
-        "Added": [
-          {
-            "title": "This is the first release of the new EasyDiffraction, based on crysta",
-            "pull_request": 3,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ]
-          }
-        ],
-        "Fixed": [],
-        "Changed": []
-      }
-    },
-    {
-      "version": "2026.11.8",
-      "date": "2026-11-11",
-      "commit": "19a185cad542a0e6d980b8eb513e0ba16cf092eb",
-      "notes": {
-        "Added": [
-          {
-            "title": "Survey, GUI and docs updates for the next release",
-            "pull_request": 34,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python"
-            ]
-          }
-        ],
-        "Fixed": [],
-        "Changed": []
-      }
-    },
-    {
-      "version": "2026.11.9",
-      "date": "2026-11-11",
-      "commit": "b665bb8f7f66aa43269a426fec07e2a3d78bb0bd",
-      "notes": {
-        "Added": [
-          {
-            "title": "Docs screenshots, tutorial fixes and edi's DOI",
-            "pull_request": 45,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python"
-            ]
-          }
-        ],
-        "Fixed": [],
-        "Changed": []
-      }
-    },
-    {
-      "version": "2026.11.10",
-      "date": "2026-11-11",
-      "commit": "e440f08e0be1ef4383d3663070a2342838f5dbe8",
-      "notes": {
-        "Added": [
-          {
-            "title": "Survey notice, download buttons, assistant start errors and tags",
-            "pull_request": 48,
-            "interfaces": [
-              "desktop",
-              "web"
-            ]
-          }
-        ],
-        "Fixed": [],
-        "Changed": []
-      }
-    },
-    {
-      "version": "2026.11.11",
-      "date": "2026-11-11",
-      "commit": "c453212441057d172e4ce97bd9f1928103440b7f",
-      "notes": {
-        "Added": [],
-        "Fixed": [
-          {
-            "title": "Find Qt from the macOS assistant guard",
-            "pull_request": 49,
-            "interfaces": [
-              "desktop"
-            ]
-          }
-        ],
-        "Changed": []
-      }
-    },
-    {
-      "version": "2026.11.12",
-      "date": "2026-11-12",
-      "commit": "fd84ffc00c1672f8f3c4f206b2f198f520e4e858",
-      "notes": {
-        "Added": [
-          {
-            "title": "Tutorials in fewer clear steps, consistent numbers and GUI fixes",
-            "pull_request": 55,
-            "interfaces": [
-              "desktop",
-              "web"
-            ]
-          }
-        ],
-        "Fixed": [
-          {
-            "title": "Export ENV so the web app can show its release version",
-            "pull_request": 53,
-            "interfaces": [
-              "web"
-            ]
-          }
-        ],
-        "Changed": []
-      }
-    },
-    {
-      "version": "2026.11.13",
-      "date": "2026-11-12",
-      "commit": "313f69052872095c2ba9162a7d827abdf4e06dbf",
-      "notes": {
-        "Added": [],
-        "Fixed": [
-          {
-            "title": "Fix the assistant on Windows; install EasyDiffraction with shortcuts",
-            "pull_request": 60,
-            "interfaces": [
-              "desktop"
-            ]
-          }
-        ],
-        "Changed": [
-          {
-            "title": "New tutorial screenshots in the docs",
-            "pull_request": 57,
-            "interfaces": [
-              "desktop"
-            ]
-          },
-          {
-            "title": "Start the Windows installer from Command Prompt when Run anyway is missing",
-            "pull_request": 58,
-            "interfaces": [
-              "desktop"
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "version": "2026.11.14",
-      "date": "2026-11-13",
-      "commit": "b16f9867ef1de464dfed731796848eb5ba60e739",
-      "notes": {
-        "Added": [],
-        "Fixed": [
-          {
-            "title": "Improve scan responsiveness and fit progress reporting",
-            "pull_request": 64,
-            "interfaces": [
-              "desktop"
-            ]
-          }
-        ],
-        "Changed": []
-      }
-    },
-    {
-      "version": "2026.11.20",
-      "date": "2026-11-16",
-      "commit": "0e2d7caba1f83e05efbcee163acd60e8676fe96b",
-      "notes": {
-        "Added": [
-          {
-            "title": "Faster fits, selectable stop rules, ABSCOR2 removed",
-            "pull_request": 24,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ]
-          },
-          {
-            "title": "Survey, intro animation, merged title bar and Auto fits",
-            "pull_request": 73,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ]
-          }
-        ],
-        "Fixed": [
-          {
-            "title": "Install the smoke-test wheel with its declared dependencies",
-            "pull_request": 75,
-            "interfaces": [
-              "python"
-            ]
-          },
-          {
-            "title": "Keep the environment lib directory on the macOS CLI link path",
-            "pull_request": 76,
-            "interfaces": [
-              "cli-standalone"
-            ]
-          },
-          {
-            "title": "Link only the SDK's sleef into the macOS CLI",
-            "pull_request": 77,
-            "interfaces": [
-              "cli-standalone"
-            ]
-          },
-          {
-            "title": "Admit the system libc++abi in the macOS CLI runtime check",
-            "pull_request": 78,
-            "interfaces": [
-              "cli-standalone"
-            ]
-          },
-          {
-            "title": "Skip a macOS library's own install name in the dependency checks",
-            "pull_request": 79,
-            "interfaces": [
-              "cli-standalone"
-            ]
-          }
-        ],
-        "Changed": []
-      }
-    },
-    {
-      "version": "2026.11.22",
-      "date": "2026-11-17",
-      "commit": "cdf4adf4c19891bfd467c72b48be3a1df597f355",
-      "notes": {
-        "Added": [
-          {
-            "title": "Sign the installers and command-line tools on macOS and Windows",
-            "pull_request": 82,
-            "interfaces": [
-              "desktop",
-              "web",
-              "cli-standalone"
-            ]
-          }
-        ],
-        "Fixed": [
-          {
-            "title": "Point the Pages check's fake web app at its multithread kit",
-            "pull_request": 80,
-            "interfaces": [
-              "web"
-            ]
-          },
-          {
-            "title": "Ship a separately signed maintenance tool on macOS",
-            "pull_request": 83,
-            "interfaces": [
-              "desktop"
-            ]
-          }
-        ],
-        "Changed": []
-      }
-    },
-    {
-      "version": "2026.11.24",
-      "date": "2026-11-18",
-      "commit": "7fdd08055df9e6f9d759fd68e622fc1e55622f44",
-      "notes": {
-        "Added": [
-          {
-            "title": "Signed installers, series fits, complete pages and fitting fixes",
-            "pull_request": 91,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-standalone"
-            ]
-          }
-        ],
-        "Fixed": [
-          {
-            "title": "Allow the Windows API set the crysta runtime imports",
-            "pull_request": 93,
-            "interfaces": [
-              "desktop"
-            ]
-          }
-        ],
-        "Changed": [
-          {
-            "title": "Show the contributors on the About page",
-            "pull_request": 84,
-            "interfaces": [
-              "web"
-            ]
-          },
-          {
-            "title": "Publish main only to the public hosts",
-            "pull_request": 86,
-            "interfaces": [
-              "web"
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "version": "2026.11.27",
-      "date": "2026-11-19",
-      "commit": "255d9fc638220a96d423e1436e3f348a7c0213ea",
-      "notes": {
-        "Added": [
-          {
-            "title": "Signed installers, magnetic structures, untitled projects and fixes",
-            "pull_request": 89,
-            "interfaces": [
-              "desktop",
-              "web"
-            ]
-          }
-        ],
-        "Fixed": [
-          {
-            "title": "Let the assistant load data through the Experiments group",
-            "pull_request": 96,
-            "interfaces": [
-              "desktop"
-            ]
-          },
-          {
-            "title": "Let the assistant search aliases by full name",
-            "pull_request": 97,
-            "interfaces": [
-              "desktop"
-            ]
-          },
-          {
-            "title": "Accept native line endings in the runtime checker on Windows",
-            "pull_request": 98,
-            "interfaces": [
-              "desktop"
-            ]
-          },
-          {
-            "title": "Open older magnetic projects again",
-            "pull_request": 99,
-            "interfaces": [
-              "desktop"
-            ]
-          }
-        ],
-        "Changed": []
-      }
-    },
-    {
-      "version": "2026.11.28",
-      "date": "2026-11-19",
-      "commit": "4f89fea8cec238b5696f3507cb786b950bd31a62",
-      "notes": {
-        "Added": [],
-        "Fixed": [
-          {
-            "title": "Fix a chart hover crash and fit results sizing loops",
-            "pull_request": 100,
-            "interfaces": [
-              "desktop"
-            ]
-          }
-        ],
-        "Changed": []
-      }
-    },
-    {
-      "version": "2026.11.29",
-      "date": "2026-11-19",
-      "commit": "b1d25154ced32e859544507942be9ad8399e24fc",
-      "notes": {
-        "Added": [],
-        "Fixed": [
-          {
-            "title": "Calculate linked structure edits once and refresh the docs",
-            "pull_request": 102,
-            "interfaces": [
-              "desktop"
-            ]
-          }
-        ],
-        "Changed": []
-      }
-    },
-    {
-      "version": "2026.11.30",
-      "date": "2026-11-25",
-      "commit": "a77bd907583ecf873da0e169534a5c16acbe5009",
-      "notes": {
-        "Added": [
-          {
-            "title": "Faster app, layout that fits the window and working tutorials",
-            "pull_request": 94,
-            "interfaces": [
-              "desktop",
-              "web"
-            ]
-          },
-          {
-            "title": "Load and save projects from other programs",
-            "pull_request": 154,
-            "interfaces": [
-              "desktop",
-              "web"
-            ]
-          }
-        ],
-        "Fixed": [
-          {
-            "title": "Fix reading of magnetic structures, form factors and CIF files",
-            "pull_request": 104,
-            "interfaces": [
-              "desktop",
-              "web"
-            ]
-          },
-          {
-            "title": "Shorter installers, larger cells and R-factors for each fitted point",
-            "pull_request": 156,
-            "interfaces": [
-              "desktop",
-              "web"
-            ]
-          }
-        ],
-        "Changed": []
-      }
-    },
-    {
-      "version": "2026.11.31",
-      "date": "2026-11-25",
-      "commit": "874eb8fe09b7b211c09fa5dbbc637954760b78c3",
-      "notes": {
-        "Added": [],
-        "Fixed": [
-          {
-            "title": "Typing a value replaces the old one",
-            "pull_request": 178,
-            "interfaces": [
-              "desktop",
-              "web"
-            ]
-          }
-        ],
-        "Changed": []
-      }
-    },
-    {
-      "version": "26.17",
-      "date": "2026-11-27",
-      "commit": "de5c88b3d26d62ce4dd473cedd76ce0b79f19554",
-      "notes": {
-        "Added": [
-          {
-            "title": "Clicks on the web page are no longer lost; fixes in the assistant, Scan and Analysis; a smoother installer; short version numbers",
-            "pull_request": 189,
-            "interfaces": [
-              "desktop",
-              "web"
-            ]
-          }
-        ],
-        "Fixed": [
-          {
-            "title": "Switching to time-of-flight no longer closes the app",
-            "pull_request": 177,
-            "interfaces": [
-              "desktop"
-            ]
-          },
-          {
-            "title": "Update the Maintenance Tool's pages with each release",
-            "pull_request": 195,
-            "interfaces": [
-              "desktop"
-            ]
-          },
-          {
-            "title": "Installed 2026.11 versions see the update to 26.17",
-            "pull_request": 196,
-            "interfaces": [
-              "desktop"
-            ]
-          }
-        ],
-        "Changed": [
-          {
-            "title": "Windows installers are tested in full again before each release",
-            "pull_request": 192,
-            "interfaces": [
-              "desktop"
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "version": "26.18",
-      "date": "2026-12-01",
-      "commit": "7be7828c5a8e9782df9b30f6d8162acc7931c90c",
-      "notes": {
-        "Added": [
-          {
-            "title": "The AI assistant can use Claude and GitHub Copilot (including GitHub Enterprise Cloud accounts) as well as ChatGPT, each signed in with your own plan; the installer has one checkbox per assistant",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "Add several assistant accounts and switch between them in one account table under Connect; each account keeps its own conversations",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "Speak to the assistant: press the microphone, talk, and edit the text before sending. Speech is recognised on your computer. Tick Voice input in the installer or add it later with the Maintenance Tool",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "Type IV magnetic space groups (with anti-translations, as in k = \u00bd antiferromagnets): each site gets its BNS Wyckoff letter and the ties the group allows",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Magnetic symmetry analysis on the Structure page lists the magnetic space groups a propagation vector allows and adds the ones you pick as magnetic structures",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "k-vector search on the Experiment page: mark the peaks a fit leaves unexplained and Find k ranks the propagation vectors that index them",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Le Bail and Pawley fits: a new Calculation column on the Structure page switches each structure between Rietveld, Le Bail and Pawley. Atoms, displacements and moments are kept and come back when you switch to Rietveld",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Extracted intensities show on the Experiment page and are saved with the project; Pawley intensities appear as one row in the Parameters table",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "FullProf profile-matching phases (Jbt=2) open as Le Bail structures, and Le Bail structures, magnetic ones included, export to FullProf",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Fit all patterns of a scan as one fit: choose Joint: all patterns as one fit as the fitting mode",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Share a parameter so it takes one value for every pattern of a scan or every experiment of a joint fit, with the new Shared column beside Free, or `parameter.shared` in Python",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Help and feedback can attach the AI assistant's work report with a checkbox",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "In December, the logo wears a hat on Home, in the intro, on the web app's loading screen and on the website, and snow falls on Home",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          }
-        ],
-        "Fixed": [
-          {
-            "title": "On Windows, folder, file and user names with letters outside ASCII open and save correctly and can no longer close the app",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "A large data file no longer ends the web app's tab",
-            "pull_request": 214,
-            "interfaces": [
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "On Windows the window can be dragged, snapped and maximised from the app bar",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "CIF files from the Crystallography Open Database open with their values: setting suffixes, unquoted values and deuterium are read, and magnetic symbols are refused with a reason",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "The assistant reopens your last conversation after a failed start instead of starting a new one",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "Undoing a fit shows the restored fit's result in the status bar instead of hiding it",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          }
-        ],
-        "Changed": [
-          {
-            "title": "Updates can now download only the components that changed. The update from 26.17 to 26.18 still downloads everything, because 26.17 has no record of its components; from 26.18 on, an update downloads only what changed",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "Measured data loads in the background, with a progress line and Cancel, so a large file no longer freezes the window",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "One Cores for fitting setting in Preferences, Performance, set to every core by default, replaces Parallel fits in a scan",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "A scan fit no longer changes the template, and fitting a fitted scan again starts each file from its own latest result",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "The Same for all column for joint fits is now Shared, and the Evolution tab's Shared choice is now Common",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "The web app runs in one browser tab at a time; another tab asks you to close the first one and try again",
-            "pull_request": 214,
-            "interfaces": [
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "The web app refuses data files over 50 MB; open larger files in the desktop app",
-            "pull_request": 214,
-            "interfaces": [
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Every built-in tutorial opens with a short introduction before its first step",
-            "pull_request": 214,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          }
-        ]
-      }
-    },
-    {
-      "version": "26.19",
+      "version": "26.19.1",
       "date": "2026-12-15",
-      "commit": "8cd4f0bc901326e4f77a393dca259db49ee52cf4",
+      "commit": "ec0c5402f35e7f6d04b47ce335c9852a80716dcd",
       "notes": {
         "Added": [
           {
-            "title": "View magnetic groups\u2019 irreps and isotropy subgroups, filter by isotropy and see why subgroups are unavailable.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Choose commensurate magnetic structures with several propagation vectors in the magnetic symmetry dialog.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Use Modes to switch families between atoms and parent-relative amplitudes in Parameters, with one-step undo.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Search for propagation vectors, analyse magnetic symmetry and select magnetic groups.",
-            "pull_request": 295,
-            "interfaces": [
-              "python",
-              "cli-python"
-            ],
-            "link": false
-          },
-          {
-            "title": "Use FullProf\u2019s Ikeda-Carpenter time-of-flight profile 13, with range checks and a silicon example from SEPD.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Link measured data from the online collection or a web address for on-demand download and offline reuse.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Link one local measured-data file so the experiment reads it from its original location.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "python"
-            ],
-            "link": false
-          },
-          {
-            "title": "From web address loads files and folders, including GitHub, and copies structures and experiments, while From online database searches collections.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Link all files in an online collection entry as one scan.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Import NeXus powder patterns, including multi-bank time-of-flight and calibrated Q or d series, and MAX IV DanMAX azimuthal integrations.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Fit NeXus series sequentially, loading only needed data where supported and limiting full web downloads to 50 MB.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "In the file chooser, load all NeXus (HDF5) patterns for a sequential fit or just the first.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "Save and open single-file NeXus (HDF5) projects, including HRPT examples, and fit them from the command line.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Supply missing data details and choose automatic estimates for excluded regions, background and scale in one dialog.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "When loading measured data in Python, review required values and automatically detected regions.",
-            "pull_request": 295,
-            "interfaces": [
-              "python"
-            ],
-            "link": false
-          },
-          {
-            "title": "Estimate excluded regions around the direct beam or at noisy time-of-flight ends, with one-step undo.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Opt in to preview updates in Preferences or the Maintenance Tool.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "View and copy read-only results such as bond values in the sidebar\u2019s Info tab.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Explore type IV magnetic symmetry with a simulated NiO pattern.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Open and fit FullProf projects with symmetry-mode amplitudes, including the four-bank Ho2BaCuO5 example from WISH.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Open and start fitting linked scans while files download, with progress in the fit bar.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "Model size and strain per powder phase using isotropic broadening, Stephens strain, crystallite shapes or Laue-class size.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Choose Combined or Separate Peak widths in the Peak profile row: Combined fits one set of widths for instrument and sample, Separate keeps the instrument\u2019s widths from its file and fits each phase\u2019s size and strain; older projects without size and strain open as Combined.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "See peak widths from size and strain for each reflection in the reflection table.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Learn to fit crystallite size and strain with the LaMnO\u2083 lesson.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python"
-            ],
-            "link": false
-          },
-          {
-            "title": "Load FullProf, GSAS-II, GSAS, MAUD or CIF instrument resolution files with values fixed until freed.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Save a calibrated instrument in FullProf, GSAS-II or CIF format.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "python"
-            ],
-            "link": false
-          },
-          {
-            "title": "Set, switch off or reset to automatic the bond lengths of each element pair in Bond settings.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "List and set element-pair bond lengths from Python and both command lines.",
-            "pull_request": 295,
-            "interfaces": [
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "View magnetic groups\u2019 irreps and isotropy subgroups, filter by isotropy and see why subgroups are unavailable.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Choose commensurate magnetic structures with several propagation vectors in the magnetic symmetry dialog.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Use Modes to switch families between atoms and parent-relative amplitudes in Parameters, with one-step undo.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Search for propagation vectors, analyse magnetic symmetry and select magnetic groups.",
-            "pull_request": 301,
-            "interfaces": [
-              "python",
-              "cli-python"
-            ],
-            "link": false
-          },
-          {
-            "title": "Use FullProf\u2019s Ikeda-Carpenter time-of-flight profile 13, with range checks and a silicon example from SEPD.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Link measured data from the online collection or a web address for on-demand download and offline reuse.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Link one local measured-data file so the experiment reads it from its original location.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "python"
-            ],
-            "link": false
-          },
-          {
-            "title": "From web address loads files and folders, including GitHub, and copies structures and experiments, while From online database searches collections.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Link all files in an online collection entry as one scan.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Import NeXus powder patterns, including multi-bank time-of-flight and calibrated Q or d series, and MAX IV DanMAX azimuthal integrations.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Fit NeXus series sequentially, loading only needed data where supported and limiting full web downloads to 50 MB.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "In the file chooser, load all NeXus (HDF5) patterns for a sequential fit or just the first.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "Save and open single-file NeXus (HDF5) projects, including HRPT examples, and fit them from the command line.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Supply missing data details and choose automatic estimates for excluded regions, background and scale in one dialog.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "When loading measured data in Python, review required values and automatically detected regions.",
-            "pull_request": 301,
-            "interfaces": [
-              "python"
-            ],
-            "link": false
-          },
-          {
-            "title": "Estimate excluded regions around the direct beam or at noisy time-of-flight ends, with one-step undo.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Opt in to preview updates in Preferences or the Maintenance Tool.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "View and copy read-only results such as bond values in the sidebar\u2019s Info tab.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Explore type IV magnetic symmetry with a simulated NiO pattern.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Open and fit FullProf projects with symmetry-mode amplitudes, including the four-bank Ho2BaCuO5 example from WISH.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Open and start fitting linked scans while files download, with progress in the fit bar.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "Model size and strain per powder phase using isotropic broadening, Stephens strain, crystallite shapes or Laue-class size.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Choose Combined or Separate Peak widths in the Peak profile row: Combined fits one set of widths for instrument and sample, Separate keeps the instrument\u2019s widths from its file and fits each phase\u2019s size and strain; older projects without size and strain open as Combined.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "See peak widths from size and strain for each reflection in the reflection table.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Learn to fit crystallite size and strain with the LaMnO\u2083 lesson.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python"
-            ],
-            "link": false
-          },
-          {
-            "title": "Load FullProf, GSAS-II, GSAS, MAUD or CIF instrument resolution files with values fixed until freed.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Save a calibrated instrument in FullProf, GSAS-II or CIF format.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "python"
-            ],
-            "link": false
-          },
-          {
-            "title": "Set, switch off or reset to automatic the bond lengths of each element pair in Bond settings.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "List and set element-pair bond lengths from Python and both command lines.",
-            "pull_request": 301,
-            "interfaces": [
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          }
-        ],
-        "Changed": [
-          {
-            "title": "Magnetic patterns calculate faster by skipping reflections too weak to matter, with a limit you can set or read from a FullProf .pcr.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Follow short tutorials, most with Python and command-line versions, and use desktop for assistant lessons.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python"
-            ],
-            "link": false
-          },
-          {
-            "title": "Explore the interface in three shorter tours.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "New icons span the app, docs and reports, with compact icon-only tabs and Solid, Light or Technical styles.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Scans and multi-bank series appear as one experiment, with banks shown in the dataset selector.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Loading another instrument file updates only the settings it specifies.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python"
-            ],
-            "link": false
-          },
-          {
-            "title": "Track fit stages, sequential fit time remaining and data loading with a Stop button in the status bar.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Standard assistant fits follow the same steps in ChatGPT, Claude and GitHub Copilot.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "Imported FullProf phases keep their peak widths and refine scale when reflection intensities are fixed.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Share the template experiment\u2019s phase ratios under Experiment \u2192 Extra.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "The parameter pop-up matches the sidebar groups and lists crystal groups before magnetic groups.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Choose from peak types that match the experiment\u2019s beam mode.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Tips, help and explanations use the same style throughout the app.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Fit reports show magnetic intensities and magnetic reflection ticks.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python"
-            ],
-            "link": false
-          },
-          {
-            "title": "Each multi-bank example uses one experiment and keeps each bank\u2019s own calibration and background.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Parameters have new names: a sidebar field shows a word and a symbol (Length a, Gauss U, Size G), the Analysis table a short name without program codes (\u03bcR/\u03bb for ABSCOR1, \u03b7\u2080 for Eta0), and a tooltip the full name; every text takes its colour and size from one set of text roles, darker and easier to read in both themes",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Polyhedra are drawn only around cations with 4 to 6 nearest anions, so a perovskite\u2019s A site stays a sphere.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Tolerance in Bond settings is now called Bond length margin.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "The Ho\u2082BaNiO\u2085 D1B and Ho\u2082BaCuO\u2085 WISH examples start away from their fitted values, so a fit has something to do.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Magnetic patterns calculate faster by skipping reflections too weak to matter, with a limit you can set or read from a FullProf .pcr.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Follow short tutorials, most with Python and command-line versions, and use desktop for assistant lessons.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python"
-            ],
-            "link": false
-          },
-          {
-            "title": "Explore the interface in three shorter tours.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "New icons span the app, docs and reports, with compact icon-only tabs and Solid, Light or Technical styles.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Scans and multi-bank series appear as one experiment, with banks shown in the dataset selector.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Loading another instrument file updates only the settings it specifies.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python"
-            ],
-            "link": false
-          },
-          {
-            "title": "Track fit stages, sequential fit time remaining and data loading with a Stop button in the status bar.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Standard assistant fits follow the same steps in ChatGPT, Claude and GitHub Copilot.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "Imported FullProf phases keep their peak widths and refine scale when reflection intensities are fixed.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Share the template experiment\u2019s phase ratios under Experiment \u2192 Extra.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "The parameter pop-up matches the sidebar groups and lists crystal groups before magnetic groups.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Choose from peak types that match the experiment\u2019s beam mode.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Tips, help and explanations use the same style throughout the app.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Fit reports show magnetic intensities and magnetic reflection ticks.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python"
-            ],
-            "link": false
-          },
-          {
-            "title": "Each multi-bank example uses one experiment and keeps each bank\u2019s own calibration and background.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Parameters have new names: a sidebar field shows a word and a symbol (Length a, Gauss U, Size G), the Analysis table a short name without program codes (\u03bcR/\u03bb for ABSCOR1, \u03b7\u2080 for Eta0), and a tooltip the full name; every text takes its colour and size from one set of text roles, darker and easier to read in both themes",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Polyhedra are drawn only around cations with 4 to 6 nearest anions, so a perovskite\u2019s A site stays a sphere.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Tolerance in Bond settings is now called Bond length margin.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "The Ho\u2082BaNiO\u2085 D1B and Ho\u2082BaCuO\u2085 WISH examples start away from their fitted values, so a fit has something to do.",
-            "pull_request": 301,
-            "interfaces": [
-              "desktop",
-              "web",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          }
-        ],
-        "Fixed": [
-          {
-            "title": "Draw missing symbols from bundled fonts on every platform",
-            "pull_request": 253,
+            "title": "The magnetic symmetry dialog shows each magnetic group's irrep and its isotropy subgroups, can filter the groups by isotropy, and says why a level has no isotropy subgroup",
             "interfaces": [
               "desktop",
               "web"
             ]
           },
           {
-            "title": "GSAS time-of-flight and constant-wavelength imports separate detector banks and correct intensities for bin width.",
-            "pull_request": 295,
+            "title": "Commensurate magnetic structures with several propagation vectors can be chosen in the magnetic symmetry dialog",
+            "interfaces": [
+              "desktop",
+              "web"
+            ]
+          },
+          {
+            "title": "The Modes cell of the Structures table opens Symmetry modes, where each mode family can be switched between atom-based and mode-based in one step to undo: switching one on decomposes the structure from its parent into that family's modes, and the mode amplitudes appear in the Parameters table",
+            "interfaces": [
+              "desktop",
+              "web"
+            ]
+          },
+          {
+            "title": "Magnetic symmetry analysis, propagation vector search and magnetic group selection from Python and from python -m edi",
+            "interfaces": [
+              "python",
+              "cli-python"
+            ]
+          },
+          {
+            "title": "The Ikeda-Carpenter time-of-flight peak profile, in the form of FullProf's profile 13. Its parameters are checked against their supported range and the data's time-of-flight range when a project opens, and a project outside it is refused with the reason. A silicon example from SEPD uses it",
             "interfaces": [
               "desktop",
               "web",
               "python",
               "cli-python",
               "cli-standalone"
-            ],
-            "link": false
+            ]
           },
           {
-            "title": "Editing a scan refreshes fewer datasets, and switching datasets keeps the pattern axes fixed.",
-            "pull_request": 295,
+            "title": "Measured data from the online collection or a supported web address can be linked instead of copied: in the app, untick Copy data into the project when loading it. The project keeps the data's address and checksum, and the app, Python, python -m edi and the standalone edi fit download the data again when a fit of a linked project needs it; offline, only data already in the cache can be fitted",
             "interfaces": [
               "desktop",
-              "web"
-            ],
-            "link": false
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ]
           },
           {
-            "title": "Adding a constraint keeps free parameters free.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Standard fit results show an em dash when a parameter has no uncertainty.",
-            "pull_request": 295,
+            "title": "A single local measured-data file can be linked the same way, so the experiment reads the file where it is and the project keeps its location",
             "interfaces": [
               "desktop",
               "python"
-            ],
-            "link": false
+            ]
           },
           {
-            "title": "Undo a batch edit to restore the previous values, mode and selection.",
-            "pull_request": 295,
+            "title": "From web has a Web address row: a direct file address, a GitHub file or folder (pinned to its commit), or a folder with an edi index or a plain file listing. Structures, experiments and projects loaded this way are always copied",
             "interfaces": [
               "desktop",
               "web"
-            ],
-            "link": false
+            ]
           },
           {
-            "title": "Opening a structure fills in missing Wyckoff letters.",
-            "pull_request": 295,
+            "title": "A whole collection entry of several files can be linked as one scan",
+            "interfaces": [
+              "desktop",
+              "web"
+            ]
+          },
+          {
+            "title": "Read powder patterns from NeXus files, including Q axes, the wavelength and bank calibration, and MAX IV DanMAX azimuthal integration files. A time-of-flight file of several banks loads as one experiment per bank in the app, or with ExperimentFactory.banks_from_data_path in Python; python -m edi and the standalone edi fit a project prepared that way",
             "interfaces": [
               "desktop",
               "web",
               "python",
               "cli-python",
               "cli-standalone"
-            ],
-            "link": false
+            ]
           },
           {
-            "title": "Windows left between displays reopen on screen.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "Updates keep newer installed components, and the Maintenance Tool opens only once.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "The assistant clears Connecting when a provider fails to start and blocks saving during fit trials.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "Sending feedback keeps any new draft you started during submission.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "Scroll wide tables sideways, including single-crystal reflections in the sidebar.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Sequential fits show calculated patterns, backgrounds, residuals and peak ticks for every bank at each fitted point.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Switch structures on, off or solo with one recalculation and one-step undo.",
-            "pull_request": 295,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "GSAS time-of-flight and constant-wavelength imports separate detector banks and correct intensities for bin width.",
-            "pull_request": 301,
+            "title": "Fit a NeXus series point by point. A local file is read in place, only the rows shown or fitted. A series linked from the collection or a web address is checked against its saved checksum: where the host answers range requests and the file has a checked block table, only the blocks a fit needs are downloaded; otherwise the desktop app, Python and both command lines download the file whole once, and the web app refuses a file over 50 MB",
             "interfaces": [
               "desktop",
               "web",
               "python",
               "cli-python",
               "cli-standalone"
-            ],
-            "link": false
+            ]
           },
           {
-            "title": "Editing a scan refreshes fewer datasets, and switching datasets keeps the pattern axes fixed.",
-            "pull_request": 301,
+            "title": "Save and open a project as one NeXus (HDF5) file, in the desktop and web apps and from Python, with HRPT examples kept that way; python -m edi and the standalone edi fit such a file",
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ]
+          },
+          {
+            "title": "Loading measured data asks in one popup only what edi cannot read from the file, such as a wavelength or the X-ray tube lines, and offers Automatic excluded regions, Automatic background and Automatic scale as checkboxes",
             "interfaces": [
               "desktop",
               "web"
-            ],
-            "link": false
+            ]
           },
           {
-            "title": "Adding a constraint keeps free parameters free.",
-            "pull_request": 301,
+            "title": "The same essential values and detected regions are offered from Python",
+            "interfaces": [
+              "python"
+            ]
+          },
+          {
+            "title": "An Estimate button in the Excluded regions group finds the direct-beam region of constant-wavelength powder data and the noisy ends of time-of-flight data, added as one undoable edit",
             "interfaces": [
               "desktop",
               "web"
-            ],
-            "link": false
+            ]
           },
           {
-            "title": "Standard fit results show an em dash when a parameter has no uncertainty.",
-            "pull_request": 301,
+            "title": "Include test builds: a checkbox under the choices in the Maintenance Tool, and the same switch in Preferences, Updates, offers the newest test build as an ordinary update. It is off by default",
+            "interfaces": [
+              "desktop"
+            ]
+          },
+          {
+            "title": "Tutorials are now a learning path of short lessons in seven sections, from getting started to the AI assistant. Each lesson runs in the app from Home, Tutorials, and most also have Python notebook and python -m edi versions in the documentation with matching steps; the two assistant lessons are for the desktop app only",
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python"
+            ]
+          },
+          {
+            "title": "The Interface tour is split into three shorter tours that follow the app's layout",
+            "interfaces": [
+              "desktop",
+              "web"
+            ]
+          },
+          {
+            "title": "An Info tab in the sidebar collects the read-only results, such as bonds and values written by the program, and its table values can be copied",
+            "interfaces": [
+              "desktop",
+              "web"
+            ]
+          },
+          {
+            "title": "A new icon set shared by the app, the documentation website and exported reports, with an Icon style choice of Solid, Light or Technical in Preferences; tabs show an icon beside their name, or the icon alone when narrow",
+            "interfaces": [
+              "desktop",
+              "web"
+            ]
+          },
+          {
+            "title": "A simulated NiO pattern as a type IV magnetic example",
+            "interfaces": [
+              "desktop",
+              "web"
+            ]
+          },
+          {
+            "title": "FullProf projects that describe structures by symmetry-mode amplitudes open and fit, with FullProf's four-bank Ho2BaCuO5 example from WISH among the examples",
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ]
+          }
+        ],
+        "Fixed": [
+          {
+            "title": "Edits during a scan no longer refresh every dataset at once, and the pattern axes stay put when the shown dataset changes",
+            "interfaces": [
+              "desktop",
+              "web"
+            ]
+          },
+          {
+            "title": "Appending a constraint keeps free parameters free",
+            "interfaces": [
+              "desktop",
+              "web"
+            ]
+          },
+          {
+            "title": "The standard fit sequence's result table shows an em dash for a parameter without an uncertainty",
             "interfaces": [
               "desktop",
               "python"
-            ],
-            "link": false
+            ]
           },
           {
-            "title": "Undo a batch edit to restore the previous values, mode and selection.",
-            "pull_request": 301,
+            "title": "Undo restores a batch edit together with the mode and selection it changed",
             "interfaces": [
               "desktop",
               "web"
-            ],
-            "link": false
+            ]
           },
           {
-            "title": "Opening a structure fills in missing Wyckoff letters.",
-            "pull_request": 301,
+            "title": "Opening a structure fills in missing Wyckoff letters",
             "interfaces": [
               "desktop",
               "web",
               "python",
               "cli-python",
               "cli-standalone"
-            ],
-            "link": false
+            ]
           },
           {
-            "title": "Windows left between displays reopen on screen.",
-            "pull_request": 301,
+            "title": "Saved windows reopen on screen when they were left between displays",
             "interfaces": [
               "desktop"
-            ],
-            "link": false
+            ]
           },
           {
-            "title": "Updates keep newer installed components, and the Maintenance Tool opens only once.",
-            "pull_request": 301,
+            "title": "Updates keep newer installed components, and the Maintenance Tool starts only once",
             "interfaces": [
               "desktop"
-            ],
-            "link": false
+            ]
           },
           {
-            "title": "The assistant clears Connecting when a provider fails to start and blocks saving during fit trials.",
-            "pull_request": 301,
+            "title": "The assistant ends Connecting when the provider refuses to start, and refuses to save during a fit trial",
             "interfaces": [
               "desktop"
-            ],
-            "link": false
+            ]
           },
           {
-            "title": "Sending feedback keeps any new draft you started during submission.",
-            "pull_request": 301,
+            "title": "New feedback drafts are kept when a submission completes",
             "interfaces": [
               "desktop"
-            ],
-            "link": false
+            ]
           },
           {
-            "title": "Scroll wide tables sideways, including single-crystal reflections in the sidebar.",
-            "pull_request": 301,
+            "title": "Wide tables show a sideways scroll bar, and the single-crystal reflections scroll sideways in the sidebar",
             "interfaces": [
               "desktop",
               "web"
-            ],
-            "link": false
+            ]
+          }
+        ],
+        "Changed": [
+          {
+            "title": "Standard assistant fits follow the same steps whichever provider and model you use, ChatGPT, Claude or GitHub Copilot",
+            "interfaces": [
+              "desktop"
+            ]
           },
           {
-            "title": "Sequential fits show calculated patterns, backgrounds, residuals and peak ticks for every bank at each fitted point.",
-            "pull_request": 301,
+            "title": "Imported FullProf projects keep each powder phase's own peak widths, and a phase with fixed reflection intensities stays fixed, with its scale fitted instead; python -m edi and the standalone edi fit such projects the same way",
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ]
+          },
+          {
+            "title": "Share phase ratios, which makes the experiments of a set use the template experiment's phase ratios, moved to the Experiment page's Extra tab",
             "interfaces": [
               "desktop",
               "web"
-            ],
-            "link": false
+            ]
           },
           {
-            "title": "Switch structures on, off or solo with one recalculation and one-step undo.",
-            "pull_request": 301,
+            "title": "The parameter popup is laid out like the sidebar's groups, and every tab orders crystal groups before magnetic ones",
             "interfaces": [
               "desktop",
               "web"
-            ],
-            "link": false
+            ]
+          },
+          {
+            "title": "Only the peak types of the experiment's beam mode are listed",
+            "interfaces": [
+              "desktop",
+              "web"
+            ]
+          },
+          {
+            "title": "Tooltips, help and refusals use one tooltip style throughout the app",
+            "interfaces": [
+              "desktop",
+              "web"
+            ]
+          },
+          {
+            "title": "Fit reports show magnetic intensities and the magnetic tick row, also from python -m edi report",
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python"
+            ]
           }
         ]
       }
