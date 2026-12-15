@@ -1,6 +1,6 @@
 Canonical page: https://easydiffraction.org/python/structures/
 
-# :fa5-layer-group: Structures and parameters
+# :ed-structure: Structures and parameters
 
 A structure describes the crystal: its symmetry, unit-cell geometry and atom sites. Experiments link the structures that contribute to their calculated data.
 
@@ -44,6 +44,20 @@ for parameter in project.free_parameters:
 ```
 
 This project-level list includes structural and experimental parameters. It helps you review the analysis before running a fit.
+
+## Choose the calculation method
+
+A structure's [calculation method](https://easydiffraction.org/user-guide/analysis-workflow/structure/#calculation-method) is a string: `rietveld`, `le_bail` or `pawley`.
+
+```python
+structure.calc_method = 'le_bail'
+project.analysis.fit()
+
+for row in project.experiments[0].extracted_intensities:
+    print(row.structure_id, row.index_h, row.index_k, row.index_l, row.f_squared)
+```
+
+Setting a method the structure cannot take, such as Le Bail for a structure linked to a single crystal, raises a `ValueError` with the reason. The extracted intensities are read-only; `f_squared_su` is set for a fitted Pawley structure; held rows of a FullProf import with fixed relative intensities have no s.u., and their `f_squared` is the file's intensity converted to F². Setting `rietveld` again keeps every atom.
 
 ## Read a structure file
 

@@ -1,6 +1,6 @@
 Canonical page: https://easydiffraction.org/cli/structures/
 
-# :fa5-layer-group: Structures in a saved project
+# :ed-structure: Structures in a saved project
 
 Commands calculate from the structures stored in your project and linked by its experiments. They retain the same unit cell, symmetry, atom sites and parameter choices as the application and Python.
 

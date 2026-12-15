@@ -12,29 +12,29 @@ Use the exact model identifier to select its explanation. Planned and proposed c
 
 | Type | Scope | Explanation |
 | --- | --- | --- |
-| `cwl-gaussian` | <a class="ed-tag ed-tag--neutral" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> powder | [Physics](https://easydiffraction.org/physics/profiles/cw/#eq-cwl-pseudovoigt) |
-| `cwl-lorentzian` | <a class="ed-tag ed-tag--neutral" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> powder | [Physics](https://easydiffraction.org/physics/profiles/cw/#eq-cwl-pseudovoigt) |
-| `cwl-pseudo-voigt` | <a class="ed-tag ed-tag--neutral" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> powder | [Physics](https://easydiffraction.org/physics/profiles/cw/#eq-caglioti) |
-| `cwl-pseudo-voigt-berar-baldinozzi` | <a class="ed-tag ed-tag--neutral" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> powder | [Physics](https://easydiffraction.org/physics/profiles/cw/#eq-berar-baldinozzi) |
-| `cwl-tch-pseudo-voigt` | <a class="ed-tag ed-tag--neutral" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> powder | [Physics](https://easydiffraction.org/physics/profiles/cw/#eq-tch) |
-| `cwl-tch-pseudo-voigt-fcj` | <a class="ed-tag ed-tag--neutral" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> powder | [Physics](https://easydiffraction.org/physics/profiles/cw/#eq-fcj) |
+| `cwl_gaussian` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> powder | [Physics](https://easydiffraction.org/physics/profiles/cw/#eq-cwl-pseudovoigt) |
+| `cwl_lorentzian` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> powder | [Physics](https://easydiffraction.org/physics/profiles/cw/#eq-cwl-pseudovoigt) |
+| `cwl_pseudo_voigt` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> powder | [Physics](https://easydiffraction.org/physics/profiles/cw/#eq-caglioti) |
+| `cwl_pseudo_voigt_berar_baldinozzi` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> powder | [Physics](https://easydiffraction.org/physics/profiles/cw/#eq-berar-baldinozzi) |
+| `cwl_tch_pseudo_voigt` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> powder | [Physics](https://easydiffraction.org/physics/profiles/cw/#eq-tch) |
+| `cwl_tch_pseudo_voigt_fcj` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> powder | [Physics](https://easydiffraction.org/physics/profiles/cw/#eq-fcj) |
 
 ### Time-of-flight peak profiles
 
 | Type or model | Scope | Explanation |
 | --- | --- | --- |
-| `tof-jorgensen` | <a class="ed-tag ed-tag--technique" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> neutron powder | [Physics](https://easydiffraction.org/physics/profiles/tof/#eq-jorgensen) |
-| `tof-jorgensen-von-dreele` | <a class="ed-tag ed-tag--technique" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> neutron powder | [Physics](https://easydiffraction.org/physics/profiles/tof/#eq-jorgensen-von-dreele) |
-| `tof-pseudo-voigt` | <a class="ed-tag ed-tag--technique" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> neutron powder | [Physics](https://easydiffraction.org/physics/profiles/tof/#tof-pseudo-voigt) |
-| Ikeda–Carpenter · **Planned** | <a class="ed-tag ed-tag--technique" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> pulse profile | [Planned model](https://easydiffraction.org/physics/profiles/tof/#ikeda-carpenter) |
+| `tof_jorgensen` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> neutron powder | [Physics](https://easydiffraction.org/physics/profiles/tof/#eq-jorgensen) |
+| `tof_jorgensen_von_dreele` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> neutron powder | [Physics](https://easydiffraction.org/physics/profiles/tof/#eq-jorgensen-von-dreele) |
+| `tof_pseudo_voigt` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> neutron powder | [Physics](https://easydiffraction.org/physics/profiles/tof/#tof_pseudo_voigt) |
+| `tof_ikeda_carpenter` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> neutron powder | [Physics](https://easydiffraction.org/physics/profiles/tof/#ikeda-carpenter) |
 
 ## <span class="ed-reference-icon" data-reference-category="absorption" aria-hidden="true">&#61507;</span> Absorption {#absorption}
 
 | Type | Scope | Explanation |
 | --- | --- | --- |
-| `none` | <a class="ed-tag ed-tag--neutral" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a>/<a class="ed-tag ed-tag--technique" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> | [Physics](https://easydiffraction.org/physics/corrections/absorption/#absorption-types) |
-| `cylinder-hewat` | <a class="ed-tag ed-tag--neutral" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a>; <a class="ed-tag ed-tag--technique" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> input spelling cylinder | [Physics](https://easydiffraction.org/physics/corrections/absorption/#eq-hewat) |
-| `cylinder-lobanov` | <a class="ed-tag ed-tag--neutral" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> | [Physics](https://easydiffraction.org/physics/corrections/absorption/#eq-lobanov) |
+| `none` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a>/<a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> | [Physics](https://easydiffraction.org/physics/corrections/absorption/#absorption-types) |
+| `cylinder-hewat` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a>; <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> input spelling cylinder | [Physics](https://easydiffraction.org/physics/corrections/absorption/#eq-hewat) |
+| `cylinder-lobanov` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> | [Physics](https://easydiffraction.org/physics/corrections/absorption/#eq-lobanov) |
 
 ## <span class="ed-reference-icon" data-reference-category="extinction" aria-hidden="true">&#62373;</span> Extinction {#extinction}
 
@@ -90,17 +90,17 @@ The current [nuclear neutron](https://easydiffraction.org/physics/diffraction/#e
 
 | Type | Scope | Explanation |
 | --- | --- | --- |
-| `wk1995` | <a class="ed-tag ed-tag--neutral" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> X-ray | [Physics](https://easydiffraction.org/physics/diffraction/#eq-xray-structure-factor) |
-| `it1992` | <a class="ed-tag ed-tag--neutral" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> X-ray | [Physics](https://easydiffraction.org/physics/diffraction/#eq-xray-structure-factor) |
+| `wk1995` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> X-ray | [Physics](https://easydiffraction.org/physics/diffraction/#eq-xray-structure-factor) |
+| `it1992` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> X-ray | [Physics](https://easydiffraction.org/physics/diffraction/#eq-xray-structure-factor) |
 
 ## <span class="ed-reference-icon" aria-hidden="true">&#61953;</span> X-ray dispersion {#xray-dispersion}
 
 | Type | Scope | Explanation |
 | --- | --- | --- |
-| `cromer-liberman` | <a class="ed-tag ed-tag--neutral" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> X-ray | [Physics](https://easydiffraction.org/physics/diffraction/#eq-xray-structure-factor) |
-| `sasaki1989` | <a class="ed-tag ed-tag--neutral" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> X-ray | [Physics](https://easydiffraction.org/physics/diffraction/#eq-xray-structure-factor) |
-| `it1992` | <a class="ed-tag ed-tag--neutral" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> X-ray | [Physics](https://easydiffraction.org/physics/diffraction/#eq-xray-structure-factor) |
-| `none` | <a class="ed-tag ed-tag--neutral" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> X-ray | [Physics](https://easydiffraction.org/physics/diffraction/#eq-xray-structure-factor) |
+| `cromer-liberman` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> X-ray | [Physics](https://easydiffraction.org/physics/diffraction/#eq-xray-structure-factor) |
+| `sasaki1989` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> X-ray | [Physics](https://easydiffraction.org/physics/diffraction/#eq-xray-structure-factor) |
+| `it1992` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> X-ray | [Physics](https://easydiffraction.org/physics/diffraction/#eq-xray-structure-factor) |
+| `none` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> X-ray | [Physics](https://easydiffraction.org/physics/diffraction/#eq-xray-structure-factor) |
 
 ## <span class="ed-reference-icon" aria-hidden="true">&#62791;</span> Neutron scattering length {#neutron-scattering-length}
 
@@ -122,8 +122,8 @@ The current [nuclear neutron](https://easydiffraction.org/physics/diffraction/#e
 
 | Model | Status | Explanation |
 | --- | --- | --- |
-| Le Bail | Proposed | [Analysis](https://easydiffraction.org/physics/rietveld/#le-bail-intensity-extraction) |
-| Pawley | Proposed | [Analysis](https://easydiffraction.org/physics/rietveld/#pawley-intensity-extraction) |
+| Le Bail | Available | [Analysis](https://easydiffraction.org/physics/rietveld/#le-bail-intensity-extraction) |
+| Pawley | Available | [Analysis](https://easydiffraction.org/physics/rietveld/#pawley-intensity-extraction) |
 
 ## <span class="ed-reference-icon" aria-hidden="true">&#62398;</span> Descent {#descent}
 
@@ -138,7 +138,7 @@ The current [nuclear neutron](https://easydiffraction.org/physics/diffraction/#e
 
 | Type | Scope | Explanation |
 | --- | --- | --- |
-| `march-dollase` | linked phase in <a class="ed-tag ed-tag--neutral" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> powder | [Physics](https://easydiffraction.org/physics/corrections/orientation/#eq-march-dollase) |
+| `march-dollase` | linked phase in <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> powder | [Physics](https://easydiffraction.org/physics/corrections/orientation/#eq-march-dollase) |
 
 ## <span class="ed-reference-icon" aria-hidden="true">&#61486;</span> Reference snapshot {#reference-snapshot}
 

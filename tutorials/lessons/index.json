@@ -1,0 +1,950 @@
+{
+ "schema": "edi-data-index/1",
+ "entries": [
+  {
+   "id": "lesson-1.1",
+   "kind": "tutorial",
+   "name": "1.1. Open, save and find your way",
+   "description": "Open and save a project, find each page and change a preference",
+   "order": 1,
+   "files": [
+    {
+     "path": "lesson-1.1.ipynb",
+     "format": "ipynb",
+     "sha256": "b6b3ca4dda97966d139a8e56dd9b16d5cbe7bb9f6af47e6ff2878c05a2e7cab3",
+     "bytes": 9786
+    },
+    {
+     "path": "lesson-1.1.py",
+     "format": "py",
+     "sha256": "53c889b5314617c404d05d7b4feebf879955f6d1ab46d2b2cbc70443d919a558",
+     "bytes": 4944
+    }
+   ]
+  },
+  {
+   "id": "lesson-1.2",
+   "kind": "tutorial",
+   "name": "1.2. Your first calculated pattern",
+   "description": "Calculate a powder pattern without data and save the project as a ZIP",
+   "order": 2,
+   "files": [
+    {
+     "path": "lesson-1.2.ipynb",
+     "format": "ipynb",
+     "sha256": "91416e1693027f65c9ffdb5c0a5ce6ea588be9fb5828ab7a1ab4078458ad4c12",
+     "bytes": 8818
+    },
+    {
+     "path": "lesson-1.2.py",
+     "format": "py",
+     "sha256": "3ea74bb06681a9af934dbf786813492c095ceb3f0e37d8e3dc757f3d2c3b5941",
+     "bytes": 4170
+    }
+   ]
+  },
+  {
+   "id": "lesson-1.3",
+   "kind": "tutorial",
+   "name": "1.3. The project file",
+   "description": "Find the project files, edit an input and tell input from output",
+   "order": 3,
+   "files": [
+    {
+     "path": "lesson-1.3.ipynb",
+     "format": "ipynb",
+     "sha256": "4916b7e39f703bb442d35fbb12407403c87b8897519e3c4626aa839a14187c7d",
+     "bytes": 10845
+    },
+    {
+     "path": "lesson-1.3.py",
+     "format": "py",
+     "sha256": "5962b18b41dfe20f617a84d67a162e98796b153fec3a09bd18aa6b9e6dc69e5b",
+     "bytes": 5303
+    }
+   ]
+  },
+  {
+   "id": "lesson-2.1",
+   "kind": "tutorial",
+   "name": "2.1. Build a structure by hand",
+   "description": "Enter a space group, a cell and atom sites, and link the structure",
+   "order": 4,
+   "files": [
+    {
+     "path": "lesson-2.1.ipynb",
+     "format": "ipynb",
+     "sha256": "c438e4fd119cac9fedb3a43cabd51afcbf247cdb7352744fcf9a540b00dd4fa5",
+     "bytes": 10853
+    },
+    {
+     "path": "lesson-2.1.py",
+     "format": "py",
+     "sha256": "7747873a95d2fa3ad58f9b37d72a3f0baa98a66d43171a76c290d4881324696c",
+     "bytes": 4906
+    }
+   ]
+  },
+  {
+   "id": "lesson-2.2",
+   "kind": "tutorial",
+   "name": "2.2. Load from CIF and check it against the hand-built model",
+   "description": "Load a structure from CIF and compare it with the one built by hand",
+   "order": 5,
+   "files": [
+    {
+     "path": "lesson-2.2.ipynb",
+     "format": "ipynb",
+     "sha256": "6aa64a353675ec50dfa0699406e32b9627b767d6529b18c250266d4894207686",
+     "bytes": 9086
+    },
+    {
+     "path": "lesson-2.2.py",
+     "format": "py",
+     "sha256": "9915452d7b7ae8d396b0a6e1dc8ddbfbcab05d64f478f0c0b4635ccf1cc7f908",
+     "bytes": 4477
+    }
+   ]
+  },
+  {
+   "id": "lesson-2.3",
+   "kind": "tutorial",
+   "name": "2.3. Atom positions and occupancies",
+   "description": "Read atom positions and occupancies, and fit the ones that are free",
+   "order": 6,
+   "files": [
+    {
+     "path": "lesson-2.3.ipynb",
+     "format": "ipynb",
+     "sha256": "dc905e509a06f9932e3a42da471ad93cae21f3cc70c6020f6455a749f339508d",
+     "bytes": 10800
+    },
+    {
+     "path": "lesson-2.3.py",
+     "format": "py",
+     "sha256": "ade82508665153bb24f8876f2232fd73c9a94468875520fb40454b7f20555b14",
+     "bytes": 5749
+    }
+   ]
+  },
+  {
+   "id": "lesson-2.4",
+   "kind": "tutorial",
+   "name": "2.4. Displacement parameters",
+   "description": "Read isotropic and anisotropic displacements and their symmetry ties",
+   "order": 7,
+   "files": [
+    {
+     "path": "lesson-2.4.ipynb",
+     "format": "ipynb",
+     "sha256": "1a3028b3a9b01282112adb6a956fb930d426b3d11f0c4f9e3019a46d6ececa85",
+     "bytes": 10091
+    },
+    {
+     "path": "lesson-2.4.py",
+     "format": "py",
+     "sha256": "49eb295bd60116b124a9148a3b328fb9514aea5118e7a839a6320b82b340dbde",
+     "bytes": 4996
+    }
+   ]
+  },
+  {
+   "id": "lesson-2.5",
+   "kind": "tutorial",
+   "name": "2.5. Your own ties and equations",
+   "description": "Tie complementary occupancies and check a site shared by seven cations",
+   "order": 8,
+   "files": [
+    {
+     "path": "lesson-2.5.ipynb",
+     "format": "ipynb",
+     "sha256": "f4a998f3bb8114bef93756fecf7617f5138abbafdf91d6ed7e382e6a70e142ca",
+     "bytes": 11727
+    },
+    {
+     "path": "lesson-2.5.py",
+     "format": "py",
+     "sha256": "1e5cbf2bf9f92076fb59ae90a98f29a92a0ab90e12aca26b1d630bdc4d09540c",
+     "bytes": 6233
+    }
+   ]
+  },
+  {
+   "id": "lesson-3.1",
+   "kind": "tutorial",
+   "name": "3.1. Load powder data and set the experiment",
+   "description": "Check the experiment type, load powder data and set the instrument",
+   "order": 9,
+   "files": [
+    {
+     "path": "lesson-3.1.ipynb",
+     "format": "ipynb",
+     "sha256": "72f0a0e5548fcafc56e90279c388b3518164331c93ec6c9904c1b7e9de8f2a69",
+     "bytes": 10707
+    },
+    {
+     "path": "lesson-3.1.py",
+     "format": "py",
+     "sha256": "69049054467a5f9c67782a18cabecf62f3df86027f9de52e8ca86891e35746a6",
+     "bytes": 5443
+    }
+   ]
+  },
+  {
+   "id": "lesson-3.2",
+   "kind": "tutorial",
+   "name": "3.2. Background and excluded regions",
+   "description": "Place background points and exclude regions of the pattern",
+   "order": 10,
+   "files": [
+    {
+     "path": "lesson-3.2.ipynb",
+     "format": "ipynb",
+     "sha256": "860b11223053c8d49a1fd86e523342022319b345f3a6bef421a702ca46147543",
+     "bytes": 13767
+    },
+    {
+     "path": "lesson-3.2.py",
+     "format": "py",
+     "sha256": "fb9ce3676ad41dbdad9120d38e24109816d0f9984a89184adf22d60880eaebb3",
+     "bytes": 6970
+    }
+   ]
+  },
+  {
+   "id": "lesson-3.3",
+   "kind": "tutorial",
+   "name": "3.3. Your first fit",
+   "description": "Free parameters in stages, run a fit and read the residual",
+   "order": 11,
+   "files": [
+    {
+     "path": "lesson-3.3.ipynb",
+     "format": "ipynb",
+     "sha256": "8745c3660040a88f1c92ef3b9fcfa5d111a4d2b862a3d5eca00b0f6692dec707",
+     "bytes": 12760
+    },
+    {
+     "path": "lesson-3.3.py",
+     "format": "py",
+     "sha256": "f58fbb0e65b08dff4012b33cb9b11cf7d00b0aff2da74d1638be578ed1f479a4",
+     "bytes": 6577
+    }
+   ]
+  },
+  {
+   "id": "lesson-3.4",
+   "kind": "tutorial",
+   "name": "3.4. Fit quality and the report",
+   "description": "Read the fit statistics and save the report as HTML, CIF and PDF",
+   "order": 12,
+   "files": [
+    {
+     "path": "lesson-3.4.ipynb",
+     "format": "ipynb",
+     "sha256": "c62160ae96a4c331fbb205257d55179dfd702aa7c6cad9028776733878c4e80c",
+     "bytes": 14209
+    },
+    {
+     "path": "lesson-3.4.py",
+     "format": "py",
+     "sha256": "9f5d474a2fb267eae4f0846ad141660665bd4e4b640142da7c2704b24f2bdac3",
+     "bytes": 8051
+    }
+   ]
+  },
+  {
+   "id": "lesson-3.5",
+   "kind": "tutorial",
+   "name": "3.5. Correlations and ties",
+   "description": "Read correlations and tie a parameter the data cannot determine",
+   "order": 13,
+   "files": [
+    {
+     "path": "lesson-3.5.ipynb",
+     "format": "ipynb",
+     "sha256": "eded7c407bad66c47f0984e5e237a10f9c8fd6f474824a31575983345649ee36",
+     "bytes": 11956
+    },
+    {
+     "path": "lesson-3.5.py",
+     "format": "py",
+     "sha256": "3950e2ae56324923bf39dcfd2f8e9bdab7250240f8453d9397749fd0bb613858",
+     "bytes": 6727
+    }
+   ]
+  },
+  {
+   "id": "lesson-3.6",
+   "kind": "tutorial",
+   "name": "3.6. Peak profile and asymmetry",
+   "description": "Choose a peak profile and fit the peak asymmetry",
+   "order": 14,
+   "files": [
+    {
+     "path": "lesson-3.6.ipynb",
+     "format": "ipynb",
+     "sha256": "5747bb439b6ff3fe00a7fe198b561cb2de652f43d7985130d4d7b6b50cd815b3",
+     "bytes": 11249
+    },
+    {
+     "path": "lesson-3.6.py",
+     "format": "py",
+     "sha256": "b3973aca22dbe9f7d332db2b440310b537d25e8016c5947966780cf971c3248a",
+     "bytes": 6230
+    }
+   ]
+  },
+  {
+   "id": "lesson-3.7",
+   "kind": "tutorial",
+   "name": "3.7. Automatic background estimate",
+   "description": "Estimate background points and fit a Chebyshev background",
+   "order": 15,
+   "files": [
+    {
+     "path": "lesson-3.7.ipynb",
+     "format": "ipynb",
+     "sha256": "c9b0ce83ef19607022b5dd978a77cd15f4f2023ee0608e2d7ae5907d1844ef53",
+     "bytes": 15667
+    },
+    {
+     "path": "lesson-3.7.py",
+     "format": "py",
+     "sha256": "d64766cc964eb59370c211ea249545503f7d5dcf15ba2f2d649ed1624ea7e64f",
+     "bytes": 9181
+    }
+   ]
+  },
+  {
+   "id": "lesson-3.8",
+   "kind": "tutorial",
+   "name": "3.8. Time-of-flight data",
+   "description": "Read time-of-flight data, its d spacing and its peak profile",
+   "order": 16,
+   "files": [
+    {
+     "path": "lesson-3.8.ipynb",
+     "format": "ipynb",
+     "sha256": "9ad9ea35dd348018abcbcc8933567e77baa1ecf87644ccd5ccdc692bef2c2c6b",
+     "bytes": 9511
+    },
+    {
+     "path": "lesson-3.8.py",
+     "format": "py",
+     "sha256": "ed94e1a5a1425e189be56cd31db9c9143050f18867e38ae044479cfc9a1f958b",
+     "bytes": 4649
+    }
+   ]
+  },
+  {
+   "id": "lesson-3.9",
+   "kind": "tutorial",
+   "name": "3.9. Calibrate with a standard",
+   "description": "Calibrate the instrument against a known standard",
+   "order": 17,
+   "files": [
+    {
+     "path": "lesson-3.9.ipynb",
+     "format": "ipynb",
+     "sha256": "aefbf55e754bf46d84506b8fd9e39e24bae1b8b4f22ccb042776281cf8bde269",
+     "bytes": 8833
+    },
+    {
+     "path": "lesson-3.9.py",
+     "format": "py",
+     "sha256": "5eac14f6826ec0f54c637d717d222d81e32dc92aaa9bd4abfd777cd1436e55e8",
+     "bytes": 4192
+    }
+   ]
+  },
+  {
+   "id": "lesson-3.10",
+   "kind": "tutorial",
+   "name": "3.10. X-ray data",
+   "description": "Read an X-ray source, its Kα doublet and its polarization",
+   "order": 18,
+   "files": [
+    {
+     "path": "lesson-3.10.ipynb",
+     "format": "ipynb",
+     "sha256": "4034cb505135c4f8c4e3f93d9f5509c7cf474538ddd8398b1bfa6661ec19ea9b",
+     "bytes": 10915
+    },
+    {
+     "path": "lesson-3.10.py",
+     "format": "py",
+     "sha256": "fead03395a34c4aa04cdc681dca36234f00cba9ec582a8e9efce6a285cf20f27",
+     "bytes": 5992
+    }
+   ]
+  },
+  {
+   "id": "lesson-3.11",
+   "kind": "tutorial",
+   "name": "3.11. Le Bail and Pawley fitting",
+   "description": "Extract intensities with Le Bail and Pawley fits",
+   "order": 19,
+   "files": [
+    {
+     "path": "lesson-3.11.ipynb",
+     "format": "ipynb",
+     "sha256": "42a04c5d06bca26fbdedd7ff804d6c24d08bf24c41d17e52821e2c2cc7baed06",
+     "bytes": 13002
+    },
+    {
+     "path": "lesson-3.11.py",
+     "format": "py",
+     "sha256": "82bcf1fe4844e76f03d112bbfc5fd98ff5b0c654a84c7bf53343068b11b544fe",
+     "bytes": 7735
+    }
+   ]
+  },
+  {
+   "id": "lesson-3.13",
+   "kind": "tutorial",
+   "name": "3.13. Save a project as a NeXus file",
+   "description": "Save a project as one NeXus file, open it again and fit it",
+   "order": 20,
+   "files": [
+    {
+     "path": "lesson-3.13.ipynb",
+     "format": "ipynb",
+     "sha256": "2cd4ce8df11deb75c0e18d81bb52899a426b544bf57e042e4fe6ccb21be9fc39",
+     "bytes": 6249
+    },
+    {
+     "path": "lesson-3.13.py",
+     "format": "py",
+     "sha256": "be51b1837a719945ed8f89ac0fe024623af1dfaf984784146d8aadddcc99c873",
+     "bytes": 2495
+    }
+   ]
+  },
+  {
+   "id": "lesson-3.14",
+   "kind": "tutorial",
+   "name": "3.14. Ikeda-Carpenter profile",
+   "description": "Switch a time-of-flight fit to the Ikeda-Carpenter pulse profile and compare it",
+   "order": 21,
+   "files": [
+    {
+     "path": "lesson-3.14.ipynb",
+     "format": "ipynb",
+     "sha256": "31ac54fed1fc95cd462f6a9f4df15a38918dfb64f04579bd451f4c32718b0482",
+     "bytes": 8394
+    },
+    {
+     "path": "lesson-3.14.py",
+     "format": "py",
+     "sha256": "66a2a7fd9f6fee202f4611db6375561e390f45315eb6554ec32763a036180e28",
+     "bytes": 3813
+    }
+   ]
+  },
+  {
+   "id": "lesson-3.15",
+   "kind": "tutorial",
+   "name": "3.15. Instrument from a standard",
+   "description": "Calibrate the instrument on a standard and export it as an instrument file",
+   "order": 22,
+   "files": [
+    {
+     "path": "lesson-3.15.ipynb",
+     "format": "ipynb",
+     "sha256": "7460345251251c9ad52e9db4bfb9fdaa7c61ff1c6f4ceb5caf7e704f389e3478",
+     "bytes": 7602
+    },
+    {
+     "path": "lesson-3.15.py",
+     "format": "py",
+     "sha256": "e93f920d65a38fb15593afc9d7852d923e6c050e8f90e625acdd36c21e56fdac",
+     "bytes": 3494
+    }
+   ]
+  },
+  {
+   "id": "lesson-3.16",
+   "kind": "tutorial",
+   "name": "3.16. Crystallite size and strain",
+   "description": "Fit isotropic and anisotropic size and strain, and read the sizes each reflection sees",
+   "order": 23,
+   "files": [
+    {
+     "path": "lesson-3.16.ipynb",
+     "format": "ipynb",
+     "sha256": "372e09ae203d629e7637d71273dd8876e3f47050bcdb9a2f5103834e9b543d8d",
+     "bytes": 12555
+    },
+    {
+     "path": "lesson-3.16.py",
+     "format": "py",
+     "sha256": "c765976dbe3785ef0e55e9f6aa9327348417cd4cafd761ccb90d47ec31779eb4",
+     "bytes": 7021
+    }
+   ]
+  },
+  {
+   "id": "lesson-3.17",
+   "kind": "tutorial",
+   "name": "3.17. A sample with an instrument file",
+   "description": "Load a provided instrument file with a sample and fit only the sample's broadening",
+   "order": 24,
+   "files": [
+    {
+     "path": "lesson-3.17.ipynb",
+     "format": "ipynb",
+     "sha256": "f1c8fddd527218b1f6dfdcf2778c468829eedd1d525110dc3cfc6c45c61d05d2",
+     "bytes": 9739
+    },
+    {
+     "path": "lesson-3.17.py",
+     "format": "py",
+     "sha256": "9fc78bfd97db3719eb110d6d36e86558dacc872b282a8d2adadc8d4022856c3e",
+     "bytes": 5262
+    }
+   ]
+  },
+  {
+   "id": "lesson-4.1",
+   "kind": "tutorial",
+   "name": "4.1. Load reflections and set the experiment",
+   "description": "Load single-crystal reflections and choose the ones the fit uses",
+   "order": 25,
+   "files": [
+    {
+     "path": "lesson-4.1.ipynb",
+     "format": "ipynb",
+     "sha256": "36aefb5503076ade6ab9f3f4b74df0f47577fea607884dee3822a2855175b391",
+     "bytes": 12542
+    },
+    {
+     "path": "lesson-4.1.py",
+     "format": "py",
+     "sha256": "45832378e340c92651394fd3ff676c42c8de131abc05818ef7efa31dfb4d99d5",
+     "bytes": 7340
+    }
+   ]
+  },
+  {
+   "id": "lesson-4.2",
+   "kind": "tutorial",
+   "name": "4.2. Your first single-crystal fit",
+   "description": "Fit a single crystal and read its intensity statistics",
+   "order": 26,
+   "files": [
+    {
+     "path": "lesson-4.2.ipynb",
+     "format": "ipynb",
+     "sha256": "dd84c787d637848d5fc360df4165972687a46dfbd4605f04b52c05b795b56921",
+     "bytes": 12764
+    },
+    {
+     "path": "lesson-4.2.py",
+     "format": "py",
+     "sha256": "e4d83f79d1ce05524f3b0764c22efaf688700ee94f2c90cbd4a16a9068cca44a",
+     "bytes": 7064
+    }
+   ]
+  },
+  {
+   "id": "lesson-4.3",
+   "kind": "tutorial",
+   "name": "4.3. Time-of-flight single crystal",
+   "description": "Read the wavelength of each reflection in time-of-flight data",
+   "order": 27,
+   "files": [
+    {
+     "path": "lesson-4.3.ipynb",
+     "format": "ipynb",
+     "sha256": "dc5215059241f6909f5cc1f5272716c683c64590b80bd0b9b0a808374eabcf14",
+     "bytes": 10924
+    },
+    {
+     "path": "lesson-4.3.py",
+     "format": "py",
+     "sha256": "2225b907287bd45102741f021e97f8b363bcbf7e43c938e803b55e33dc1b6fb3",
+     "bytes": 6051
+    }
+   ]
+  },
+  {
+   "id": "lesson-5.1",
+   "kind": "tutorial",
+   "name": "5.1. Fit a known structure",
+   "description": "Read a magnetic group and its k, and fit the moments",
+   "order": 28,
+   "files": [
+    {
+     "path": "lesson-5.1.ipynb",
+     "format": "ipynb",
+     "sha256": "3be3ad6b1c93f68f3e5624bb41d0eefb18b5ee95e65949f23efd9381e9c9ba54",
+     "bytes": 10078
+    },
+    {
+     "path": "lesson-5.1.py",
+     "format": "py",
+     "sha256": "e825545249643d20f6858d481fb7dc2164b4d299794dbfacac7ca9b61d169c88",
+     "bytes": 5186
+    }
+   ]
+  },
+  {
+   "id": "lesson-5.2",
+   "kind": "tutorial",
+   "name": "5.2. Find k",
+   "description": "Mark the peaks the model misses and find the propagation vector k",
+   "order": 29,
+   "files": [
+    {
+     "path": "lesson-5.2.ipynb",
+     "format": "ipynb",
+     "sha256": "abe3b5cf878928b81fcecda773fe006965a64a8671d711fa0ddf4a8599833024",
+     "bytes": 11725
+    },
+    {
+     "path": "lesson-5.2.py",
+     "format": "py",
+     "sha256": "be8c889e601c6f5f94d22687cda4fcf2139df0482f850393fbb80d06bf03be0c",
+     "bytes": 6774
+    }
+   ]
+  },
+  {
+   "id": "lesson-5.3",
+   "kind": "tutorial",
+   "name": "5.3. Choose a magnetic group",
+   "description": "Choose a magnetic group from the candidates and add it",
+   "order": 30,
+   "files": [
+    {
+     "path": "lesson-5.3.ipynb",
+     "format": "ipynb",
+     "sha256": "0ea8ef1866588b808e9febb473db8ce45ff27f25b9a8e50ffe5296f5b82662d4",
+     "bytes": 11057
+    },
+    {
+     "path": "lesson-5.3.py",
+     "format": "py",
+     "sha256": "6b9d6432488e6bf443c9a66a4762f6274d88c44dc3451bc8e2cad5f8de1bd039",
+     "bytes": 5923
+    }
+   ]
+  },
+  {
+   "id": "lesson-5.4",
+   "kind": "tutorial",
+   "name": "5.4. Compare candidates",
+   "description": "Fit two candidate groups and choose one by the fit",
+   "order": 31,
+   "files": [
+    {
+     "path": "lesson-5.4.ipynb",
+     "format": "ipynb",
+     "sha256": "f73d55fc624eb906de1f2c3df8e15a1217cabadecd9fef3df071b43a118ddd23",
+     "bytes": 13878
+    },
+    {
+     "path": "lesson-5.4.py",
+     "format": "py",
+     "sha256": "e946684cba021fe011dee02015b1d5ade5202d95e378d00e27540dcc30f37f2c",
+     "bytes": 8308
+    }
+   ]
+  },
+  {
+   "id": "lesson-5.5",
+   "kind": "tutorial",
+   "name": "5.5. Type IV",
+   "description": "Read the anti-translation of a type IV group and reload the model",
+   "order": 32,
+   "files": [
+    {
+     "path": "lesson-5.5.ipynb",
+     "format": "ipynb",
+     "sha256": "bce85b9d37bbe323182f428ca54b2f0c2c195cd591440c9021126c343129bfff",
+     "bytes": 12710
+    },
+    {
+     "path": "lesson-5.5.py",
+     "format": "py",
+     "sha256": "ec04d13b88c8c647aa4fc634177ecaa46cf2ae41de6071c2ac450fbfcbc2c070",
+     "bytes": 7279
+    }
+   ]
+  },
+  {
+   "id": "lesson-5.6",
+   "kind": "tutorial",
+   "name": "5.6. Fit a magnetic single crystal",
+   "description": "Fit three temperatures separately and compare cobalt moments",
+   "order": 33,
+   "files": [
+    {
+     "path": "lesson-5.6.ipynb",
+     "format": "ipynb",
+     "sha256": "3e2c22c2d9a343669f6aed47c7714e47077749ef2b643fd62671a99512bee353",
+     "bytes": 17783
+    },
+    {
+     "path": "lesson-5.6.py",
+     "format": "py",
+     "sha256": "2eb5eaf0b697b5b4afbdb482b3ae873435ec1c0115771729a8c9bab864a85162",
+     "bytes": 11666
+    }
+   ]
+  },
+  {
+   "id": "lesson-5.7",
+   "kind": "tutorial",
+   "name": "5.7. Fit by symmetry modes",
+   "description": "Fit mode amplitudes instead of coordinates and moments, on four banks at once",
+   "order": 34,
+   "files": [
+    {
+     "path": "lesson-5.7.ipynb",
+     "format": "ipynb",
+     "sha256": "b156ab94839fea53396c24c88ab754bd5d25b2588f0b9d77abb28903f57c5263",
+     "bytes": 8261
+    },
+    {
+     "path": "lesson-5.7.py",
+     "format": "py",
+     "sha256": "7b4de26750824ddff217754453b69eab9c651a119bcda126ca43141109f19764",
+     "bytes": 3962
+    }
+   ]
+  },
+  {
+   "id": "lesson-5.8",
+   "kind": "tutorial",
+   "name": "5.8. Fit CeB₆ with two propagation vectors",
+   "description": "Refine a magnetic supercell against a neutron difference pattern",
+   "order": 35,
+   "files": [
+    {
+     "path": "lesson-5.8.ipynb",
+     "format": "ipynb",
+     "sha256": "bf98626c30aaabbd002272eccfe8e0bab83469872a9fcd1862c676f8b2f9407c",
+     "bytes": 8064
+    },
+    {
+     "path": "lesson-5.8.py",
+     "format": "py",
+     "sha256": "8bff3529ba23bc90a64e9eb92f022e8bed6485d4a68e2a7dc79b8d50c736cd6d",
+     "bytes": 3731
+    }
+   ]
+  },
+  {
+   "id": "lesson-5.9",
+   "kind": "tutorial",
+   "name": "5.9. Fit two arms of the Ho₂BaNiO₅ star",
+   "description": "Fit magnetic modes and compare the same pattern with one arm held at zero",
+   "order": 36,
+   "files": [
+    {
+     "path": "lesson-5.9.ipynb",
+     "format": "ipynb",
+     "sha256": "f7cb671283e2caf4c51c2eb0c60c7164250ace159947b616920f33dcdcff2a7a",
+     "bytes": 8148
+    },
+    {
+     "path": "lesson-5.9.py",
+     "format": "py",
+     "sha256": "31bf35d1e09a370a401e41d83f7d89586a6aa68a59aefd2790dcdf8d37506c81",
+     "bytes": 3709
+    }
+   ]
+  },
+  {
+   "id": "lesson-5.10",
+   "kind": "tutorial",
+   "name": "5.10. Refine four patterns for a W-type hexaferrite",
+   "description": "Refine shared neutron-bank moments and separate neutron and X-ray cells",
+   "order": 37,
+   "files": [
+    {
+     "path": "lesson-5.10.ipynb",
+     "format": "ipynb",
+     "sha256": "179b3e5481d7bb5731ccdd5fad2382078f66833f4873f8724622f5482ae31970",
+     "bytes": 7883
+    },
+    {
+     "path": "lesson-5.10.py",
+     "format": "py",
+     "sha256": "e4c3d0f2437f1a377aa7337963a8564a9c1b5a97c14c5678d48ff831ddc03121",
+     "bytes": 3859
+    }
+   ]
+  },
+  {
+   "id": "lesson-6.1",
+   "kind": "tutorial",
+   "name": "6.1. Two phases in one pattern",
+   "description": "Fit two phases in one pattern and compare a cylinder absorption correction",
+   "order": 38,
+   "files": [
+    {
+     "path": "lesson-6.1.ipynb",
+     "format": "ipynb",
+     "sha256": "edec6b5e73296479cf74a45773a1baadfbb25a67878203543d21a2ab709c4e77",
+     "bytes": 14630
+    },
+    {
+     "path": "lesson-6.1.py",
+     "format": "py",
+     "sha256": "65dcf69650b3dbecc14039fe7f5837544a363b955c71c77975371ee136bcf006",
+     "bytes": 8400
+    }
+   ]
+  },
+  {
+   "id": "lesson-6.2",
+   "kind": "tutorial",
+   "name": "6.2. Joint fit of neutron and X-ray data",
+   "description": "Fit neutron and X-ray data jointly and read each one's statistics",
+   "order": 39,
+   "files": [
+    {
+     "path": "lesson-6.2.ipynb",
+     "format": "ipynb",
+     "sha256": "423786a51156dc0898cd44eb3b1860b8dd25bb3869ff39a98498a9893d9259a4",
+     "bytes": 10377
+    },
+    {
+     "path": "lesson-6.2.py",
+     "format": "py",
+     "sha256": "56c06d0e6019323df96cc029e38e301e6719ea681d3d78acea590a4a057ae54b",
+     "bytes": 5483
+    }
+   ]
+  },
+  {
+   "id": "lesson-6.3",
+   "kind": "tutorial",
+   "name": "6.3. Several detector banks",
+   "description": "Fit several detector banks with one structure",
+   "order": 40,
+   "files": [
+    {
+     "path": "lesson-6.3.ipynb",
+     "format": "ipynb",
+     "sha256": "69271485912dd65a72233427fc1dbff76a98d6d6a7cac006471787a57de04222",
+     "bytes": 10272
+    },
+    {
+     "path": "lesson-6.3.py",
+     "format": "py",
+     "sha256": "949290af759461ac36fa285a69cc2977aac0a06206f0894bf91b4e2a279cca54",
+     "bytes": 5282
+    }
+   ]
+  },
+  {
+   "id": "lesson-6.4",
+   "kind": "tutorial",
+   "name": "6.4. Shared parameters",
+   "description": "Share parameters across banks and compare them with ties by hand",
+   "order": 41,
+   "files": [
+    {
+     "path": "lesson-6.4.ipynb",
+     "format": "ipynb",
+     "sha256": "b96c4cfefe742669d0a02d189ba679dfb9c284809e564329a55767c248c13464",
+     "bytes": 15664
+    },
+    {
+     "path": "lesson-6.4.py",
+     "format": "py",
+     "sha256": "e4bc567ece1a0087eb3d716913c0a2fa3ca051ac26a0e414797c17fbeaab31a8",
+     "bytes": 9575
+    }
+   ]
+  },
+  {
+   "id": "lesson-6.5",
+   "kind": "tutorial",
+   "name": "6.5. Sequential fits",
+   "description": "Fit a scan template, run sequential fits and read the evolution",
+   "order": 42,
+   "files": [
+    {
+     "path": "lesson-6.5.ipynb",
+     "format": "ipynb",
+     "sha256": "261291df6948f1d1e45433a2c5f0571d2b9b6baf670ccbc6f70f18a2b9f835d9",
+     "bytes": 14551
+    },
+    {
+     "path": "lesson-6.5.py",
+     "format": "py",
+     "sha256": "d89b397d1e3222448469e7a171b2ad25b523309a4134bbceb2fd03ea5a492ecf",
+     "bytes": 8947
+    }
+   ]
+  },
+  {
+   "id": "lesson-6.6",
+   "kind": "tutorial",
+   "name": "6.6. Series of joint fits",
+   "description": "Run a joint fit of several banks at each point of a scan",
+   "order": 43,
+   "files": [
+    {
+     "path": "lesson-6.6.ipynb",
+     "format": "ipynb",
+     "sha256": "0f805f985af8807b0186493d714907225b0d108dac459eeef90f33b429ca6301",
+     "bytes": 13241
+    },
+    {
+     "path": "lesson-6.6.py",
+     "format": "py",
+     "sha256": "f97ad1fdd36202aa301ac1f995bcd55d0de4c3b6cc62c3c67a3788f74a806c54",
+     "bytes": 7930
+    }
+   ]
+  },
+  {
+   "id": "lesson-6.7",
+   "kind": "tutorial",
+   "name": "6.7. Magnetic order over a temperature scan",
+   "description": "Fit a scan and find where the magnetic moments vanish",
+   "order": 44,
+   "files": [
+    {
+     "path": "lesson-6.7.ipynb",
+     "format": "ipynb",
+     "sha256": "dd736363f5b74e12e6667efd3366832a1fda9a227e9b83a8027264cd12021317",
+     "bytes": 14469
+    },
+    {
+     "path": "lesson-6.7.py",
+     "format": "py",
+     "sha256": "7b56091aaa4e4c63ab328ff0d1205ac0cffba107d8834c3fc554b0d4b0dc62fa",
+     "bytes": 9164
+    }
+   ]
+  },
+  {
+   "id": "lesson-7.3",
+   "kind": "tutorial",
+   "name": "7.3. Use your own assistant",
+   "description": "Give your own assistant the instructions and check its project",
+   "order": 45,
+   "files": [
+    {
+     "path": "lesson-7.3.ipynb",
+     "format": "ipynb",
+     "sha256": "31490aee653a9ee3fe2a7d938c9297ff186be7333094b6cf7997eb2e2378e1a0",
+     "bytes": 28579
+    },
+    {
+     "path": "lesson-7.3.py",
+     "format": "py",
+     "sha256": "017d69b9c797872b61992bdc7d0cf4ecb63bcb6478010b38ea37d5f15644f939",
+     "bytes": 21400
+    }
+   ]
+  }
+ ]
+}

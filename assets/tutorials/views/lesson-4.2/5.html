@@ -1,0 +1,1145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tb₂Ti₂O₇ [Fd-3m] · HEiDi @ MLZ (FRM II)</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #ffffff;
+  --page-bg: #8a8a8a;
+  --ink: #000000;
+  --muted: #5f6368;
+  /* The table header and stripes in the docs' code-cell colour, so a report view on a notebook page matches its code
+     blocks (the owner, 2026-11-09). */
+  --rowshade: #f5f5f5;
+  --tableborder: #bec7d0;
+  /* The charts' frames, between the tables' border and the grid, and their lighter grid (the owner, 2026-11-08). */
+  --chartframe: #d4dce4;
+  --chartgrid: #ebf0f8;
+  --bw: 0.4pt;
+  --body-font: 'Utopia', 'Charter', 'Bitstream Charter', Georgia, 'Times New Roman', serif;
+  --head-font: 'PT Sans', 'Trebuchet MS', 'Segoe UI', sans-serif;
+  --body-size: 10.04pt;
+  --chart-ink: #444444;  /* the charts' text, plotly's own grey */
+  /* Links in the brand's colour, the same once visited; a page showing a view (the docs) may set its own. */
+  --link: #0084c7;
+  --link-hover: #0084c7;
+  --colsep: 9pt;
+  --wide-colsep: 4pt;
+  --lead: 20.4pt;
+}
+* { box-sizing: border-box; }
+a, a:visited { color: var(--link); }
+a:hover, a:focus { color: var(--link-hover); }
+html { background: var(--page-bg); }
+body {
+  margin: 0;
+  padding: 24px 0;
+  background: var(--page-bg);
+  color: var(--ink);
+  font-family: var(--body-font);
+  font-size: var(--body-size);
+  font-variant-numeric: lining-nums;
+  line-height: var(--lead);
+}
+.report-shell {
+  width: 21.59cm;
+  min-height: 27.94cm;
+  margin: 0 auto;
+  padding: 2.5cm;
+  background: var(--paper);
+  box-shadow: 0 2px 14px rgb(0 0 0 / 45%);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+.report-title, h1, h2, h3, h4 { margin: 0; font-family: var(--head-font); font-weight: 400; line-height: 1.2; }
+.report-title { margin: 0 0 22.8pt; }
+.report-title .t1 { margin: 0 0 14pt; font-size: 14.35pt; line-height: 1.15; }
+.report-title .t2 { margin: 0; font-size: 17.22pt; line-height: 1.15; }
+.report-title .authors { margin: 7pt 0 0; font-family: var(--body-font); font-size: 10.04pt; color: var(--muted); }
+h2 { margin: 16.8pt 0 7pt; font-size: 14.35pt; }
+h3 { margin: 17.5pt 0 10.8pt; font-size: 11.96pt; }
+h4 { margin: 13.2pt 0 6.2pt; font-size: 10.91pt; }
+.section-number { margin-right: 0.5em; }
+p { margin: 11.9pt 0 20.4pt; hyphens: auto; text-align: justify; }
+p.note { margin: 1.55pt 0 9.5pt; color: var(--muted); text-align: left; }
+.record + .record { margin-top: 26px; }
+table {
+  width: auto;
+  max-width: 100%;
+  margin: 1.55pt 0 9.5pt;
+  border: var(--bw) solid var(--tableborder);
+  border-collapse: collapse;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+thead tr { background: var(--rowshade); }
+tbody tr:nth-child(even) { background: var(--rowshade); }
+tbody tr:nth-child(odd) { background: var(--paper); }
+thead th { border-bottom: var(--bw) solid var(--tableborder); }
+th, td {
+  padding: 0 var(--colsep);
+  text-align: left;
+  vertical-align: baseline;
+  font-weight: 400;
+  line-height: var(--lead);
+  white-space: nowrap;
+}
+.numeric { text-align: right; }
+.numeric-header { text-align: center; }
+.number {
+  display: inline-grid;
+  grid-template-columns: var(--number-left) 0.35ch var(--number-right);
+  white-space: nowrap;
+}
+.number-left { text-align: right; }
+.number-dot { text-align: center; }
+.number-right { text-align: left; }
+.number-joined { grid-column: 2 / 4; }
+.key-value .key { padding-right: 28px; }
+.table-scroll { max-width: 100%; margin: 1.55pt 0 9.5pt; overflow-x: auto; }
+.table-scroll table { margin: 0; }
+.wide-table th, .wide-table td { padding: 0 var(--wide-colsep); }
+td.wrap { white-space: normal; }
+/* The change column: right-aligned on the percentage's last digit, the direction an arrow icon after a fixed gap. */
+td.change, th.change { text-align: right; white-space: nowrap; }
+/* A poorly determined or strongly correlated parameter's s.u., its reasons in the title (edi ADR-0085). */
+td.su-flag, td.su-flag span, .su-flag-term { color: #c8323c; }
+.change-arrow { display: inline-block; width: 0.75em; height: 0.85em; margin-left: 0.25em; vertical-align: -0.1em; fill: currentColor; }
+table.correlations { border: none; }
+table.correlations tbody tr { background: none; }
+table.correlations thead tr { background: none; }
+table.correlations thead th { border-bottom: none; text-align: center; }
+table.correlations td {
+  width: 3.2em;
+  min-width: 3.2em;
+  height: 3.2em;
+  padding: 0;
+  border: var(--bw) solid var(--tableborder);
+  text-align: center;
+  vertical-align: middle;
+}
+/* A figure is spaced as a table is; a structure view is also framed as one, a chart has no border round it (the
+   owner, 2026-10-13 and 2026-10-14). */
+.figure { margin: 1.55pt 0 9.5pt; }
+.pattern-figure { position: relative; width: 100%; height: 440px; }
+/* A scan's evolution: one chart per parameter, one to a row, its height to its width the app's Evolution tab's (the
+   owner, 2026-10-14). */
+.evolution-figure { aspect-ratio: 100 / 105; min-width: 0; box-sizing: border-box; overflow: hidden; }
+.structure-figure {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: var(--bw) solid var(--tableborder);
+}
+.figure-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font-family: var(--head-font);
+}
+.structure-legend {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  padding: 6px 10px;
+  border: 1px solid #e2e2e2;
+  background: rgb(255 255 255 / 70%);
+  font: 12px/1.7 var(--head-font);
+}
+.structure-legend .atom-mark {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  margin-right: 7px;
+  vertical-align: middle;
+}
+.structure-legend .atom-mark svg { width: 100%; height: 100%; fill: currentColor; }
+.axis-letter {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  font: 700 18px/1 var(--head-font);
+}
+.atom-label {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  font: 12px/1 var(--head-font);
+  text-shadow: 0 0 2px #fff, 0 0 2px #fff;
+}
+/* The structure view's and the pattern chart's toolbars, as the app has them. */
+.viewer-toolbar { position: absolute; top: 10px; right: 10px; display: flex; gap: 4px; }
+.viewer-toolbar .gap { width: 8px; }
+.viewer-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 1px solid #dcdcdc;
+  background: #f4f4f4;
+  color: #333;
+  cursor: pointer;
+  font: 700 16px/1 var(--head-font);
+}
+.viewer-button:hover { background: #e9e9e9; }
+.viewer-button[aria-pressed="true"] { color: #00a3e3; }
+.viewer-button:disabled { opacity: 0.4; cursor: default; }
+.viewer-button svg { width: 19px; height: 19px; fill: currentColor; }
+.viewer-toolbar select {
+  height: 30px;
+  padding: 0 4px;
+  border: 1px solid #dcdcdc;
+  background: #f4f4f4;
+  color: #333;
+  font: 13px/1 var(--head-font);
+  cursor: pointer;
+}
+/* The fitted parameters' column notes: one term to a line, the explanations aligned. */
+.column-notes { list-style: disc; margin: 0 0 9.5pt; padding-left: 1.4em; font-size: 0.92em; }
+.column-notes .term { display: inline-block; min-width: 4.4em; margin-right: 0.5em; font-weight: 700; }
+/* A pattern chart's tick-row label: the structure's icon and name, as the app's chart writes them. */
+.pattern-row-label {
+  position: absolute;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font: 12px/1 var(--head-font);
+  white-space: nowrap;
+  pointer-events: none;
+}
+.pattern-row-label svg { width: 16px; height: 16px; fill: currentColor; }
+@media (max-width: 700px) {
+  html, body { background: var(--paper); }
+  body { padding: 0; }
+  .report-shell { width: 100%; min-height: 0; padding: 24px 16px 42px; box-shadow: none; }
+}
+@media print {
+  html, body { background: none; }
+  body { padding: 0; }
+  .report-shell { width: auto; min-height: 0; padding: 0; box-shadow: none; }
+}
+
+:root {
+  --body-font: 'Noto Sans', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --head-font: 'Noto Sans', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+html, body { background: var(--paper); padding: 0; font-family: var(--body-font); }
+.report-view { padding: 8px 12px; }
+.report-view > h3:first-child { margin-top: 0; }
+/* A notebook page's tables fill its width, as the site's do (owner record 2026-11-09); a saved report keeps its own. */
+.report-view table { width: 100%; }
+/* The correlations sized to their content: the names beside the matrix, not the matrix at the far right. */
+.report-view table.correlations { width: auto; }
+.report-view td.wrap { white-space: normal; }
+.report-view td.change, .report-view th.change { text-align: right; white-space: nowrap; }
+.report-view td.su-flag, .report-view td.su-flag span, .report-view .su-flag-term { color: #c8323c; }
+.report-view .change-arrow { display: inline-block; width: 0.75em; height: 0.85em; margin-left: 0.25em; vertical-align: -0.1em; fill: currentColor; }
+</style>
+<script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js", "three/addons/controls/OrbitControls.js": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js"}}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,400,400i,500,700&amp;display=fallback">
+<style>:root { --body-font: "Inter", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; --head-font: "Inter", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; --body-size: 15px; --ink: rgba(0, 0, 0, 0.87); --chart-ink: rgba(0, 0, 0, 0.87); --chart-size: 15px; --link: #0084c7; --link-hover: #0084c7; }</style>
+</head>
+<body>
+<main class="report-view">
+<div class="figure pattern-figure" data-index="0"></div>
+</main>
+<script type="application/json" id="edi-report-model">{"schema_version":1,"generated":"2026-12-15 14:20 UTC+00:00","sections":["summary","analysis","structures","experiments","correlations"],"contents":[{"key":"charts","title":"Charts","included":true},{"key":"correlations","title":"Correlations","included":true}],"name":"sc-neut-cwl_tb2ti2o7-heidi","title":"Tb₂Ti₂O₇ [Fd-3m] · HEiDi @ MLZ (FRM II)","authors":"","description":"Terbium titanate crystal · Neutron data · Atom motion and extinction","structure_ids":["tb2ti2o7"],"experiment_ids":["heidi"],"analysis_categories":[{"id":"software","title":"Software","rows":[{"label":"Framework","text":"edi 0.0.0-dev","units":""},{"label":"Calculator","text":"crysta","units":""}],"table":{"columns":[],"rows":[]}},{"id":"minimizer","title":"Minimizer","rows":[{"label":"Type","text":"crysta","units":""},{"label":"Max iterations","text":"50","units":""},{"label":"Stop rules","text":"χ² change or Shift/s.u.","units":""},{"label":"χ² change tolerance","text":"0.000100","units":""},{"label":"Shift/s.u. tolerance","text":"0.1","units":""}],"table":{"columns":[],"rows":[]}},{"id":"fitting_mode","title":"Fitting mode","rows":[{"label":"Mode","text":"Single experiment","units":""}],"table":{"columns":[],"rows":[]}},{"id":"fit_result","title":"Fit result","rows":[{"label":"Overall status","text":"Success","units":""},{"label":"Time","text":"0.011","units":"s"},{"label":"Iterations","text":"6","units":""},{"label":"Stopped by","text":"χ² change (2.21e-05)","units":""},{"label":"Last largest shift/s.u.","text":"0.14","units":""},{"label":"Reduced χ²","text":"1.33","units":""},{"label":"R(F²)","text":"2.42","units":"%"},{"label":"WR(F²)","text":"2.88","units":"%"}],"table":{"columns":[],"rows":[]}}],"parameters":[],"fitted":true,"correlations":{"labels":["tb2ti2o7.atom_site_aniso.Tb.adp_11","tb2ti2o7.atom_site_aniso.O1.adp_22","heidi.linked_structure.tb2ti2o7.scale","heidi.extinction.domain_radius","heidi.extinction.mosaic_spread"],"values":[null,null,null,null,null,0.526214215993098,null,null,null,null,0.6878619629683032,0.6540247117538968,null,null,null,0.19714280126889028,0.20656396360818183,0.18898295162452544,null,null,0.19531641417432677,0.1454990512516062,0.4892509856351717,-0.6285577369363989,null],"level":0.6285577369363989,"available":12,"empty_text":""},"evolution":null,"structures":[{"id":"tb2ti2o7","categories":[{"id":"space_group","title":"Space group","rows":[{"label":"name","text":"F d -3 m","units":""},{"label":"number","text":"227","units":""},{"label":"Crystal system","text":"cubic","units":""}],"table":{"columns":[],"rows":[]}},{"id":"cell","title":"Cell","rows":[{"label":"a","text":"10.1300","units":"Å"},{"label":"b","text":"10.1300","units":"Å"},{"label":"c","text":"10.1300","units":"Å"},{"label":"α","text":"90","units":"deg"},{"label":"β","text":"90","units":"deg"},{"label":"γ","text":"90","units":"deg"}],"table":{"columns":[],"rows":[]}},{"id":"atom_site","title":"Atom sites","rows":[],"table":{"columns":["id","type","x","y","z","WP","occ","U eq (Å²)","ADP type"],"rows":[["Tb","Tb","1/2","1/2","1/2","16d","1.0000","0.00696(9)","Uani"],["Ti","Ti","0","0","0","16c","1.0000","0.00617(14)","Uani"],["O1","O","0.32798(4)","1/8","1/8","48f","1.0000","0.00616(8)","Uani"],["O2","O","3/8","3/8","3/8","8b","1.0000","0.00442(12)","Uani"]]}},{"id":"atom_site_aniso","title":"Atomic displacement","rows":[],"table":{"columns":["id","U₁₁ (Å²)","U₂₂ (Å²)","U₃₃ (Å²)","U₁₂ (Å²)","U₁₃ (Å²)","U₂₃ (Å²)"],"rows":[["Tb","0.00696(9)","0.00696(9)","0.00696(9)","-0.00227(8)","-0.00227(8)","-0.00227(8)"],["Ti","0.00617(14)","0.00617(14)","0.00617(14)","-0.00028(17)","-0.00028(17)","-0.00028(17)"],["O1","0.00742(12)","0.00553(9)","0.00553(9)","0","0","0.00193(9)"],["O2","0.00442(12)","0.00442(12)","0.00442(12)","0","0","0"]]}}],"scene":{"current":false,"has_copies":false,"cell_basis":[[0,0,0],[0,0,0],[0,0,0]],"atoms":[],"bonds":[],"cell_edges":[],"axes":[],"labels":[],"legend":[],"substituted_elements":[],"frame":{"target":[0,0,0],"view_direction":[0,0,0],"view_up":[0,0,0],"half_width":0,"half_height":0,"pad":0}},"view":{"direction":[0.36917029919249134,0.23946181569242683,0.8979818088466005],"up":[-0.09105125514969287,0.970905782671669,-0.2214760260397936],"magnification":0.9,"pan_x":0,"pan_y":0,"projection":"orthographic"},"drawing":{"fitted_half_height":0,"spheres":[],"cylinders":[],"shared":[],"triad":[]},"along":[],"labels":[],"browser":{"empty":true}}],"experiments":[{"id":"heidi","categories":[{"id":"experiment_type","title":"Experiment type","rows":[{"label":"sample form","text":"Single crystal","units":""},{"label":"beam mode","text":"Constant wavelength","units":""},{"label":"probe","text":"Neutron","units":""},{"label":"scattering type","text":"Bragg","units":""}],"table":{"columns":[],"rows":[]}},{"id":"measured_reflections","title":"Measured reflections","rows":[{"label":"File","text":"experiments/heidi.edi","units":""},{"label":"Reflections","text":"220","units":""}],"table":{"columns":[],"rows":[]}},{"id":"instrument","title":"Instrument","rows":[{"label":"Wavelength","text":"0.79300","units":"Å"}],"table":{"columns":[],"rows":[]}},{"id":"extinction","title":"Extinction","rows":[{"label":"type","text":"Isotropic Becker-Coppens mixed","units":""},{"label":"mosaic distribution","text":"Gaussian","units":""},{"label":"Crystal radius","text":"3","units":"mm"},{"label":"Domain radius","text":"2.9(16)","units":"μm"},{"label":"Mosaic spread","text":"2740(90)","units":"rad⁻¹"}],"table":{"columns":[],"rows":[]}},{"id":"linked_structure","title":"Linked structures","rows":[],"table":{"columns":["structure","scale"],"rows":[["tb2ti2o7","5.90(4)"]]}},{"id":"scattering_source","title":"Scattering source","rows":[{"label":"neutron scattering lengths","text":"Sears (1992)","units":""}],"table":{"columns":[],"rows":[]}}],"pattern":{"current":false,"x":{"title":"","segments":[],"min":0,"max":0,"scale":"linear"},"y_main":{"title":"","segments":[],"min":0,"max":0,"scale":"linear"},"y_residual":{"title":"","segments":[],"min":0,"max":0,"scale":"linear"},"series":[],"excluded":[],"layout":[],"hover":[],"bragg_labels":[],"title":"","legend":false,"browser":{"readout_colours":{"meas.0":"#618EC8","meas.1":"#8B9762","meas.2":"#6F5A8F","calc":"#E5533D","bkg":"#8A8A8A","resid":"#737373","bragg.0":"#DB7A12","bragg.1":"#DB7A12","bragg.2":"#C877B7","bragg.3":"#6F5A8F","bragg.4":"#8B5A2B","structure.0":"#DB7A12","structure.1":"#DB7A12","structure.2":"#C877B7","structure.3":"#6F5A8F","structure.4":"#8B5A2B","excluded":"#8C8C8C"},"traces":[],"shapes":[],"annotations":[],"main_title":"","residual_title":"","bottom_axis":"y","bragg_rows":0,"fixed_height":0}},"single_crystal":{"h":[1,2,3,2,4,3,4,5,3,4,5,4,6,5,6,4,7,5,6,5,7,8,7,6,8,6,7,5,6,8,7,9,6,9,8,9,7,7,10,8,7,9,6,10,9,10,11,7,8,11,9,9,10,9,11,10,12,8,7,11,12,10,9,11,12,9,8,12,10,11,13,9,11,10,12,9,13,11,10,12,13,9,8,13,11,12,10,10,14,13,11,14,10,12,11,9,12,10,12,14,13,11,13,12,13,15,11,10,14,14,15,10,14,13,11,15,9,12,14,12,15,13,11,11,16,13,15,12,10,14,16,13,11,14,16,15,15,13,16,14,12,11,15,16,12,13,11,17,12,14,16,14,13,17,15,13,14,10,12,17,15,12,16,14,13,15,17,16,15,17,11,16,14,12,16,18,15,13,14,18,16,17,17,13,13,14,18,12,13,17,15,12,15,15,16,14,18,14,18,16,17,19,13,11,18,19,17,13,15,16,18,14,19,17,16,17,13,19,15,12],"k":[1,2,1,2,0,3,2,1,3,4,3,4,2,3,2,4,1,5,4,5,3,0,3,4,2,6,5,5,6,4,5,1,6,3,4,3,7,5,2,6,7,5,6,2,5,4,1,7,8,3,7,5,6,7,3,6,0,8,7,5,2,6,7,5,4,9,8,4,8,5,1,9,7,6,4,7,3,7,8,6,3,9,8,5,7,6,10,8,2,5,9,2,10,8,9,9,8,10,6,4,5,7,7,8,7,1,9,8,4,6,3,10,6,7,11,3,9,8,6,10,5,9,11,9,0,9,5,10,10,8,2,7,11,6,4,7,5,9,4,8,10,9,7,4,12,11,11,1,12,10,6,8,9,3,7,11,10,10,12,3,9,10,6,10,11,9,5,8,7,5,11,8,8,12,6,2,9,9,10,2,8,7,5,11,13,12,4,10,13,7,11,12,11,9,8,12,4,10,6,10,7,1,13,11,6,3,9,11,11,10,6,12,3,9,8,7,13,5,9,12],"l":[1,0,1,2,0,1,2,1,3,0,1,2,0,3,2,4,1,1,2,3,1,0,3,4,2,0,1,5,2,0,3,1,4,1,4,3,1,5,0,2,3,1,6,2,3,2,1,5,0,1,1,5,0,3,3,2,0,4,7,1,2,4,5,3,0,1,6,2,2,5,1,3,1,6,4,7,1,3,4,2,3,5,8,1,5,4,0,6,0,3,1,2,2,0,3,7,2,4,6,2,5,7,1,4,3,1,5,8,4,0,1,6,2,5,1,3,9,6,4,2,1,1,3,7,0,3,3,4,8,2,2,7,5,6,0,1,5,5,2,4,6,9,3,4,0,1,7,1,2,0,2,6,7,1,5,3,2,10,4,3,1,8,4,4,5,3,1,0,7,3,9,2,8,6,6,0,5,9,6,2,4,1,5,7,1,2,2,10,3,3,1,8,3,7,6,4,4,8,0,2,5,1,5,11,2,1,1,9,5,4,4,6,3,3,8,7,7,1,9,10],"meas":[194.5677,22.6319,99.2917,219.2877,1366.7377,1381.2404,272.4665,991.5085,504.5874,2167.6858,369.5253,6.2608,339.3607,20.2404,214.3519,375.6302,838.4976,55.1172,33.0758,764.9341,73.8851,1910.4371,2395.7312,9.8576,1207.8987,1217.1985,324.4044,2023.2412,172.7699,119.736,1082.9794,123.3764,656.7704,130.3383,570.3704,1398.5513,1685.6763,107.9908,914.1141,258.0833,588.8738,1016.6021,215.3041,165.5683,263.2697,399.1649,406.6985,9.0443,232.3389,815.0747,645.9863,105.5177,2129.5383,24.8305,111.9623,178.0339,355.9608,451.119,2409.2754,36.939,1267.522,1228.7996,329.1074,224.7773,883.0682,60.6822,12.822,5.0893,15.7286,1284.8992,91.8083,114.64,11.3935,107.1723,25.885,1452.166,1245.0792,1511.823,3.71,329.076,285.8376,992.9638,288.2571,194.837,414.2435,7.2439,2714.7458,343.7899,472.1022,22.6495,467.5958,135.5432,111.2981,143.5622,624.4188,533.15,10.4581,2155.8782,7.6967,105.0912,587.6577,152.2555,17.2751,2.808,2101.8381,21.4748,16.9701,3.9106,6.3243,1277.8949,173.7919,148.4994,96.6851,743.1557,253.0292,801.3929,9.293,5.7886,799.8103,16.6109,1196.2526,77.6526,0.1226,36.2448,2281.319,1012.6861,73.0685,4.7657,708.9425,66.2456,355.8104,338.0038,460.0088,142.0896,484.0079,296.3522,135.249,67.1565,0.413,0.6195,156.6047,406.6829,10.0451,889.3516,48.4913,515.3911,540.725,547.7704,26.2629,2187.1519,7.7465,64.3002,11.6539,50.185,374.3065,30.6726,109.6739,100.755,504.4615,1812.5647,2.6081,13.5403,4.9083,1167.5333,218.7551,267.0351,125.0758,471.4993,651.6143,699.3832,196.8183,17.5671,9.327,6.8138,200.7956,24.2069,1035.1714,118.5448,69.1974,70.071,34.1798,1108.8405,39.7098,1245.7976,790.6947,121.2231,46.5794,632.8853,252.1584,321.9037,340.2429,408.8684,230.5712,211.3878,0.951,3.2415,11.4682,478.7053,386.9393,96.3516,9.6315,376.4738,10.4966,112.0977,85.2351,305.3999,359.4543,427.539,4.1747,5.4459,59.6674,43.3857,23.8039,48.7587,29.3063,1601.5154,1176.0896,0.8334,10.9864,14.4074],"su":[2.3253,1.1233,2.562,3.2522,31.0766,24.4182,4.2351,19.2015,7.2552,37.9609,6.1847,2.8933,5.1923,2.4298,4.0421,6.4494,10.5859,5.8025,1.73,9.6838,5.6586,35.8678,49.6513,3.0133,15.3849,14.023,6.9411,19.0822,5.0273,4.1954,14.7933,9.8873,10.7445,4.7733,7.6292,18.2014,14.9738,12.4997,9.7104,9.2406,10.5555,15.1481,5.8482,6.7319,6.1767,7.1967,7.741,5.724,6.1342,11.7547,10.2892,9.3831,32.0582,3.9317,3.9825,6.2671,7.7594,9.247,31.1082,14.722,18.7561,18.9536,7.5867,6.8633,16.7404,3.0033,4.685,4.852,4.7639,17.9016,11.1508,11.1921,12.2606,5.1578,4.0867,21.8338,14.7605,25.7585,5.2924,7.9567,8.01,18.5608,8.2375,8.1567,16.7881,6.2567,39.4196,16.235,16.35,6.3833,11.3159,5.6885,5.0295,5.6917,12.4461,11.2212,6.7,37.8372,17.7236,17.4296,13.573,8.7189,9.38,6.3706,32.1411,16.6965,17.7952,6.964,7.0625,16.08,6.8503,5.8123,4.7807,16.0757,14.1009,17.95,11.9304,6.4533,10.113,6.3233,20.6643,11.5775,4.688,3.7426,47.996,19.7955,14.1163,7.03,20.5846,8.0414,8.7275,10.7433,18.0683,5.9235,12.2049,7.405,6.64,6.2286,6.02,5.9567,6.0433,10.9233,11.6751,28.0052,10.0438,12.1189,12.2186,20.6454,8.6633,30.0916,19.6828,9.41,8.6633,8.083,8.778,8.108,5.0606,5.66,14.3566,373.5117,18.5729,10.2359,8.09,17.3067,14.8851,15.4758,5.4433,49.8891,15.2539,19.8546,9.834,8.5743,7.8625,9.11,7.88,10.3216,159.7362,15.4553,7.3238,11.7222,8.0556,51.5627,15.3006,17.3057,16.8371,8.75,9.905,20.8124,9.3625,13.8123,11.2167,15.0235,8.1633,8.11,9.3733,8.4987,9.05,12.6775,9.9513,6.4755,10.75,11.215,10.158,6.675,14.2239,10.8567,11.5071,11.28,6.7067,10.5467,9.1117,9.2075,9.1867,7.7333,12.6552,628.8915,414.6018,20.4207,8.065,11.38],"calc":[196.9712342336991,13.020419314504519,95.63432161572923,207.09011795813916,1366.6645481620972,1383.4626456890646,270.1028435502546,1010.023251544234,503.2495848906434,2119.954978506295,372.0099998408181,0.07147596221831146,341.07404278122584,17.32552850878852,205.74315361478742,400.29604057087647,845.3213709587068,49.096991672164286,25.686123688958194,773.1305437194524,72.36725999906238,1883.646528596477,2394.0100360416786,0.6429775439022595,1215.4226710746905,1232.3188415637355,326.9839731028508,2034.7879056752572,165.91298659129075,119.41165532181796,1091.8565716128385,122.96176894848975,665.5136938032724,125.69125284506413,571.8957581041809,1405.4318262558456,1683.2246181447488,103.40196526974694,926.8144007874268,254.3948400521274,608.6846893964996,1032.6876379228959,208.98153542943595,158.68021535438498,259.13144505961003,396.16340716065775,410.9082430776581,0.084956690008157,223.19794966721523,822.1758480028909,654.8773461517119,102.4843177250268,2119.2332849739423,20.948285301757167,109.00978755724717,172.96701725946266,360.4972738164181,461.93964133385555,2400.462770680672,32.053669037627344,1272.941779389824,1238.3089661643849,332.2577435810945,222.7069858582285,896.5407351079658,56.75163384715709,1.712176414606583,1.036916391610332,2.391140403138955,1296.3682410246033,82.6834615969925,108.66541925278386,5.3278040300119045,103.94009155532974,18.936388337950106,1448.9066894103746,1244.6982980102177,1514.1581161909653,3.856316268530364,330.76783557169273,284.5772529720436,991.895967323754,286.7813287025432,195.11041285814687,421.6562909185177,1.0986848031911889,2670.012610606209,342.8447526684997,476.061836872749,15.340687965324927,472.31950908186707,135.51912721462864,110.61066583495088,144.82844001061497,625.3370345573865,519.4127386749778,1.294090505185086,2123.5998129786763,2.4333022886284534,96.31304679244458,589.0385272607305,148.1103523267236,15.45076592335584,0.5463691706392289,2065.8348509596754,15.121400676775396,16.136626702067332,0.004905265795699255,3.3972177258220966,1255.8953290392612,177.68620138856812,153.5653617729636,99.68804949034677,743.0173461602908,252.19184276043572,801.8610268066728,0.7221596466654567,6.158049196329988,793.3647022343204,13.00551823682588,1188.438163680759,68.5323578432338,0.006549247206998797,30.630904903783453,2289.40128603285,1009.9712831470283,67.81260391065103,0.051186238187187885,713.2242765703978,61.67785177149747,352.045207525679,335.5682811221992,459.7435359767922,144.758219804965,468.6676588769759,299.9706704508312,142.0859642533801,68.20115843019681,0.7702079076233157,2.1238136604270537,150.5819711907133,407.9035904497726,6.114340104822,913.726775159616,44.78532152910467,512.9992679911776,548.1242048214228,539.3846806360754,12.300886314503407,2123.662308962549,1.4527781758895586,55.93614065153627,14.42301084099018,45.20853428453546,368.46922097780197,21.53503950355692,115.35872656233435,87.73328266968878,527.096177424926,1909.7441466091293,3.4040339083824622,4.295853159236741,0.9576915870017138,1161.4260560953983,222.74524761324884,262.2121921928088,121.11720420652854,520.6925182875833,646.3224249973536,704.1329842920131,194.03338089211022,7.393542542819915,12.76602344879758,1.7918411360498447e-05,202.5320296792308,7.074681070280029,1095.772430016681,106.93932718326586,69.65923869250727,79.59944557784912,33.53693312860133,1119.471478364703,31.443135884888147,1217.3584217152743,795.7186763795955,116.22349690600315,36.335976074444844,643.1638354613583,259.74491665237366,326.60532694912723,354.5628898850776,394.2365615356227,229.1182917788203,218.31071036676946,0.6059559525076059,7.832445766258495,1.811556109631928,468.5486665554493,406.1173086129505,96.60576625498604,0.3107338811473028,388.8661922904916,9.403478599210414,105.39330115407917,99.11609474896562,321.48370044674994,375.34079210401023,434.93171178874815,2.9153036967772885,4.533188905204966,58.83879859301174,49.291935853382924,26.529427170712157,48.558629180071904,13.59166471441785,1922.22684509793,1468.7242718330294,0.3321796615007323,8.383971367757233,12.281249901510323],"title":"R(F²) 2.42 % · wR(F²) 2.88 % · reduced χ² 1.33","name":"Reflections","x_title":"F² calc","y_title":"F² meas","hover":["1 1 1\u003cbr\u003eF² meas: 195 ± 3\u003cbr\u003eF² calc: 196.971","2 2 0\u003cbr\u003eF² meas: 22.6 ± 1.2\u003cbr\u003eF² calc: 13.020","3 1 1\u003cbr\u003eF² meas: 99 ± 3\u003cbr\u003eF² calc: 95.634","2 2 2\u003cbr\u003eF² meas: 219 ± 4\u003cbr\u003eF² calc: 207.090","4 0 0\u003cbr\u003eF² meas: 1370 ± 40\u003cbr\u003eF² calc: 1366.665","3 3 1\u003cbr\u003eF² meas: 1380 ± 30\u003cbr\u003eF² calc: 1383.463","4 2 2\u003cbr\u003eF² meas: 272 ± 5\u003cbr\u003eF² calc: 270.103","5 1 1\u003cbr\u003eF² meas: 990 ± 20\u003cbr\u003eF² calc: 1010.023","3 3 3\u003cbr\u003eF² meas: 505 ± 8\u003cbr\u003eF² calc: 503.250","4 4 0\u003cbr\u003eF² meas: 2170 ± 40\u003cbr\u003eF² calc: 2119.955","5 3 1\u003cbr\u003eF² meas: 370 ± 7\u003cbr\u003eF² calc: 372.010","4 4 2\u003cbr\u003eF² meas: 6 ± 3\u003cbr\u003eF² calc: 0.071","6 2 0\u003cbr\u003eF² meas: 339 ± 6\u003cbr\u003eF² calc: 341.074","5 3 3\u003cbr\u003eF² meas: 20 ± 3\u003cbr\u003eF² calc: 17.326","6 2 2\u003cbr\u003eF² meas: 214 ± 5\u003cbr\u003eF² calc: 205.743","4 4 4\u003cbr\u003eF² meas: 376 ± 7\u003cbr\u003eF² calc: 400.296","7 1 1\u003cbr\u003eF² meas: 838 ± 11\u003cbr\u003eF² calc: 845.321","5 5 1\u003cbr\u003eF² meas: 55 ± 6\u003cbr\u003eF² calc: 49.097","6 4 2\u003cbr\u003eF² meas: 33.1 ± 1.8\u003cbr\u003eF² calc: 25.686","5 5 3\u003cbr\u003eF² meas: 765 ± 10\u003cbr\u003eF² calc: 773.131","7 3 1\u003cbr\u003eF² meas: 74 ± 6\u003cbr\u003eF² calc: 72.367","8 0 0\u003cbr\u003eF² meas: 1910 ± 40\u003cbr\u003eF² calc: 1883.647","7 3 3\u003cbr\u003eF² meas: 2400 ± 50\u003cbr\u003eF² calc: 2394.010","6 4 4\u003cbr\u003eF² meas: 10 ± 4\u003cbr\u003eF² calc: 0.643","8 2 2\u003cbr\u003eF² meas: 1208 ± 16\u003cbr\u003eF² calc: 1215.423","6 6 0\u003cbr\u003eF² meas: 1217 ± 15\u003cbr\u003eF² calc: 1232.319","7 5 1\u003cbr\u003eF² meas: 324 ± 7\u003cbr\u003eF² calc: 326.984","5 5 5\u003cbr\u003eF² meas: 2020 ± 20\u003cbr\u003eF² calc: 2034.788","6 6 2\u003cbr\u003eF² meas: 173 ± 6\u003cbr\u003eF² calc: 165.913","8 4 0\u003cbr\u003eF² meas: 120 ± 5\u003cbr\u003eF² calc: 119.412","7 5 3\u003cbr\u003eF² meas: 1083 ± 15\u003cbr\u003eF² calc: 1091.857","9 1 1\u003cbr\u003eF² meas: 123 ± 10\u003cbr\u003eF² calc: 122.962","6 6 4\u003cbr\u003eF² meas: 657 ± 11\u003cbr\u003eF² calc: 665.514","9 3 1\u003cbr\u003eF² meas: 130 ± 5\u003cbr\u003eF² calc: 125.691","8 4 4\u003cbr\u003eF² meas: 570 ± 8\u003cbr\u003eF² calc: 571.896","9 3 3\u003cbr\u003eF² meas: 1399 ± 19\u003cbr\u003eF² calc: 1405.432","7 7 1\u003cbr\u003eF² meas: 1686 ± 15\u003cbr\u003eF² calc: 1683.225","7 5 5\u003cbr\u003eF² meas: 108 ± 13\u003cbr\u003eF² calc: 103.402","10 2 0\u003cbr\u003eF² meas: 914 ± 10\u003cbr\u003eF² calc: 926.814","8 6 2\u003cbr\u003eF² meas: 258 ± 10\u003cbr\u003eF² calc: 254.395","7 7 3\u003cbr\u003eF² meas: 589 ± 11\u003cbr\u003eF² calc: 608.685","9 5 1\u003cbr\u003eF² meas: 1017 ± 16\u003cbr\u003eF² calc: 1032.688","6 6 6\u003cbr\u003eF² meas: 215 ± 6\u003cbr\u003eF² calc: 208.982","10 2 2\u003cbr\u003eF² meas: 166 ± 7\u003cbr\u003eF² calc: 158.680","9 5 3\u003cbr\u003eF² meas: 263 ± 7\u003cbr\u003eF² calc: 259.131","10 4 2\u003cbr\u003eF² meas: 399 ± 8\u003cbr\u003eF² calc: 396.163","11 1 1\u003cbr\u003eF² meas: 407 ± 8\u003cbr\u003eF² calc: 410.908","7 7 5\u003cbr\u003eF² meas: 9 ± 6\u003cbr\u003eF² calc: 0.085","8 8 0\u003cbr\u003eF² meas: 232 ± 7\u003cbr\u003eF² calc: 223.198","11 3 1\u003cbr\u003eF² meas: 815 ± 12\u003cbr\u003eF² calc: 822.176","9 7 1\u003cbr\u003eF² meas: 646 ± 11\u003cbr\u003eF² calc: 654.877","9 5 5\u003cbr\u003eF² meas: 106 ± 10\u003cbr\u003eF² calc: 102.484","10 6 0\u003cbr\u003eF² meas: 2130 ± 40\u003cbr\u003eF² calc: 2119.233","9 7 3\u003cbr\u003eF² meas: 25 ± 4\u003cbr\u003eF² calc: 20.948","11 3 3\u003cbr\u003eF² meas: 112 ± 4\u003cbr\u003eF² calc: 109.010","10 6 2\u003cbr\u003eF² meas: 178 ± 7\u003cbr\u003eF² calc: 172.967","12 0 0\u003cbr\u003eF² meas: 356 ± 8\u003cbr\u003eF² calc: 360.497","8 8 4\u003cbr\u003eF² meas: 451 ± 10\u003cbr\u003eF² calc: 461.940","7 7 7\u003cbr\u003eF² meas: 2410 ± 40\u003cbr\u003eF² calc: 2400.463","11 5 1\u003cbr\u003eF² meas: 37 ± 15\u003cbr\u003eF² calc: 32.054","12 2 2\u003cbr\u003eF² meas: 1268 ± 19\u003cbr\u003eF² calc: 1272.942","10 6 4\u003cbr\u003eF² meas: 1229 ± 19\u003cbr\u003eF² calc: 1238.309","9 7 5\u003cbr\u003eF² meas: 329 ± 8\u003cbr\u003eF² calc: 332.258","11 5 3\u003cbr\u003eF² meas: 225 ± 7\u003cbr\u003eF² calc: 222.707","12 4 0\u003cbr\u003eF² meas: 883 ± 17\u003cbr\u003eF² calc: 896.541","9 9 1\u003cbr\u003eF² meas: 61 ± 4\u003cbr\u003eF² calc: 56.752","8 8 6\u003cbr\u003eF² meas: 13 ± 5\u003cbr\u003eF² calc: 1.712","12 4 2\u003cbr\u003eF² meas: 5 ± 5\u003cbr\u003eF² calc: 1.037","10 8 2\u003cbr\u003eF² meas: 16 ± 5\u003cbr\u003eF² calc: 2.391","11 5 5\u003cbr\u003eF² meas: 1285 ± 18\u003cbr\u003eF² calc: 1296.368","13 1 1\u003cbr\u003eF² meas: 92 ± 12\u003cbr\u003eF² calc: 82.683","9 9 3\u003cbr\u003eF² meas: 115 ± 12\u003cbr\u003eF² calc: 108.665","11 7 1\u003cbr\u003eF² meas: 11 ± 13\u003cbr\u003eF² calc: 5.328","10 6 6\u003cbr\u003eF² meas: 107 ± 6\u003cbr\u003eF² calc: 103.940","12 4 4\u003cbr\u003eF² meas: 26 ± 5\u003cbr\u003eF² calc: 18.936","9 7 7\u003cbr\u003eF² meas: 1450 ± 30\u003cbr\u003eF² calc: 1448.907","13 3 1\u003cbr\u003eF² meas: 1245 ± 15\u003cbr\u003eF² calc: 1244.698","11 7 3\u003cbr\u003eF² meas: 1510 ± 30\u003cbr\u003eF² calc: 1514.158","10 8 4\u003cbr\u003eF² meas: 4 ± 6\u003cbr\u003eF² calc: 3.856","12 6 2\u003cbr\u003eF² meas: 329 ± 8\u003cbr\u003eF² calc: 330.768","13 3 3\u003cbr\u003eF² meas: 286 ± 9\u003cbr\u003eF² calc: 284.577","9 9 5\u003cbr\u003eF² meas: 993 ± 19\u003cbr\u003eF² calc: 991.896","8 8 8\u003cbr\u003eF² meas: 288 ± 9\u003cbr\u003eF² calc: 286.781","13 5 1\u003cbr\u003eF² meas: 195 ± 9\u003cbr\u003eF² calc: 195.110","11 7 5\u003cbr\u003eF² meas: 414 ± 17\u003cbr\u003eF² calc: 421.656","12 6 4\u003cbr\u003eF² meas: 7 ± 7\u003cbr\u003eF² calc: 1.099","10 10 0\u003cbr\u003eF² meas: 2710 ± 40\u003cbr\u003eF² calc: 2670.013","10 8 6\u003cbr\u003eF² meas: 344 ± 17\u003cbr\u003eF² calc: 342.845","14 2 0\u003cbr\u003eF² meas: 472 ± 17\u003cbr\u003eF² calc: 476.062","13 5 3\u003cbr\u003eF² meas: 23 ± 7\u003cbr\u003eF² calc: 15.341","11 9 1\u003cbr\u003eF² meas: 468 ± 12\u003cbr\u003eF² calc: 472.320","14 2 2\u003cbr\u003eF² meas: 136 ± 6\u003cbr\u003eF² calc: 135.519","10 10 2\u003cbr\u003eF² meas: 111 ± 6\u003cbr\u003eF² calc: 110.611","12 8 0\u003cbr\u003eF² meas: 144 ± 6\u003cbr\u003eF² calc: 144.828","11 9 3\u003cbr\u003eF² meas: 624 ± 13\u003cbr\u003eF² calc: 625.337","9 9 7\u003cbr\u003eF² meas: 533 ± 12\u003cbr\u003eF² calc: 519.413","12 8 2\u003cbr\u003eF² meas: 10 ± 7\u003cbr\u003eF² calc: 1.294","10 10 4\u003cbr\u003eF² meas: 2160 ± 40\u003cbr\u003eF² calc: 2123.600","12 6 6\u003cbr\u003eF² meas: 8 ± 18\u003cbr\u003eF² calc: 2.433","14 4 2\u003cbr\u003eF² meas: 105 ± 18\u003cbr\u003eF² calc: 96.313","13 5 5\u003cbr\u003eF² meas: 588 ± 14\u003cbr\u003eF² calc: 589.039","11 7 7\u003cbr\u003eF² meas: 152 ± 9\u003cbr\u003eF² calc: 148.110","13 7 1\u003cbr\u003eF² meas: 17 ± 10\u003cbr\u003eF² calc: 15.451","12 8 4\u003cbr\u003eF² meas: 3 ± 7\u003cbr\u003eF² calc: 0.546","13 7 3\u003cbr\u003eF² meas: 2100 ± 40\u003cbr\u003eF² calc: 2065.835","15 1 1\u003cbr\u003eF² meas: 21 ± 17\u003cbr\u003eF² calc: 15.121","11 9 5\u003cbr\u003eF² meas: 17 ± 18\u003cbr\u003eF² calc: 16.137","10 8 8\u003cbr\u003eF² meas: 4 ± 7\u003cbr\u003eF² calc: 0.005","14 4 4\u003cbr\u003eF² meas: 6 ± 8\u003cbr\u003eF² calc: 3.397","14 6 0\u003cbr\u003eF² meas: 1278 ± 17\u003cbr\u003eF² calc: 1255.895","15 3 1\u003cbr\u003eF² meas: 174 ± 7\u003cbr\u003eF² calc: 177.686","10 10 6\u003cbr\u003eF² meas: 148 ± 6\u003cbr\u003eF² calc: 153.565","14 6 2\u003cbr\u003eF² meas: 97 ± 5\u003cbr\u003eF² calc: 99.688","13 7 5\u003cbr\u003eF² meas: 743 ± 17\u003cbr\u003eF² calc: 743.017","11 11 1\u003cbr\u003eF² meas: 253 ± 15\u003cbr\u003eF² calc: 252.192","15 3 3\u003cbr\u003eF² meas: 801 ± 18\u003cbr\u003eF² calc: 801.861","9 9 9\u003cbr\u003eF² meas: 9 ± 12\u003cbr\u003eF² calc: 0.722","12 8 6\u003cbr\u003eF² meas: 6 ± 7\u003cbr\u003eF² calc: 6.158","14 6 4\u003cbr\u003eF² meas: 800 ± 11\u003cbr\u003eF² calc: 793.365","12 10 2\u003cbr\u003eF² meas: 17 ± 7\u003cbr\u003eF² calc: 13.006","15 5 1\u003cbr\u003eF² meas: 1200 ± 30\u003cbr\u003eF² calc: 1188.438","13 9 1\u003cbr\u003eF² meas: 78 ± 12\u003cbr\u003eF² calc: 68.532","11 11 3\u003cbr\u003eF² meas: 0.1 ± 5\u003cbr\u003eF² calc: 0.007","11 9 7\u003cbr\u003eF² meas: 36 ± 4\u003cbr\u003eF² calc: 30.631","16 0 0\u003cbr\u003eF² meas: 2280 ± 50\u003cbr\u003eF² calc: 2289.401","13 9 3\u003cbr\u003eF² meas: 1010 ± 20\u003cbr\u003eF² calc: 1009.971","15 5 3\u003cbr\u003eF² meas: 73 ± 15\u003cbr\u003eF² calc: 67.813","12 10 4\u003cbr\u003eF² meas: 5 ± 8\u003cbr\u003eF² calc: 0.051","10 10 8\u003cbr\u003eF² meas: 710 ± 30\u003cbr\u003eF² calc: 713.224","14 8 2\u003cbr\u003eF² meas: 66 ± 9\u003cbr\u003eF² calc: 61.678","16 2 2\u003cbr\u003eF² meas: 356 ± 9\u003cbr\u003eF² calc: 352.045","13 7 7\u003cbr\u003eF² meas: 338 ± 11\u003cbr\u003eF² calc: 335.568","11 11 5\u003cbr\u003eF² meas: 460 ± 19\u003cbr\u003eF² calc: 459.744","14 6 6\u003cbr\u003eF² meas: 142 ± 6\u003cbr\u003eF² calc: 144.758","16 4 0\u003cbr\u003eF² meas: 484 ± 13\u003cbr\u003eF² calc: 468.668","15 7 1\u003cbr\u003eF² meas: 296 ± 8\u003cbr\u003eF² calc: 299.971","15 5 5\u003cbr\u003eF² meas: 135 ± 7\u003cbr\u003eF² calc: 142.086","13 9 5\u003cbr\u003eF² meas: 67 ± 7\u003cbr\u003eF² calc: 68.201","16 4 2\u003cbr\u003eF² meas: 0.4 ± 7\u003cbr\u003eF² calc: 0.770","14 8 4\u003cbr\u003eF² meas: 1 ± 6\u003cbr\u003eF² calc: 2.124","12 10 6\u003cbr\u003eF² meas: 157 ± 7\u003cbr\u003eF² calc: 150.582","11 9 9\u003cbr\u003eF² meas: 407 ± 11\u003cbr\u003eF² calc: 407.904","15 7 3\u003cbr\u003eF² meas: 10 ± 12\u003cbr\u003eF² calc: 6.114","16 4 4\u003cbr\u003eF² meas: 890 ± 30\u003cbr\u003eF² calc: 913.727","12 12 0\u003cbr\u003eF² meas: 48 ± 11\u003cbr\u003eF² calc: 44.785","13 11 1\u003cbr\u003eF² meas: 515 ± 13\u003cbr\u003eF² calc: 512.999","11 11 7\u003cbr\u003eF² meas: 541 ± 13\u003cbr\u003eF² calc: 548.124","17 1 1\u003cbr\u003eF² meas: 550 ± 30\u003cbr\u003eF² calc: 539.385","12 12 2\u003cbr\u003eF² meas: 26 ± 9\u003cbr\u003eF² calc: 12.301","14 10 0\u003cbr\u003eF² meas: 2190 ± 40\u003cbr\u003eF² calc: 2123.662","16 6 2\u003cbr\u003eF² meas: 10 ± 20\u003cbr\u003eF² calc: 1.453","14 8 6\u003cbr\u003eF² meas: 64 ± 10\u003cbr\u003eF² calc: 55.936","13 9 7\u003cbr\u003eF² meas: 12 ± 9\u003cbr\u003eF² calc: 14.423","17 3 1\u003cbr\u003eF² meas: 50 ± 9\u003cbr\u003eF² calc: 45.209","15 7 5\u003cbr\u003eF² meas: 374 ± 9\u003cbr\u003eF² calc: 368.469","13 11 3\u003cbr\u003eF² meas: 31 ± 9\u003cbr\u003eF² calc: 21.535","14 10 2\u003cbr\u003eF² meas: 110 ± 6\u003cbr\u003eF² calc: 115.359","10 10 10\u003cbr\u003eF² meas: 101 ± 6\u003cbr\u003eF² calc: 87.733","12 12 4\u003cbr\u003eF² meas: 504 ± 15\u003cbr\u003eF² calc: 527.096","17 3 3\u003cbr\u003eF² meas: 1800 ± 400\u003cbr\u003eF² calc: 1909.744","15 9 1\u003cbr\u003eF² meas: 3 ± 19\u003cbr\u003eF² calc: 3.404","12 10 8\u003cbr\u003eF² meas: 14 ± 11\u003cbr\u003eF² calc: 4.296","16 6 4\u003cbr\u003eF² meas: 5 ± 9\u003cbr\u003eF² calc: 0.958","14 10 4\u003cbr\u003eF² meas: 1168 ± 18\u003cbr\u003eF² calc: 1161.426","13 11 5\u003cbr\u003eF² meas: 219 ± 15\u003cbr\u003eF² calc: 222.745","15 9 3\u003cbr\u003eF² meas: 267 ± 16\u003cbr\u003eF² calc: 262.212","17 5 1\u003cbr\u003eF² meas: 125 ± 6\u003cbr\u003eF² calc: 121.117","16 8 0\u003cbr\u003eF² meas: 470 ± 50\u003cbr\u003eF² calc: 520.693","15 7 7\u003cbr\u003eF² meas: 652 ± 16\u003cbr\u003eF² calc: 646.322","17 5 3\u003cbr\u003eF² meas: 700 ± 20\u003cbr\u003eF² calc: 704.133","11 11 9\u003cbr\u003eF² meas: 197 ± 10\u003cbr\u003eF² calc: 194.033","16 8 2\u003cbr\u003eF² meas: 18 ± 9\u003cbr\u003eF² calc: 7.394","14 8 8\u003cbr\u003eF² meas: 9 ± 8\u003cbr\u003eF² calc: 12.766","12 12 6\u003cbr\u003eF² meas: 7 ± 10\u003cbr\u003eF² calc: 0.000","16 6 6\u003cbr\u003eF² meas: 201 ± 8\u003cbr\u003eF² calc: 202.532","18 2 0\u003cbr\u003eF² meas: 24 ± 11\u003cbr\u003eF² calc: 7.075","15 9 5\u003cbr\u003eF² meas: 1040 ± 160\u003cbr\u003eF² calc: 1095.772","13 9 9\u003cbr\u003eF² meas: 119 ± 16\u003cbr\u003eF² calc: 106.939","14 10 6\u003cbr\u003eF² meas: 69 ± 8\u003cbr\u003eF² calc: 69.659","18 2 2\u003cbr\u003eF² meas: 70 ± 12\u003cbr\u003eF² calc: 79.599","16 8 4\u003cbr\u003eF² meas: 34 ± 9\u003cbr\u003eF² calc: 33.537","17 7 1\u003cbr\u003eF² meas: 1110 ± 60\u003cbr\u003eF² calc: 1119.471","17 5 5\u003cbr\u003eF² meas: 40 ± 16\u003cbr\u003eF² calc: 31.443","13 11 7\u003cbr\u003eF² meas: 1246 ± 18\u003cbr\u003eF² calc: 1217.358","13 13 1\u003cbr\u003eF² meas: 791 ± 17\u003cbr\u003eF² calc: 795.719","14 12 2\u003cbr\u003eF² meas: 121 ± 9\u003cbr\u003eF² calc: 116.223","18 4 2\u003cbr\u003eF² meas: 47 ± 10\u003cbr\u003eF² calc: 36.336","12 10 10\u003cbr\u003eF² meas: 630 ± 30\u003cbr\u003eF² calc: 643.164","13 13 3\u003cbr\u003eF² meas: 252 ± 10\u003cbr\u003eF² calc: 259.745","17 7 3\u003cbr\u003eF² meas: 322 ± 14\u003cbr\u003eF² calc: 326.605","15 11 1\u003cbr\u003eF² meas: 340 ± 12\u003cbr\u003eF² calc: 354.563","12 12 8\u003cbr\u003eF² meas: 409 ± 16\u003cbr\u003eF² calc: 394.237","15 11 3\u003cbr\u003eF² meas: 231 ± 9\u003cbr\u003eF² calc: 229.118","15 9 7\u003cbr\u003eF² meas: 211 ± 9\u003cbr\u003eF² calc: 218.311","16 8 6\u003cbr\u003eF² meas: 1 ± 10\u003cbr\u003eF² calc: 0.606","14 12 4\u003cbr\u003eF² meas: 3 ± 9\u003cbr\u003eF² calc: 7.832","18 4 4\u003cbr\u003eF² meas: 11 ± 10\u003cbr\u003eF² calc: 1.812","14 10 8\u003cbr\u003eF² meas: 479 ± 13\u003cbr\u003eF² calc: 468.549","18 6 0\u003cbr\u003eF² meas: 387 ± 10\u003cbr\u003eF² calc: 406.117","16 10 2\u003cbr\u003eF² meas: 96 ± 7\u003cbr\u003eF² calc: 96.606","17 7 5\u003cbr\u003eF² meas: 10 ± 11\u003cbr\u003eF² calc: 0.311","19 1 1\u003cbr\u003eF² meas: 376 ± 12\u003cbr\u003eF² calc: 388.866","13 13 5\u003cbr\u003eF² meas: 10 ± 11\u003cbr\u003eF² calc: 9.403","11 11 11\u003cbr\u003eF² meas: 112 ± 7\u003cbr\u003eF² calc: 105.393","18 6 2\u003cbr\u003eF² meas: 85 ± 15\u003cbr\u003eF² calc: 99.116","19 3 1\u003cbr\u003eF² meas: 305 ± 11\u003cbr\u003eF² calc: 321.484","17 9 1\u003cbr\u003eF² meas: 359 ± 12\u003cbr\u003eF² calc: 375.341","13 11 9\u003cbr\u003eF² meas: 428 ± 12\u003cbr\u003eF² calc: 434.932","15 11 5\u003cbr\u003eF² meas: 4 ± 7\u003cbr\u003eF² calc: 2.915","16 10 4\u003cbr\u003eF² meas: 5 ± 11\u003cbr\u003eF² calc: 4.533","18 6 4\u003cbr\u003eF² meas: 60 ± 10\u003cbr\u003eF² calc: 58.839","14 12 6\u003cbr\u003eF² meas: 43 ± 10\u003cbr\u003eF² calc: 49.292","19 3 3\u003cbr\u003eF² meas: 24 ± 10\u003cbr\u003eF² calc: 26.529","17 9 3\u003cbr\u003eF² meas: 49 ± 8\u003cbr\u003eF² calc: 48.559","16 8 8\u003cbr\u003eF² meas: 29 ± 13\u003cbr\u003eF² calc: 13.592","17 7 7\u003cbr\u003eF² meas: 1600 ± 700\u003cbr\u003eF² calc: 1922.227","13 13 7\u003cbr\u003eF² meas: 1200 ± 500\u003cbr\u003eF² calc: 1468.724","19 5 1\u003cbr\u003eF² meas: 0.8 ± 30\u003cbr\u003eF² calc: 0.332","15 9 9\u003cbr\u003eF² meas: 11 ± 9\u003cbr\u003eF² calc: 8.384","12 12 10\u003cbr\u003eF² meas: 14 ± 12\u003cbr\u003eF² calc: 12.281"],"reason":["","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","",""],"admission":{"measured":220,"unique":220,"used":220,"excluded":0,"absent":0,"merge":"none","r_int":null,"r_sigma":0.042938200558470384},"statistics":"Measured 220, unique 220, used 220, excluded 0, absent 0; merge none; Rint —, R-sigma 4.29 %","browser":{"range":[-158.27493500000003,2892.8530350000005],"color":"#618EC8"}}}],"pattern_styles":[{"key":"meas.0","light":"#618EC8","dark":"#6E92CB","mark":"line+markers+bars","width_px":2,"opacity":1,"marker_px":5},{"key":"meas.1","light":"#8B9762","dark":"#94935C","mark":"line+markers+bars","width_px":2,"opacity":1,"marker_px":5},{"key":"meas.2","light":"#6F5A8F","dark":"#AE98C2","mark":"line+markers+bars","width_px":2,"opacity":1,"marker_px":5},{"key":"calc","light":"#E5533D","dark":"#F26A55","mark":"line","width_px":2,"opacity":1,"marker_px":0},{"key":"bkg","light":"#8A8A8A","dark":"#969696","mark":"line+dash","width_px":1,"opacity":1,"marker_px":0},{"key":"resid","light":"#737373","dark":"#B0B0B0","mark":"line","width_px":1,"opacity":1,"marker_px":0},{"key":"bragg.0","light":"#DB7A12","dark":"#F5961A","mark":"ticks","width_px":1,"opacity":1,"marker_px":0},{"key":"bragg.1","light":"#DB7A12","dark":"#F5961A","mark":"ticks","width_px":1,"opacity":1,"marker_px":0},{"key":"bragg.2","light":"#C877B7","dark":"#C375C2","mark":"ticks","width_px":1,"opacity":1,"marker_px":0},{"key":"bragg.3","light":"#6F5A8F","dark":"#AE98C2","mark":"ticks","width_px":1,"opacity":1,"marker_px":0},{"key":"bragg.4","light":"#8B5A2B","dark":"#B8743A","mark":"ticks","width_px":1,"opacity":1,"marker_px":0},{"key":"structure.0","light":"#DB7A12","dark":"#F5961A","mark":"line+fill","width_px":1.5,"opacity":0.25,"marker_px":0},{"key":"structure.1","light":"#DB7A12","dark":"#F5961A","mark":"line+fill","width_px":1.5,"opacity":0.25,"marker_px":0},{"key":"structure.2","light":"#C877B7","dark":"#C375C2","mark":"line+fill","width_px":1.5,"opacity":0.25,"marker_px":0},{"key":"structure.3","light":"#6F5A8F","dark":"#AE98C2","mark":"line+fill","width_px":1.5,"opacity":0.25,"marker_px":0},{"key":"structure.4","light":"#8B5A2B","dark":"#B8743A","mark":"line+fill","width_px":1.5,"opacity":0.25,"marker_px":0},{"key":"excluded","light":"#8C8C8C","dark":"#8C8C8C","mark":"band","width_px":0,"opacity":0.15,"marker_px":0}],"structure_styles":[{"key":"background","light":"#FFFFFF","dark":"#212121","value":0},{"key":"cell.edge","light":"#222222","dark":"#E6E8EE","value":0},{"key":"cell.edge.radius","light":"","dark":"","value":0.0025},{"key":"bond.radius","light":"","dark":"","value":0.06},{"key":"axis.a","light":"#DC2828","dark":"#DC2828","value":0},{"key":"axis.b","light":"#28B428","dark":"#28B428","value":0},{"key":"axis.c","light":"#2850DC","dark":"#2850DC","value":0},{"key":"moment","light":"#616161","dark":"#BDBDBD","value":0},{"key":"axis.shaft.radius","light":"","dark":"","value":0.009},{"key":"axis.head.radius","light":"","dark":"","value":0.028},{"key":"axis.head.length","light":"","dark":"","value":0.085},{"key":"axis.overhang","light":"","dark":"","value":0.09},{"key":"axis.clearance","light":"","dark":"","value":0.04},{"key":"axis.letter.offset","light":"","dark":"","value":0.05},{"key":"label","light":"#222222","dark":"#E6E8EE","value":0},{"key":"label.halo","light":"#FFFFFF","dark":"#212121","value":0},{"key":"light.ambient","light":"","dark":"","value":0.68},{"key":"light.key","light":"","dark":"","value":1.25},{"key":"light.key.right","light":"","dark":"","value":0.3},{"key":"light.key.up","light":"","dark":"","value":0.45},{"key":"light.key.toward","light":"","dark":"","value":0.85},{"key":"light.fill","light":"","dark":"","value":0.34},{"key":"light.fill.right","light":"","dark":"","value":-0.4},{"key":"light.fill.up","light":"","dark":"","value":-0.2},{"key":"light.fill.toward","light":"","dark":"","value":-0.45},{"key":"material.specular","light":"","dark":"","value":0.2},{"key":"material.shininess","light":"","dark":"","value":90}]}</script>
+<script src="https://cdn.plot.ly/plotly-cartesian-3.7.0.min.js" integrity="sha256-fFk7ntoOdKHQczXPicv3pV/8EUkJmAw3Ka+DVFO9sCo=" crossorigin="anonymous"></script>
+<script type="module">
+// SPDX-License-Identifier: BSD-3-Clause
+// The HTML report's figures (edi ADR-0036): each experiment's pattern as a plotly.js chart and each structure as a
+// three.js scene, from the report model in this page. The series, panes, error bars, ticks, colours, instances and
+// views all come from the model; this file only places them.
+
+// Decode only the native renderer-number transport; original raw model nulls remain null.
+const model = JSON.parse(document.getElementById('edi-report-model').textContent, (_key, value) =>
+  value !== null && typeof value === 'object' && !Array.isArray(value) && Object.keys(value).length === 1
+    && Object.prototype.hasOwnProperty.call(value, 'edi_renderer_number')
+    && typeof value.edi_renderer_number === 'string'
+    && (value.edi_renderer_number === 'NaN' || value.edi_renderer_number === 'Infinity' || value.edi_renderer_number === '-Infinity')
+    ? Number(value.edi_renderer_number) : value);
+// A value of the page's stylesheet; empty where no stylesheet is computed, and the chart keeps plotly's own.
+const pageStyle = name =>
+  typeof getComputedStyle === 'function' ? getComputedStyle(document.documentElement).getPropertyValue(name).trim() : '';
+
+// A page that sets --chart-size (a docs page's view) draws every chart text at that size and in the chart ink, as its
+// paragraphs read; elsewhere the charts keep Plotly's own sizes.
+const sizedChart = layout => {
+  const size = parseFloat(pageStyle('--chart-size'));
+  if (!(size > 0)) return layout;
+  const ink = pageStyle('--chart-ink') || undefined;
+  const font = extra => ({ family: layout.font?.family, color: ink, ...extra, size });
+  layout.font = font(layout.font);
+  if (layout.legend) layout.legend.font = font(layout.legend.font);
+  for (const key of Object.keys(layout).filter(key => /^[xy]axis\d*$/.test(key))) {
+    const axis = layout[key];
+    axis.tickfont = font(axis.tickfont);
+    if (axis.title) axis.title = { ...(typeof axis.title === 'string' ? { text: axis.title } : axis.title), font: font(axis.title.font) };
+  }
+  for (const annotation of layout.annotations ?? []) annotation.font = { color: ink, ...annotation.font, size };
+  return layout;
+};
+
+
+// BEGIN GENERATED REPORT ICONS
+// Generated by enhantica/motif tools/icons/build.py from the Solid icon font.
+const ICONS = {
+  "ed:aliases": "M124 497Q106 515 106.0 539.5Q106 564 124 582L442 900Q460 918 484.5 918.0Q509 918 527 900L900 527Q918 509 918 485V136Q918 124 909.0 115.0Q900 106 888 106H539Q515 106 497 124ZM723 347Q704 347 690.5 333.5Q677 320 677 301Q677 283 690.5 269.5Q704 256 723 256Q741 256 754.5 269.5Q768 283 768 301Q768 320 754.5 333.5Q741 347 723 347Z",
+  "ed:atom-sites": "M852 309Q843 294 822.5 275.5Q802 257 764.5 246.5Q727 236 667 243Q642 182 603.0 144.0Q564 106 512 106Q460 106 421.0 144.0Q382 182 357 243Q297 236 259.5 246.5Q222 257 201.5 275.5Q181 294 172 309Q153 344 158.5 395.5Q164 447 212 512Q164 577 158.5 628.5Q153 680 172 715Q190 746 217.0 761.0Q244 776 273.0 780.5Q302 785 325.0 783.5Q348 782 357 781Q382 842 421.0 880.0Q460 918 512 918Q564 918 603.0 880.0Q642 842 667 781Q676 782 699.0 783.5Q722 785 751.0 780.5Q780 776 807.0 761.0Q834 746 852 715Q871 680 865.5 628.5Q860 577 812 512Q860 447 865.5 395.5Q871 344 852 309ZM512 639Q477 639 448.0 622.0Q419 605 402.0 576.0Q385 547 385 512Q385 477 402.0 448.0Q419 419 448.0 402.0Q477 385 512 385Q547 385 576.0 402.0Q605 419 622.0 448.0Q639 477 639 512Q639 547 622.0 576.0Q605 605 576.0 622.0Q547 639 512 639ZM512 461Q491 461 476.0 476.0Q461 491 461 512Q461 533 476.0 548.0Q491 563 512 563Q533 563 548.0 548.0Q563 533 563 512Q563 491 548.0 476.0Q533 461 512 461ZM512 816Q501 816 486.5 801.0Q472 786 458 757Q486 748 512 737Q538 748 566 757Q552 786 537.5 801.0Q523 816 512 816ZM512 207Q523 207 537.5 222.5Q552 238 566 267Q538 276 512 287Q486 276 458 267Q472 238 486.5 222.5Q501 207 512 207ZM316 406Q298 420 281 436Q263 408 257.5 388.0Q252 368 257 360Q261 352 276.5 347.0Q292 342 317 342Q319 342 321.5 342.0Q324 342 326 342Q320 374 316 406ZM743 436Q726 420 708 406Q704 374 698 342Q700 342 702.5 342.0Q705 342 707 342Q732 342 747.5 347.0Q763 352 767 360Q772 368 766.5 388.0Q761 408 743 436ZM767 664Q762 672 744.5 677.5Q727 683 698 682Q701 666 703.5 650.0Q706 634 708 618Q726 604 743 588Q761 616 766.5 636.0Q772 656 767 664ZM257 664Q252 656 257.5 636.0Q263 616 281 588Q298 604 316 618Q318 634 320.5 650.0Q323 666 326 682Q297 683 279.5 677.5Q262 672 257 664Z",
+  "ed:background": "M67 183V648H957V372Q915 396 871.5 420.0Q828 444 780.5 464.0Q733 484 679.0 496.5Q625 509 562 509Q481 509 415.5 484.0Q350 459 293.0 415.0Q236 371 181.5 311.5Q127 252 67 183ZM60 764Q44 764 32.5 775.0Q21 786 21.0 802.0Q21 818 32.5 829.5Q44 841 60 841H440Q456 841 467.0 829.5Q478 818 478.0 802.0Q478 786 467.0 775.0Q456 764 440 764ZM584 764Q568 764 557.0 775.0Q546 786 546.0 802.0Q546 818 557.0 829.5Q568 841 584 841H964Q980 841 991.5 829.5Q1003 818 1003.0 802.0Q1003 786 991.5 775.0Q980 764 964 764Z",
+  "ed:background-subtracted": "M67 183Q121 245 170.5 299.5Q220 354 270.0 397.0Q320 440 377 467L558 648H67ZM598 508Q673 503 735.0 481.5Q797 460 851.0 430.5Q905 401 957 372V648H739ZM60 764H440Q456 764 467 775Q478 786 478 802Q478 818 467 829Q456 841 440 841H60Q44 841 33 829Q21 818 21 802Q21 786 33 775Q44 764 60 764ZM584 764H673L750 841H584Q568 841 557 829Q546 818 546 802Q546 786 557 775Q568 764 584 764ZM854 764H964Q980 764 991 775Q1003 786 1003 802Q1003 818 991 829Q980 841 964 841H931ZM116 166Q114 163 112.0 160.5Q110 158 108.5 154.5Q107 151 106.5 147.5Q106 144 106.0 141.0Q106 138 106.5 134.5Q107 131 108.5 127.5Q110 124 112.0 121.5Q114 119 116.5 116.5Q119 114 121.5 112.0Q124 110 127.5 108.5Q131 107 134.5 106.5Q138 106 141.0 106.0Q144 106 147.5 106.5Q151 107 154.5 108.5Q158 110 160.5 112.0Q163 114 166 116L908 858Q910 861 912.0 863.5Q914 866 915.5 869.5Q917 873 917.5 876.5Q918 880 918.0 883.0Q918 886 917.5 889.5Q917 893 915.5 896.5Q914 900 912.0 902.5Q910 905 907.5 907.5Q905 910 902.5 912.0Q900 914 896.5 915.5Q893 917 889.5 917.5Q886 918 883.0 918.0Q880 918 876.5 917.5Q873 917 869.5 915.5Q866 914 863.5 912.0Q861 910 858 908Z",
+  "ed:bonds": "M431 756Q431 711 408 673L673 408Q711 431 756 431Q800 431 837.0 409.0Q874 387 896.0 350.0Q918 313 918 268Q918 224 896.0 187.0Q874 150 837.0 128.0Q800 106 756 106Q711 106 674.0 128.0Q637 150 615.0 187.0Q593 224 593 268Q593 313 616 351L351 616Q313 593 268 593Q224 593 187.0 615.0Q150 637 128.0 674.0Q106 711 106 756Q106 800 128.0 837.0Q150 874 187.0 896.0Q224 918 268 918Q313 918 350.0 896.0Q387 874 409.0 837.0Q431 800 431 756Z",
+  "ed:cell": "M512 106 127 320 512 533 897 320ZM127 405V726L469 918V597ZM897 405 555 597V918L897 726Z",
+  "ed:coordinate-axes-hidden": "M467 558 612 702 512 642 229 813 285 830Q302 836 311 852Q320 869 314.5 886.5Q309 904 292 913Q276 921 258 916L108 869Q91 864 82 850Q80 846 79 843Q74 832 76 820L90 666Q91 648 105.5 636.0Q120 624 138 625Q157 627 169 641Q181 656 179 674L173 742L467 564ZM358 242 480 119Q493 106 512 106Q528 106 540 116Q542 117 544 119L666 242Q680 255 680.0 273.5Q680 292 666 305Q653 318 634.5 318.0Q616 318 603 305L557 259V466L467 377V259L421 305Q414 312 406 315L347 257Q351 249 358 242ZM941 851 804 713 851 742 845 674Q843 656 855 641Q867 627 886 625Q904 624 918.5 636.0Q933 648 934 666L948 820Q950 832 945 843Q944 846 942 850Q941 850 941 851ZM740 830 811 902 766 916Q748 921 732 913Q715 904 709.5 886.5Q704 869 713 852Q722 836 739 830ZM116 166Q114 163 112.0 160.5Q110 158 108.5 154.5Q107 151 106.5 147.5Q106 144 106.0 141.0Q106 138 106.5 134.5Q107 131 108.5 127.5Q110 124 112.0 121.5Q114 119 116.5 116.5Q119 114 121.5 112.0Q124 110 127.5 108.5Q131 107 134.5 106.5Q138 106 141.0 106.0Q144 106 147.5 106.5Q151 107 154.5 108.5Q158 110 160.5 112.0Q163 114 166 116L908 858Q910 861 912.0 863.5Q914 866 915.5 869.5Q917 873 917.5 876.5Q918 880 918.0 883.0Q918 886 917.5 889.5Q917 893 915.5 896.5Q914 900 912.0 902.5Q910 905 907.5 907.5Q905 910 902.5 912.0Q900 914 896.5 915.5Q893 917 889.5 917.5Q886 918 883.0 918.0Q880 918 876.5 917.5Q873 917 869.5 915.5Q866 914 863.5 912.0Q861 910 858 908Z",
+  "ed:coordinate-axes-shown": "M358 242Q344 255 344.0 273.5Q344 292 357.5 305.0Q371 318 389.5 318.0Q408 318 421 305L467 259V564L173 742L179 674Q181 656 169.0 641.5Q157 627 138.5 625.5Q120 624 105.5 636.0Q91 648 90 666L76 820Q74 832 79 843Q80 846 82 850Q91 864 108 869L258 916Q276 921 292.5 912.5Q309 904 314.5 886.5Q320 869 311.0 852.5Q302 836 285 830L229 813L512 642L795 813L739 830Q722 836 713.0 852.5Q704 869 709.5 886.5Q715 904 731.5 912.5Q748 921 766 916L916 869Q933 864 942 850Q944 846 945 843Q950 832 948 820L934 666Q933 648 918.5 636.0Q904 624 885.5 625.5Q867 627 855.0 641.5Q843 656 845 674L851 742L557 564V259L603 305Q616 318 634.5 318.0Q653 318 666.5 305.0Q680 292 680.0 273.5Q680 255 666 242L544 119Q542 117 540 116Q528 106 512 106Q493 106 480 119Z",
+  "ed:expand-or-zoom": "M896 628H824Q815 628 808.5 634.5Q802 641 802 650V802H650Q641 802 634.5 808.5Q628 815 628 824V896Q628 905 634.5 911.5Q641 918 650 918H874Q893 918 905.5 905.5Q918 893 918 874V650Q918 641 911.5 634.5Q905 628 896 628ZM396 896V824Q396 815 389.5 808.5Q383 802 374 802H222V650Q222 641 215.5 634.5Q209 628 200 628H128Q119 628 112.5 634.5Q106 641 106 650V874Q106 893 118.5 905.5Q131 918 150 918H374Q383 918 389.5 911.5Q396 905 396 896ZM628 128V200Q628 209 634.5 215.5Q641 222 650 222H802V374Q802 383 808.5 389.5Q815 396 824 396H896Q905 396 911.5 389.5Q918 383 918 374V150Q918 131 905.5 118.5Q893 106 874 106H650Q641 106 634.5 112.5Q628 119 628 128ZM106 374Q106 383 112.5 389.5Q119 396 128 396H200Q209 396 215.5 389.5Q222 383 222 374V222H374Q383 222 389.5 215.5Q396 209 396 200V128Q396 119 389.5 112.5Q383 106 374 106H150Q131 106 118.5 118.5Q106 131 106 150Z",
+  "ed:full-range": "M164 142Q164 127 153.5 116.5Q143 106 128.5 106.0Q114 106 103.5 116.5Q93 127 93 142V882Q93 897 103.5 907.5Q114 918 129 918H895Q910 918 920.5 907.5Q931 897 931.0 882.5Q931 868 920.5 857.5Q910 847 895 847H164ZM404 434Q414 423 414.0 408.5Q414 394 403.5 383.5Q393 373 378.5 373.0Q364 373 353 383L233 504Q231 505 230 507Q222 516 222 529Q222 530 222 531Q223 545 233 554L353 675Q364 685 378.5 685.0Q393 685 403.5 675.0Q414 665 414.0 650.0Q414 635 404 625L344 565H732L672 625Q662 635 662.0 650.0Q662 665 672.5 675.0Q683 685 697.5 685.0Q712 685 722 675L843 554Q853 544 853.0 529.5Q853 515 843 504L722 383Q712 373 697.5 373.0Q683 373 672.5 383.5Q662 394 662.0 408.5Q662 423 672 434L732 494H344Z",
+  "ed:home": "M42 487Q28 499 26.5 517.5Q25 536 37.0 550.0Q49 564 67.0 565.5Q85 567 100 555L195 475V918H426V656H598V918H829V496Q840 496 849 491L924 555Q939 567 957.0 565.5Q975 564 987.0 550.0Q999 536 997.5 517.5Q996 499 982 487L874 397V262Q874 244 861.0 231.0Q848 218 829.5 218.0Q811 218 798.0 231.0Q785 244 785 262V322L541 116Q528 106 512.0 106.0Q496 106 483 116Z",
+  "ed:hover-details-hidden": "M197 106H839Q864 106 885.5 118.5Q907 131 919.5 152.5Q932 174 932 199V666Q932 702 908.0 728.5Q884 755 849 759L552 461Q559 450 559 437Q559 418 545.0 404.5Q531 391 512 391Q499 391 488 397ZM279 437Q279 457 292.5 470.5Q306 484 325 484Q339 484 350.5 476.5Q362 469 367 458L669 759H470L241 918V759H185Q160 759 138.5 746.5Q117 734 104.5 713.0Q92 692 92 666V199Q92 191 93 184L305 395Q293 401 286.0 412.5Q279 424 279 437ZM652 437Q652 457 665.5 470.5Q679 484 699 484Q718 484 731.5 470.5Q745 457 745 437Q745 418 731.5 404.5Q718 391 699 391Q679 391 665.5 404.5Q652 418 652 437ZM116 166Q114 163 112.0 160.5Q110 158 108.5 154.5Q107 151 106.5 147.5Q106 144 106.0 141.0Q106 138 106.5 134.5Q107 131 108.5 127.5Q110 124 112.0 121.5Q114 119 116.5 116.5Q119 114 121.5 112.0Q124 110 127.5 108.5Q131 107 134.5 106.5Q138 106 141.0 106.0Q144 106 147.5 106.5Q151 107 154.5 108.5Q158 110 160.5 112.0Q163 114 166 116L908 858Q910 861 912.0 863.5Q914 866 915.5 869.5Q917 873 917.5 876.5Q918 880 918.0 883.0Q918 886 917.5 889.5Q917 893 915.5 896.5Q914 900 912.0 902.5Q910 905 907.5 907.5Q905 910 902.5 912.0Q900 914 896.5 915.5Q893 917 889.5 917.5Q886 918 883.0 918.0Q880 918 876.5 917.5Q873 917 869.5 915.5Q866 914 863.5 912.0Q861 910 858 908Z",
+  "ed:hover-details-shown": "M185 106Q160 106 138.5 118.5Q117 131 104.5 152.5Q92 174 92 199V666Q92 692 104.5 713.0Q117 734 138.5 746.5Q160 759 185 759H241V918L470 759H839Q864 759 885.5 746.5Q907 734 919.5 713.0Q932 692 932 666V199Q932 174 919.5 152.5Q907 131 885.5 118.5Q864 106 839 106ZM652 437Q652 418 665.5 404.5Q679 391 699 391Q718 391 731.5 404.5Q745 418 745 437Q745 457 731.5 470.5Q718 484 699 484Q679 484 665.5 470.5Q652 457 652 437ZM279 437Q279 418 292.5 404.5Q306 391 325 391Q345 391 358.5 404.5Q372 418 372 437Q372 457 358.5 470.5Q345 484 325 484Q306 484 292.5 470.5Q279 457 279 437ZM465 437Q465 418 479.0 404.5Q493 391 512 391Q531 391 545.0 404.5Q559 418 559 437Q559 457 545.0 470.5Q531 484 512 484Q493 484 479.0 470.5Q465 457 465 437Z",
+  "ed:included-range": "M164 142Q164 127 153.5 116.5Q143 106 128.5 106.0Q114 106 103.5 116.5Q93 127 93 142V882Q93 897 103.5 907.5Q114 918 129 918H895Q910 918 920.5 907.5Q931 897 931.0 882.5Q931 868 920.5 857.5Q910 847 895 847H164ZM818 565Q833 565 843.0 554.5Q853 544 853.0 529.5Q853 515 843.0 504.5Q833 494 818 494H697L757 434Q767 423 767.0 408.5Q767 394 756.5 383.5Q746 373 731.5 373.0Q717 373 707 383L586 504Q576 515 576 529Q576 530 576 531Q576 545 586 554L707 675Q717 685 731.5 685.0Q746 685 756.5 675.0Q767 665 767.0 650.0Q767 635 757 625L697 565ZM258 494Q243 494 232.5 504.5Q222 515 222.0 529.5Q222 544 232.5 554.5Q243 565 258 565H379L319 625Q308 635 308.0 650.0Q308 665 318.5 675.0Q329 685 344.0 685.0Q359 685 369 675L490 554Q500 544 500.0 529.5Q500 515 490 504L369 383Q359 373 344.0 373.0Q329 373 318.5 383.5Q308 394 308.0 408.5Q308 423 319 434L379 494Z",
+  "ed:legend-hidden": "M197 106H863Q974 106 974 218V806Q974 845 961 870L897 806Q897 806 897 806V218Q897 184 863 184H274ZM750 840 827 918H161Q50 918 50 806V218Q50 181 64 155L127 218Q127 218 127 218V806Q127 840 161 840ZM470 315H794Q808 315 817.0 324.5Q826 334 826 347Q826 360 817.0 369.5Q808 379 794 379H470Q470 379 470 379L438 347Q438 347 438 347Q438 334 447 325Q456 315 470 315ZM571 480H794Q808 480 817.0 489.5Q826 499 826 512Q826 525 817.0 534.5Q808 544 794 544H634ZM230 645H324Q337 645 346.0 654.5Q355 664 355 677Q355 690 346.0 699.5Q337 709 324 709H230Q216 709 207.0 699.5Q198 690 198 677Q198 664 207.0 654.5Q216 645 230 645ZM230 480H324Q337 480 346.0 489.5Q355 499 355 512Q355 525 346.0 534.5Q337 544 324 544H230Q216 544 207.0 534.5Q198 525 198 512Q198 499 207.0 489.5Q216 480 230 480ZM470 645H554L618 709H470Q456 709 447 699Q438 690 438 677Q438 664 447 654Q456 645 470 645ZM735 645H794Q808 645 817.0 654.5Q826 664 826 677Q826 690 817 699Q809 707 799 708ZM289 379H230Q216 379 207.0 369.5Q198 360 198 347Q198 334 207 325Q215 317 225 316ZM116 166Q114 163 112.0 160.5Q110 158 108.5 154.5Q107 151 106.5 147.5Q106 144 106.0 141.0Q106 138 106.5 134.5Q107 131 108.5 127.5Q110 124 112.0 121.5Q114 119 116.5 116.5Q119 114 121.5 112.0Q124 110 127.5 108.5Q131 107 134.5 106.5Q138 106 141.0 106.0Q144 106 147.5 106.5Q151 107 154.5 108.5Q158 110 160.5 112.0Q163 114 166 116L908 858Q910 861 912.0 863.5Q914 866 915.5 869.5Q917 873 917.5 876.5Q918 880 918.0 883.0Q918 886 917.5 889.5Q917 893 915.5 896.5Q914 900 912.0 902.5Q910 905 907.5 907.5Q905 910 902.5 912.0Q900 914 896.5 915.5Q893 917 889.5 917.5Q886 918 883.0 918.0Q880 918 876.5 917.5Q873 917 869.5 915.5Q866 914 863.5 912.0Q861 910 858 908Z",
+  "ed:legend-shown": "M161 106Q109 106 79.5 135.5Q50 165 50 218V806Q50 918 161 918H863Q974 918 974 806V218Q974 106 863 106ZM161 184H863Q897 184 897 218V806Q897 840 863 840H161Q127 840 127 806V218Q127 184 161 184ZM470 480Q456 480 447.0 489.5Q438 499 438.0 512.0Q438 525 447.0 534.5Q456 544 470 544H794Q808 544 817.0 534.5Q826 525 826.0 512.0Q826 499 817.0 489.5Q808 480 794 480ZM470 645Q456 645 447.0 654.5Q438 664 438.0 677.0Q438 690 447.0 699.5Q456 709 470 709H794Q808 709 817.0 699.5Q826 690 826.0 677.0Q826 664 817.0 654.5Q808 645 794 645ZM470 315Q456 315 447.0 324.5Q438 334 438.0 347.0Q438 360 447.0 369.5Q456 379 470 379H794Q808 379 817.0 369.5Q826 360 826.0 347.0Q826 334 817.0 324.5Q808 315 794 315ZM230 480Q216 480 207.0 489.5Q198 499 198.0 512.0Q198 525 207.0 534.5Q216 544 230 544H324Q337 544 346.0 534.5Q355 525 355.0 512.0Q355 499 346.0 489.5Q337 480 324 480ZM230 315Q216 315 207.0 324.5Q198 334 198.0 347.0Q198 360 207.0 369.5Q216 379 230 379H324Q337 379 346.0 369.5Q355 360 355.0 347.0Q355 334 346.0 324.5Q337 315 324 315ZM230 645Q216 645 207.0 654.5Q198 664 198.0 677.0Q198 690 207.0 699.5Q216 709 230 709H324Q337 709 346.0 699.5Q355 690 355.0 677.0Q355 664 346.0 654.5Q337 645 324 645Z",
+  "ed:magnetic-form-factors": "M824 205Q778 157 717.0 131.5Q656 106 589 106H588Q522 106 461.5 131.0Q401 156 354 203L123 437Q106 454 106.0 479.0Q106 504 124 522L231 629Q249 647 274 647Q299 647 317 629L546 394Q563 377 587.5 377.0Q612 377 630 394Q648 411 648 436Q648 462 630 481L395 707Q377 725 377 750Q377 775 395 793L503 900Q520 918 545.0 918.0Q570 918 587 901L820 674Q868 625 892.5 564.0Q917 503 918.0 438.5Q919 374 895.5 313.5Q872 253 824 205ZM545 858 437 750 551 641 658 748ZM274 587 166 479 277 367 384 474Z",
+  "ed:magnetic-moments": "M106 424Q106 445 118.5 461.0Q131 477 150 483H151L455 569L541 873V874Q547 893 563.0 905.5Q579 918 600 918H601Q621 918 637.0 906.5Q653 895 660 876L914 189Q915 189 915 189Q920 172 916.0 154.5Q912 137 900 124Q887 112 869.5 108.0Q852 104 835 109V110L148 364Q129 371 117.0 387.5Q105 404 106 424Z",
+  "ed:magnetic-moments-hidden": "M372 281 835 110V109Q852 104 869.5 108.0Q887 112 900 124Q912 137 916.0 154.5Q920 172 915 189Q915 189 914 189L743 652ZM106 424Q105 404 117.0 387.5Q129 371 148 364L240 330L694 784L660 876Q653 895 637.0 906.5Q621 918 601 918H600Q579 918 563.0 905.5Q547 893 541 874V873L455 569L151 483H150Q131 477 118.5 461.0Q106 445 106 424ZM116 166Q114 163 112.0 160.5Q110 158 108.5 154.5Q107 151 106.5 147.5Q106 144 106.0 141.0Q106 138 106.5 134.5Q107 131 108.5 127.5Q110 124 112.0 121.5Q114 119 116.5 116.5Q119 114 121.5 112.0Q124 110 127.5 108.5Q131 107 134.5 106.5Q138 106 141.0 106.0Q144 106 147.5 106.5Q151 107 154.5 108.5Q158 110 160.5 112.0Q163 114 166 116L908 858Q910 861 912.0 863.5Q914 866 915.5 869.5Q917 873 917.5 876.5Q918 880 918.0 883.0Q918 886 917.5 889.5Q917 893 915.5 896.5Q914 900 912.0 902.5Q910 905 907.5 907.5Q905 910 902.5 912.0Q900 914 896.5 915.5Q893 917 889.5 917.5Q886 918 883.0 918.0Q880 918 876.5 917.5Q873 917 869.5 915.5Q866 914 863.5 912.0Q861 910 858 908Z",
+  "ed:pan-chart": "M937 261Q937 229 914.5 206.0Q892 183 860 183Q828 183 805.5 206.0Q783 229 783 261Q783 277 771.5 288.0Q760 299 744 299Q728 299 716.5 288.0Q705 277 705 261V183Q705 151 682.5 128.5Q660 106 628 106Q596 106 573.5 128.5Q551 151 551 183V261Q551 277 539.5 288.0Q528 299 512 299Q496 299 484.5 288.0Q473 277 473 261V183Q473 151 450.5 128.5Q428 106 396 106Q364 106 341.5 128.5Q319 151 319 183V454Q319 470 307.5 481.5Q296 493 280 493Q264 493 252.5 481.5Q241 470 241 454V415Q241 383 218.5 360.5Q196 338 164 338Q132 338 109.5 360.5Q87 383 87 415V493Q87 563 108.5 627.0Q130 691 169.0 744.0Q208 797 261.0 836.0Q314 875 378.0 896.5Q442 918 512 918Q582 918 646.0 896.5Q710 875 763.0 836.0Q816 797 855.0 744.0Q894 691 915.5 627.0Q937 563 937 493Z",
+  "ed:perspective-projection": "M512 106 136 222 512 446 888 222ZM108 276 200 649 482 918V498ZM542 498V918L824 649L916 276Z",
+  "ed:save-an-image": "M976 309Q976 285 964.5 265.0Q953 245 933.0 233.5Q913 222 889 222H730L707 162Q698 137 675.5 121.5Q653 106 626 106H398Q371 106 348.5 121.5Q326 137 317 162L294 222H135Q111 222 91.0 233.5Q71 245 59.5 265.0Q48 285 48 309V831Q48 855 59.5 875.0Q71 895 91.0 906.5Q111 918 135 918H889Q913 918 933.0 906.5Q953 895 964.5 875.0Q976 855 976 831ZM730 570Q730 615 713.0 654.5Q696 694 666.0 724.0Q636 754 596.5 771.0Q557 788 512 788Q467 788 427.5 771.0Q388 754 358.0 724.0Q328 694 311.0 654.5Q294 615 294 570Q294 525 311.0 485.5Q328 446 358.0 416.0Q388 386 427.5 369.0Q467 352 512 352Q557 352 596.5 369.0Q636 386 666.0 416.0Q696 446 713.0 485.5Q730 525 730 570ZM672 570Q672 526 650.0 490.0Q628 454 592.0 432.0Q556 410 512 410Q468 410 432.0 432.0Q396 454 374.0 490.0Q352 526 352 570Q352 614 374.0 650.0Q396 686 432.0 708.0Q468 730 512 730Q556 730 592.0 708.0Q628 686 650.0 650.0Q672 614 672 570Z",
+  "ed:structure": "M290 410 508 915Q509 918 512.0 918.0Q515 918 516 915L734 410ZM622 106H402L292 360H732ZM199 106 55 360H216L325 106ZM825 106H699L808 360H969ZM55 410 402 815Q405 818 408.5 815.5Q412 813 410 810L215 410ZM614 810Q612 813 615.5 815.5Q619 818 622 815L969 410H809Z",
+  "ed:structure-bonds-hidden": "M529 438 616 351Q593 313 593 268Q593 224 615.0 187.0Q637 150 674.0 128.0Q711 106 756 106Q800 106 837.0 128.0Q874 150 896.0 187.0Q918 224 918 268Q918 313 896.0 350.0Q874 387 837.0 409.0Q800 431 756 431Q711 431 673 408L586 495ZM431 756Q431 800 409.0 837.0Q387 874 350.0 896.0Q313 918 268 918Q224 918 187.0 896.0Q150 874 128.0 837.0Q106 800 106 756Q106 711 128.0 674.0Q150 637 187.0 615.0Q224 593 268 593Q313 593 351 616L438 529L495 586L408 673Q431 711 431 756ZM116 166Q114 163 112.0 160.5Q110 158 108.5 154.5Q107 151 106.5 147.5Q106 144 106.0 141.0Q106 138 106.5 134.5Q107 131 108.5 127.5Q110 124 112.0 121.5Q114 119 116.5 116.5Q119 114 121.5 112.0Q124 110 127.5 108.5Q131 107 134.5 106.5Q138 106 141.0 106.0Q144 106 147.5 106.5Q151 107 154.5 108.5Q158 110 160.5 112.0Q163 114 166 116L908 858Q910 861 912.0 863.5Q914 866 915.5 869.5Q917 873 917.5 876.5Q918 880 918.0 883.0Q918 886 917.5 889.5Q917 893 915.5 896.5Q914 900 912.0 902.5Q910 905 907.5 907.5Q905 910 902.5 912.0Q900 914 896.5 915.5Q893 917 889.5 917.5Q886 918 883.0 918.0Q880 918 876.5 917.5Q873 917 869.5 915.5Q866 914 863.5 912.0Q861 910 858 908Z",
+  "ed:structure-curves-hidden": "M622 106 732 360H450L340 249L402 106ZM290 410H320L609 700L516 915Q515 918 512.0 918.0Q509 918 508 915ZM825 106 969 360H808L699 106ZM55 410H215L410 810Q412 813 408.5 815.5Q405 818 402 815ZM708 617 809 410H969L753 662ZM501 410H734L664 573ZM232 322 216 360H55L133 223ZM199 106H325L286 196L198 107ZM614 810 649 739 669 760 622 815Q619 818 615.5 815.5Q612 813 614 810ZM116 166Q114 163 112.0 160.5Q110 158 108.5 154.5Q107 151 106.5 147.5Q106 144 106.0 141.0Q106 138 106.5 134.5Q107 131 108.5 127.5Q110 124 112.0 121.5Q114 119 116.5 116.5Q119 114 121.5 112.0Q124 110 127.5 108.5Q131 107 134.5 106.5Q138 106 141.0 106.0Q144 106 147.5 106.5Q151 107 154.5 108.5Q158 110 160.5 112.0Q163 114 166 116L908 858Q910 861 912.0 863.5Q914 866 915.5 869.5Q917 873 917.5 876.5Q918 880 918.0 883.0Q918 886 917.5 889.5Q917 893 915.5 896.5Q914 900 912.0 902.5Q910 905 907.5 907.5Q905 910 902.5 912.0Q900 914 896.5 915.5Q893 917 889.5 917.5Q886 918 883.0 918.0Q880 918 876.5 917.5Q873 917 869.5 915.5Q866 914 863.5 912.0Q861 910 858 908Z",
+  "ed:structure-labels-hidden": "M356 265 497 124Q515 106 539 106H888Q900 106 909.0 115.0Q918 124 918 136V485Q918 509 900 527L759 668ZM124 497 265 356 668 759 527 900Q509 918 484.5 918.0Q460 918 442 900L124 582Q106 564 106.0 539.5Q106 515 124 497ZM723 347Q741 347 754.5 333.5Q768 320 768 301Q768 283 754.5 269.5Q741 256 723 256Q704 256 690.5 269.5Q677 283 677 301Q677 320 690.5 333.5Q704 347 723 347ZM116 166Q114 163 112.0 160.5Q110 158 108.5 154.5Q107 151 106.5 147.5Q106 144 106.0 141.0Q106 138 106.5 134.5Q107 131 108.5 127.5Q110 124 112.0 121.5Q114 119 116.5 116.5Q119 114 121.5 112.0Q124 110 127.5 108.5Q131 107 134.5 106.5Q138 106 141.0 106.0Q144 106 147.5 106.5Q151 107 154.5 108.5Q158 110 160.5 112.0Q163 114 166 116L908 858Q910 861 912.0 863.5Q914 866 915.5 869.5Q917 873 917.5 876.5Q918 880 918.0 883.0Q918 886 917.5 889.5Q917 893 915.5 896.5Q914 900 912.0 902.5Q910 905 907.5 907.5Q905 910 902.5 912.0Q900 914 896.5 915.5Q893 917 889.5 917.5Q886 918 883.0 918.0Q880 918 876.5 917.5Q873 917 869.5 915.5Q866 914 863.5 912.0Q861 910 858 908Z"
+};
+// END GENERATED REPORT ICONS
+
+function iconMarkup(icon) {
+  return `<svg viewBox="0 0 1024 1024" aria-hidden="true"><path d="${ICONS[icon]}"/></svg>`;
+}
+
+function setButtonIcon(button, icon) {
+  if (button.dataset.icon === icon) return;
+  button.dataset.icon = icon;
+  if (ICONS[icon]) button.innerHTML = iconMarkup(icon);
+  else button.textContent = icon;
+}
+
+// A figure that cannot be drawn says why.
+function notice(figure, text) {
+  figure.classList?.add('figure-note');
+  figure.textContent = text;
+}
+
+// --- The pattern charts (edi ADR-0021) ---
+
+// Each pane's y domain, top to bottom: a fixed pane takes its pixels of the plot's height, a stretching one its share
+// of what the fixed panes and the gaps between the panes leave.
+function paneDomains(layout, plotHeight, fixed, gap) {
+  const between = gap * Math.max(0, layout.length - 1);
+  const rest = Math.max(0, 1 - (fixed + between) / plotHeight);
+  const domains = {};
+  let top = 1;
+  for (const pane of layout) {
+    const share = pane.fixed_px > 0 ? pane.fixed_px / plotHeight : pane.stretch * rest;
+    domains[pane.pane] = [Math.max(0, top - share), top];
+    top -= share + gap / plotHeight;
+  }
+  return domains;
+}
+
+// The chart's x range: the pattern's own, or the range a notebook view zooms to (edi ADR-0079).
+function xRange(figure, pattern) {
+  const zoom = figure.dataset ?? {};
+  const low = zoom.xMin === undefined ? pattern.x.min : Number(zoom.xMin);
+  const high = zoom.xMax === undefined ? pattern.x.max : Number(zoom.xMax);
+  return [low, high];
+}
+
+// Portable trace, colour, label and bar projections come from the native report writer.
+function drawPattern(figure, pattern) {
+  if (!window.Plotly) {
+    notice(figure, 'The chart needs plotly.js, which could not be loaded.');
+    return;
+  }
+  if (pattern.series.length === 0) {
+    notice(figure, 'No pattern to show');
+    return;
+  }
+  const font = pageStyle('--head-font');
+  // A light grid, a frame a little darker than the grid (lighter than the tables' border), no zero lines.
+  const grid = pageStyle('--chartgrid');
+  const frame = pageStyle('--chartframe');
+  // The toolbar (patternToolbar) sits above the plot's top right, clear of the legend.
+  const margin = { l: 16, r: 16, t: 48, b: 16 };
+  // As the app draws it: the panes one em apart, each framed on its four sides, the x labels and title under the
+  // lowest one only.
+  const gap = parseFloat(getComputedStyle(figure).fontSize) || 16;
+  const plotHeight = figure.clientHeight - margin.t - margin.b;
+  const domains = paneDomains(pattern.layout, plotHeight, pattern.browser.fixed_height, gap);
+  const bottom = pattern.browser.bottom_axis;
+  const axis = { automargin: true, showline: true, mirror: true, linecolor: frame, gridcolor: grid, zeroline: false };
+  // Runtime CSS font decoration belongs to the browser renderer.
+  const annotations = pattern.browser.annotations;
+  for (const annotation of annotations) annotation.font = { family: font };
+  const layout = {
+    height: figure.clientHeight,
+    margin,
+    font: { family: font, color: pageStyle('--chart-ink') || undefined },
+    // The model says whether a legend is drawn; without one the y titles name the series in their colours.
+    showlegend: pattern.legend,
+    legend: { x: 1, xanchor: 'right', y: 1, yanchor: 'top', bgcolor: 'rgba(255,255,255,0.8)' },
+    hovermode: 'closest',
+    // Box zoom on at the start, as the app's toolbar has it.
+    dragmode: 'zoom',
+    // The experiment's reliability in its last fit, above the plot's top left, as the app's selector shows it.
+    annotations,
+    yaxis: { ...axis, title: { text: pattern.browser.main_title }, domain: domains.main ?? [0, 1] },
+    shapes: [],
+  };
+  if ('bragg' in domains) {
+    const rows = pattern.browser.bragg_rows;
+    layout.yaxis2 = {
+      ...axis,
+      domain: domains.bragg,
+      range: [0, rows],
+      showticklabels: false,
+      showgrid: false,
+      fixedrange: true,
+    };
+  }
+  if ('residual' in domains) {
+    layout.yaxis3 = { ...axis, title: { text: pattern.browser.residual_title }, domain: domains.residual };
+  }
+  // One x axis per pane, all showing one range; pane y, y2, y3 draws on x, x2, x3.
+  const panes = ['y', 'y2', 'y3'].filter(y => layout[y.replace('y', 'yaxis')]);
+  for (const y of panes) {
+    const x = y.replace('y', 'x');
+    const shown = y === bottom;
+    layout[x.replace('x', 'xaxis')] = {
+      ...axis,
+      anchor: y,
+      range: xRange(figure, pattern),
+      ...(x === 'x' ? {} : { matches: 'x' }),
+      showticklabels: shown,
+      // The tick rows have no grid, as in the app.
+      showgrid: y !== 'y2',
+      ...(shown ? { title: { text: pattern.x.title } } : {}),
+    };
+    // An excluded region is a band in each pane, never across the gaps between them.
+    for (const shape of pattern.browser.shapes) layout.shapes.push({ ...shape, xref: x, yref: `${y} domain` });
+  }
+  // A trace on another's grid names it (x_from); a structure's fill closes back along its lower edge (fill_back), which
+  // may be another trace's curve (fill_back_from).
+  const sent = pattern.browser.traces;
+  const traces = sent.map(({ x_from: from, fill_back: back, fill_back_from: backFrom, ...trace }) => {
+    const x = from === undefined ? trace.x : sent[from].x;
+    const lower = backFrom === undefined ? back : sent[backFrom].y;
+    return {
+      ...trace,
+      x: lower ? [...x, ...x.slice().reverse()] : x,
+      y: lower ? [...trace.y, ...lower.slice().reverse()] : trace.y,
+      xaxis: (trace.yaxis ?? 'y').replace('y', 'x'),
+    };
+  });
+  const kinds = pattern.series.map(series => series.kind);
+  // The app's read-out box of each measured point and tick, from the model's `hover` (hover_readout): lines by '\n',
+  // each line's coloured pieces by '\x1e', each piece `<style key>\t<text>`.
+  const colours = pattern.browser.readout_colours ?? {};
+  const escape = text => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const readout = encoded => encoded.split('\n').map(line => line.split('\x1e').map(piece => {
+    const [key, text] = piece.includes('\t') ? piece.split('\t') : ['', piece];
+    return key ? `<span style="color:${colours[key]}">${escape(text)}</span>` : escape(text);
+  }).join('')).join('<br>');
+  // A series' read-outs come whole, or as their shared wording and a column per value, null where a point has none
+  // (browser_readouts).
+  const whole = hover => Array.isArray(hover) ? hover : hover.values[0].map((first, point) => first === null ? '' :
+    hover.parts.reduce((text, part, k) => text + hover.values[k - 1][point] + part));
+  (pattern.hover ?? []).map(whole).forEach((texts, i) => {
+    if (texts.length && traces[i]) traces[i].text = texts.map(readout);
+  });
+  // The residual's point shows its measured point's read-out, as the app's residual pane does.
+  const measured = kinds.indexOf('measured');
+  const residual = kinds.indexOf('residual');
+  if (measured >= 0 && residual >= 0 && traces[measured].text?.length === traces[residual].x.length) {
+    traces[residual].text = traces[measured].text;
+    traces[residual].hovertemplate = '%{text}<extra></extra>';
+  }
+  // The app's read-out box: light, framed in the grid's colour, the theme's text colour.
+  layout.hoverlabel = { bgcolor: 'rgba(255,255,255,0.9)', bordercolor: frame, font: { family: font, color: '#000' },
+    align: 'left' };
+  // Each structure's curve starts hidden; the toolbar shows it.
+  kinds.forEach((kind, i) => { if (kind === 'structure') traces[i].visible = false; });
+  // The tick rows' labels are drawn by the page (patternLabels), with the structure's icon.
+  const labels = layout.annotations.filter(annotation => annotation.yref === 'y2');
+  layout.annotations = layout.annotations.filter(annotation => annotation.yref !== 'y2');
+  window.Plotly.newPlot(figure, traces, sizedChart(layout), { responsive: true, displaylogo: false, displayModeBar: false });
+  const toolbar = patternToolbar(figure, pattern, traces, layout);
+  const place = patternLabels(figure, labels);
+  figure.on?.('plotly_afterplot', () => { place(); alignPattern(figure, toolbar); });
+  place();
+  alignPattern(figure, toolbar);
+}
+
+// The tick rows' labels as the app writes them: the structure's icon and name in its colour, right of each row's
+// label column, centred on the row.
+function patternLabels(figure, labels) {
+  const items = labels.map(label => {
+    const element = document.createElement('div');
+    element.className = 'pattern-row-label';
+    element.innerHTML = iconMarkup(label.icon) + label.text;
+    const colour = /color:([^;"]+)/.exec(label.text)?.[1];
+    if (colour) element.style.color = colour;
+    figure.appendChild(element);
+    return { element, centre: label.y };
+  });
+  return () => {
+    const size = figure._fullLayout?._size;
+    const axis = figure._fullLayout?.yaxis2;
+    if (!size || !axis) return;
+    for (const { element, centre } of items) {
+      const [low, high] = axis.range;
+      const top = axis._offset + axis._length * (1 - (centre - low) / (high - low));
+      element.style.right = `${figure.clientWidth - size.l + 6}px`;
+      element.style.top = `${top}px`;
+    }
+  };
+}
+
+// After each drawing: the toolbar's right edge on the plot's right frame line, and the y titles one gap from their
+// tick numbers, the same on every pane so the titles line up.
+function alignPattern(figure, toolbar) {
+  const layout = figure._fullLayout;
+  if (!layout?._size) return;
+  if (toolbar) toolbar.style.right = `${layout._size.r}px`;
+  const GAP = 10;
+  const widths = {};
+  for (const name of ['y', 'y3']) {
+    const ticks = figure.querySelectorAll(`.${name}tick text`);
+    widths[name] = Math.max(0, ...[...ticks].map(text => text.getBBox?.().width ?? 0));
+  }
+  const widest = Math.max(widths.y, widths.y3 ?? 0);
+  const update = {};
+  for (const name of ['y', 'y3']) {
+    const axis = layout[name.replace('y', 'yaxis')];
+    if (!axis?.title?.text) continue;
+    const standoff = Math.round(GAP + widest - widths[name]);
+    if (axis.title.standoff !== standoff) update[`${name.replace('y', 'yaxis')}.title.standoff`] = standoff;
+  }
+  if (Object.keys(update).length) window.Plotly.relayout(figure, update);
+}
+
+// Linear interpolation of the curve (xs, ys) at x; NaN outside it.
+function interpolate(xs, ys, x) {
+  let high = xs.findIndex(value => value >= x);
+  if (high < 0) return NaN;
+  if (xs[high] === x || high === 0) return xs[high] === x ? ys[high] : NaN;
+  const low = high - 1;
+  return ys[low] + ((ys[high] - ys[low]) * (x - xs[low])) / (xs[high] - xs[low]);
+}
+
+// The pattern chart's toolbar, as the app's (app/qml/Components/ChartToolbar.qml): the legend, the coordinates on
+// hover, each structure's curve, only the included range, the background subtracted, a gap, pan, box zoom and reset.
+// Every button works on the data in the page.
+function patternToolbar(figure, pattern, traces, layout) {
+  const kinds = pattern.series.map(series => series.kind);
+  const original = traces.map(trace => trace.y.slice());
+  const background = kinds.indexOf('background');
+  const bands = pattern.browser.shapes.map(shape => [shape.x0, shape.x1]);
+  const excluded = x => bands.some(([low, high]) => x > low && x < high);
+  const fullRange = xRange(figure, pattern);
+  // The included range: the data's range less the excluded regions at its ends.
+  const includedRange = () => {
+    let [low, high] = [pattern.x.min, pattern.x.max];
+    for (const [start, end] of [...bands].sort((a, b) => a[0] - b[0])) if (start <= low && end > low) low = end;
+    for (const [start, end] of [...bands].sort((a, b) => b[1] - a[1])) if (end >= high && start < high) high = start;
+    return [low, high];
+  };
+  const state = { legend: layout.showlegend, hover: true, curves: false, included: false, subtract: false, mode: 'zoom' };
+  const curvesAvailable = kinds.includes('structure');
+  const backgroundAvailable = background >= 0;
+
+  // The curves as the switches ask: each structure's curve shown or not, the measured points in the excluded regions
+  // left out for the included range only, and every curve but the residual less the background.
+  const redraw = () => {
+    const bkg = backgroundAvailable ? traces[background] : null;
+    const y = traces.map((trace, i) => {
+      const kind = kinds[i];
+      const values = original[i].slice();
+      if (state.included && kind === 'measured') {
+        trace.x.forEach((x, j) => { if (excluded(x)) values[j] = NaN; });
+      }
+      if (state.subtract && bkg && ['measured', 'calculated', 'background', 'structure'].includes(kind)) {
+        trace.x.forEach((x, j) => {
+          const base = trace.x === bkg.x ? original[background][j] : interpolate(bkg.x, original[background], x);
+          values[j] = values[j] - base;
+        });
+      }
+      return values;
+    });
+    const visible = kinds.map(kind => (kind === 'structure' ? state.curves : true));
+    window.Plotly.restyle(figure, { y, visible });
+    window.Plotly.relayout(figure, { 'yaxis.autorange': true });
+  };
+  const reset = () => {
+    const [low, high] = state.included ? includedRange() : fullRange;
+    window.Plotly.relayout(figure, { 'xaxis.range': [low, high], 'yaxis.autorange': true, 'yaxis3.autorange': true });
+  };
+
+  const toolbar = document.createElement('div');
+  toolbar.className = 'viewer-toolbar';
+  const buttons = [];
+  const add = (icon, title, onClick, pressed) => {
+    const element = button(typeof icon === 'function' ? icon() : icon, typeof title === 'function' ? title() : title, () => { onClick(); refresh(); });
+    buttons.push({ element, icon, title, pressed });
+    toolbar.appendChild(element);
+    return element;
+  };
+  const refresh = () => {
+    for (const { element, icon, title, pressed } of buttons) {
+      setButtonIcon(element, typeof icon === 'function' ? icon() : icon);
+      if (pressed) element.setAttribute('aria-pressed', String(pressed()));
+      element.title = typeof title === 'function' ? title() : title;
+    }
+  };
+  if (pattern.legend !== undefined) {
+    add(() => (state.legend ? 'ed:legend-shown' : 'ed:legend-hidden'), () => (state.legend ? 'Hide legend' : 'Show legend'), () => {
+      state.legend = !state.legend;
+      window.Plotly.relayout(figure, { showlegend: state.legend });
+    }, () => state.legend);
+  }
+  add(() => (state.hover ? 'ed:hover-details-shown' : 'ed:hover-details-hidden'), 'Show coordinates tooltip on hover', () => {
+    state.hover = !state.hover;
+    window.Plotly.relayout(figure, { hovermode: state.hover ? 'closest' : false });
+  }, () => state.hover);
+  if (curvesAvailable) {
+    add(() => (state.curves ? 'ed:structure' : 'ed:structure-curves-hidden'), "Show each structure's curve", () => { state.curves = !state.curves; redraw(); }, () => state.curves);
+  }
+  add(() => (state.included ? 'ed:included-range' : 'ed:full-range'), 'Show only the included range', () => {
+    state.included = !state.included;
+    redraw();
+    reset();
+  }, () => state.included);
+  const subtract = add(() => (state.subtract ? 'ed:background-subtracted' : 'ed:background'),
+    () => (backgroundAvailable ? 'Subtract the background' : 'Subtract the background: this pattern has no background set'),
+    () => { if (backgroundAvailable) { state.subtract = !state.subtract; redraw(); } },
+    () => state.subtract && backgroundAvailable);
+  subtract.disabled = !backgroundAvailable;
+  const gap = document.createElement('span');
+  gap.className = 'gap';
+  toolbar.appendChild(gap);
+  const mode = name => () => { state.mode = name; window.Plotly.relayout(figure, { dragmode: name }); };
+  add('ed:pan-chart', 'Enable pan', mode('pan'), () => state.mode === 'pan');
+  add('ed:expand-or-zoom', 'Enable box zoom', mode('zoom'), () => state.mode === 'zoom');
+  add('ed:home', 'Reset axes', reset);
+  const last = document.createElement('span');
+  last.className = 'gap';
+  toolbar.appendChild(last);
+  add('ed:save-an-image', 'Save image', () => window.Plotly.downloadImage(figure, { format: 'png', filename: 'pattern' }));
+  figure.appendChild(toolbar);
+  refresh();
+  if (curvesAvailable) redraw();
+  return toolbar;
+}
+
+// A single crystal's chart (edi ADR-0049), as the app draws it: each reflection's F²meas with its s.u. bar against its
+// F²calc, the y = x line a perfect model puts them on, one range on both axes; "Not calculated yet" before a
+// calculation.
+function drawSingleCrystal(figure, crystal) {
+  if (!window.Plotly) {
+    notice(figure, 'The chart needs plotly.js, which could not be loaded.');
+    return;
+  }
+  if (crystal.calc.length === 0) {
+    notice(figure, 'Not calculated yet');
+    return;
+  }
+  const font = pageStyle('--head-font');
+  const grid = pageStyle('--chartgrid');
+  const frame = pageStyle('--chartframe');
+  const range = crystal.browser.range;
+  const axis = { automargin: true, showline: true, mirror: true, linecolor: frame, gridcolor: grid, zeroline: false, range };
+  // The reflections the fit uses, and those it leaves out (an exclusion, an absence or the cutoff) dimmed beside
+  // them; a report without the reasons has every reflection used. Each point's hover is the core's, its reason
+  // included.
+  const reason = crystal.reason || [];
+  const subset = (left) => {
+    const pick = (values) => values.filter((_, i) => (reason[i] || '') !== '' === left);
+    return {
+      type: 'scatter',
+      mode: 'markers',
+      name: crystal.name,
+      x: pick(crystal.calc),
+      y: pick(crystal.meas),
+      error_y: { type: 'data', array: pick(crystal.su), visible: true, thickness: 1, width: 0, color: crystal.browser.color },
+      text: pick(crystal.hover),
+      hovertemplate: '%{text}<extra></extra>',
+      marker: { color: crystal.browser.color, size: 5 },
+      opacity: left ? 0.35 : 1,
+    };
+  };
+  const points = subset(false);
+  const leftOut = subset(true);
+  const diagonal = {
+    type: 'scatter',
+    mode: 'lines',
+    x: range,
+    y: range,
+    hoverinfo: 'skip',
+    line: { color: frame, width: 1 },
+  };
+  const layout = {
+    height: figure.clientHeight,
+    // The toolbar stands above the plot, as on the pattern chart, and the statistics' line above that.
+    margin: { l: 16, r: 16, t: crystal.statistics ? 66 : 48, b: 16 },
+    font: { family: font, color: pageStyle('--chart-ink') || undefined },
+    showlegend: false,
+    hovermode: 'closest',
+    annotations: crystal.title || crystal.statistics
+      ? [{ text: [crystal.title, crystal.statistics].filter(Boolean).join('<br>'), xref: 'paper', yref: 'paper', x: 0, y: 1,
+           xanchor: 'left', yanchor: 'bottom', showarrow: false,
+           font: { family: font, color: pageStyle('--chart-ink') || undefined } }]
+      : [],
+    xaxis: { ...axis, title: { text: crystal.x_title } },
+    yaxis: { ...axis, title: { text: crystal.y_title } },
+  };
+  window.Plotly.newPlot(figure, [diagonal, leftOut, points], sizedChart(layout), { responsive: true, displaylogo: false, displayModeBar: false });
+  // Reset keeps one range on both axes.
+  plotToolbar(figure, 'single-crystal', { 'xaxis.range': range, 'yaxis.range': range });
+}
+
+// One of a scan's evolution charts (edi ADR-0036): a parameter at each fitted dataset with its s.u. as an error bar,
+// titled with its name and units; "No fitted results yet" before any dataset is fitted.
+function drawEvolution(figure, series) {
+  const font = pageStyle('--head-font');
+  const grid = pageStyle('--chartgrid');
+  const frame = pageStyle('--chartframe');
+  const axis = { automargin: true, showline: true, mirror: true, linecolor: frame, gridcolor: grid, zeroline: false };
+  if (series.points.length === 0) {
+    notice(figure, 'No fitted results yet');
+    return;
+  }
+  if (!window.Plotly) {
+    notice(figure, 'The chart needs plotly.js, which could not be loaded.');
+    return;
+  }
+  const trace = {
+    // Points with their s.u. bars and no line, as the Evolution tab draws them.
+    type: 'scatter',
+    mode: 'markers',
+    name: series.name,
+    x: series.browser.x,
+    y: series.browser.y,
+    error_y: { type: 'data', array: series.browser.su, visible: true, thickness: 1, color: series.browser.color },
+    text: series.browser.text,
+    hovertemplate: '%{x}: %{text}<extra></extra>',
+    marker: { color: series.browser.color, size: 6 },
+  };
+  const layout = {
+    height: figure.clientHeight,
+    margin: { l: 16, r: 16, t: 48, b: 16 },
+    font: { family: font, color: pageStyle('--chart-ink') || undefined },
+    title: { text: series.browser.title, x: 0.02, xanchor: 'left' },
+    showlegend: false,
+    hovermode: 'closest',
+    xaxis: { ...axis, title: { text: series.x_title } },
+    yaxis: { ...axis },
+  };
+  window.Plotly.newPlot(figure, [trace], sizedChart(layout), { responsive: true, displaylogo: false, displayModeBar: false });
+  plotToolbar(figure, 'evolution');
+}
+
+// --- The structure views (edi ADR-0022) ---
+
+// Save image: the file a browser downloads.
+function saveBlob(blob, name) {
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(blob);
+  link.download = name;
+  link.click();
+  URL.revokeObjectURL(link.href);
+}
+
+// The app's chart buttons for a Plotly chart without switches of its own (the single crystal's, an evolution chart):
+// the hover read-out, pan, box zoom and reset, then Save image in its own group, drawn as the pattern chart's are.
+// `reset` restores the axes, by default to their automatic ranges.
+function plotToolbar(figure, filename, reset = { 'xaxis.autorange': true, 'yaxis.autorange': true }) {
+  const state = { hover: true, mode: 'zoom' };
+  const toolbar = document.createElement('div');
+  toolbar.className = 'viewer-toolbar';
+  const buttons = [];
+  const add = (icon, title, onClick, pressed) => {
+    const element = button(typeof icon === 'function' ? icon() : icon, title, () => { onClick(); refresh(); });
+    buttons.push({ element, icon, pressed });
+    toolbar.appendChild(element);
+  };
+  const refresh = () => {
+    for (const { element, icon, pressed } of buttons) {
+      setButtonIcon(element, typeof icon === 'function' ? icon() : icon);
+      if (pressed) element.setAttribute('aria-pressed', String(pressed()));
+    }
+  };
+  const gap = () => {
+    const element = document.createElement('span');
+    element.className = 'gap';
+    toolbar.appendChild(element);
+  };
+  add(() => (state.hover ? 'ed:hover-details-shown' : 'ed:hover-details-hidden'), 'Show coordinates tooltip on hover', () => {
+    state.hover = !state.hover;
+    window.Plotly.relayout(figure, { hovermode: state.hover ? 'closest' : false });
+  }, () => state.hover);
+  gap();
+  const mode = name => () => { state.mode = name; window.Plotly.relayout(figure, { dragmode: name }); };
+  add('ed:pan-chart', 'Enable pan', mode('pan'), () => state.mode === 'pan');
+  add('ed:expand-or-zoom', 'Enable box zoom', mode('zoom'), () => state.mode === 'zoom');
+  add('ed:home', 'Reset axes', () => window.Plotly.relayout(figure, reset));
+  gap();
+  add('ed:save-an-image', 'Save image', () => window.Plotly.downloadImage(figure, { format: 'png', filename }));
+  figure.appendChild(toolbar);
+  refresh();
+}
+
+// A toolbar button with an icon (or a letter), its tooltip, and whether it is on.
+function button(icon, title, onClick) {
+  const element = document.createElement('button');
+  element.type = 'button';
+  element.className = 'viewer-button';
+  element.title = title;
+  setButtonIcon(element, icon);
+  element.addEventListener('click', onClick);
+  return element;
+}
+
+async function drawStructure(figure, structure) {
+  // three.js as the page provides it: already loaded, else imported through the page's import map.
+  let THREE, OrbitControls;
+  try {
+    THREE = globalThis.THREE ?? (await import('three'));
+    OrbitControls =
+      globalThis.OrbitControls ?? (await import('three/addons/controls/OrbitControls.js')).OrbitControls;
+  } catch {
+    notice(figure, 'The structure view needs three.js, which could not be loaded.');
+    return;
+  }
+  const { scene, view, drawing } = structure;
+  if (structure.browser.empty) {
+    notice(figure, 'No structure to show');
+    return;
+  }
+  const sceneStyle = key => structure.browser.styles[key] ?? {};
+  const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+  renderer.setPixelRatio(window.devicePixelRatio);
+  renderer.setClearColor(sceneStyle('background').light);
+  figure.appendChild(renderer.domElement);
+  const world = new THREE.Scene();
+  const value = key => sceneStyle(key).value;
+  const material = new THREE.MeshPhongMaterial({
+    specular: new THREE.Color().setScalar(value('material.specular')),
+    shininess: value('material.shininess'),
+  });
+  const sphere = new THREE.SphereGeometry(1, 32, 16);
+  const cylinder = new THREE.CylinderGeometry(1, 1, 1, 16);
+
+  // What the toolbar shows, as the app's Structure view (StructureToolbar.qml): the colour scheme, the atoms (all, the
+  // asymmetric unit, for a magnetic structure its magnetic atoms and their asymmetric unit, or none), the labels, the
+  // bonds, the magnetic moments and the axes.
+  const shown = {
+    scheme: structure.browser.schemes[0].token, atoms: 'all', labels: false, bonds: true, moments: true,
+    axes: true,
+  };
+  const currentSubset = () => structure.browser.variants[shown.scheme][shown.atoms];
+
+  // The drawing's instances on unit meshes: a sphere of radius 1, a cylinder of radius 1 and length 1 along +y. The
+  // model's quaternions are w, x, y, z; three.js takes x, y, z, w.
+  const instanced = (geometry, instances) => {
+    const mesh = new THREE.InstancedMesh(geometry, material, Math.max(1, instances.length));
+    mesh.count = instances.length;
+    const matrix = new THREE.Matrix4();
+    const position = new THREE.Vector3();
+    const rotation = new THREE.Quaternion();
+    const scale = new THREE.Vector3();
+    const colour = new THREE.Color();
+    instances.forEach((item, i) => {
+      const [w, x, y, z] = item.rotation;
+      matrix.compose(position.fromArray(item.position), rotation.set(x, y, z, w), scale.fromArray(item.scale));
+      mesh.setMatrixAt(i, matrix);
+      mesh.setColorAt(i, colour.set(item.color));
+    });
+    return mesh;
+  };
+  // The sites several atoms share, as the app draws them: each site's sphere cut into wedges about the home view's
+  // direction, each wedge its part's fraction of the turn in the part's colour, the first starting at the plane through
+  // that direction and the home view's up. A part of fraction 0 has no wedge.
+  const wedgeMaterial = material.clone();
+  wedgeMaterial.vertexColors = true;
+  const sharedSites = mesh => {
+    const geometry = new THREE.BufferGeometry();
+    geometry.setAttribute('position', new THREE.Float32BufferAttribute(mesh.positions, 3));
+    geometry.setAttribute('normal', new THREE.Float32BufferAttribute(mesh.normals, 3));
+    geometry.setAttribute('color', new THREE.Float32BufferAttribute(mesh.colours, 3));
+    geometry.setIndex(mesh.indices);
+    return new THREE.Mesh(geometry, wedgeMaterial);
+  };
+  // The cylinders are the half-bonds, two per bond in the scene's order, then the cell edges.
+  let meshes = new THREE.Group();
+  const place = () => {
+    world.remove(meshes);
+    meshes = new THREE.Group();
+    const subset = currentSubset();
+    meshes.add(instanced(sphere, subset.spheres));
+    meshes.add(sharedSites(subset.shared));
+    const bonds = shown.bonds ? subset.bonds : [];
+    meshes.add(instanced(cylinder, bonds));
+    meshes.add(instanced(cylinder, structure.browser.cell));
+    if (shown.moments) {
+      for (const arrow of subset.moments) meshes.add(arrowMesh(arrow));
+    }
+    triad.visible = shown.axes;
+    world.add(meshes);
+    drawLegend(subset.legend);
+  };
+
+  // An arrow as the core places it: a shaft and a head along its direction from its origin. The axes and the magnetic
+  // moments (edi ADR-0078) are drawn alike.
+  const up = new THREE.Vector3(0, 1, 0);
+  const cone = new THREE.ConeGeometry(1, 1, 24);
+  const arrowMesh = arrow => {
+    const direction = new THREE.Vector3().fromArray(arrow.direction).normalize();
+    const turn = new THREE.Quaternion().setFromUnitVectors(up, direction);
+    const ink = new THREE.MeshPhongMaterial({ color: arrow.color });
+    const origin = new THREE.Vector3().fromArray(arrow.origin);
+    const shaft = new THREE.Mesh(cylinder, ink);
+    shaft.position.copy(origin).addScaledVector(direction, arrow.shaft_length / 2);
+    shaft.quaternion.copy(turn);
+    shaft.scale.set(arrow.shaft_radius, arrow.shaft_length, arrow.shaft_radius);
+    const head = new THREE.Mesh(cone, ink);
+    head.position.copy(origin).addScaledVector(direction, arrow.shaft_length + arrow.head_length / 2);
+    head.quaternion.copy(turn);
+    head.scale.set(arrow.head_radius, arrow.head_length, arrow.head_radius);
+    return new THREE.Group().add(shaft, head);
+  };
+  // The axis arrows, the letter beside each head.
+  const triad = new THREE.Group();
+  const overlay = [];
+  for (const arrow of drawing.triad) {
+    triad.add(arrowMesh(arrow));
+    const letter = document.createElement('div');
+    letter.className = 'axis-letter';
+    letter.style.color = arrow.color;
+    letter.textContent = arrow.letter;
+    figure.appendChild(letter);
+    overlay.push({ element: letter, at: new THREE.Vector3().fromArray(arrow.letter_anchor), show: () => shown.axes });
+  }
+  world.add(triad);
+  // The atom labels, shown when asked for.
+  for (const [labelIndex, label] of structure.labels.entries()) {
+    const element = document.createElement('div');
+    element.className = 'atom-label';
+    element.style.color = sceneStyle('label').light;
+    element.textContent = label.text;
+    figure.appendChild(element);
+    const at = new THREE.Vector3().fromArray(label.anchor);
+    overlay.push({ element, at, show: () => shown.labels && currentSubset().labels[labelIndex] });
+  }
+
+  // The element legend, each element with the atom icon the app's legend shows, in the scheme's colour.
+  const legend = document.createElement('div');
+  legend.className = 'structure-legend';
+  figure.appendChild(legend);
+  const drawLegend = entries => {
+    legend.replaceChildren();
+    for (const entry of entries) {
+      const row = document.createElement('div');
+      const mark = document.createElement('span');
+      mark.className = 'atom-mark';
+      mark.innerHTML = iconMarkup('ed:atom-sites');
+      mark.style.color = entry.color;
+      row.append(mark, entry.element);
+      legend.appendChild(row);
+    }
+    legend.style.display = entries.length ? '' : 'none';
+  };
+
+  // The view: an orthographic camera looking along a view's direction at the frame's target, its half height the
+  // fitted one at the view's magnification. The lights follow the camera.
+  const target = new THREE.Vector3().fromArray(scene.frame.target);
+  const distance = 4 * (drawing.fitted_half_height + scene.frame.half_width + scene.frame.pad);
+  // The projection button swaps it for a perspective camera at the same place, the same height in view at the target.
+  const parallel = new THREE.OrthographicCamera(-1, 1, 1, -1, distance / 100, 3 * distance);
+  const perspective = new THREE.PerspectiveCamera(30, 1, distance / 100, 3 * distance);
+  let camera = parallel;
+  world.add(new THREE.AmbientLight(0xffffff, value('light.ambient')));
+  const lights = [];
+  for (const name of ['key', 'fill']) {
+    const light = new THREE.DirectionalLight(0xffffff, value(`light.${name}`));
+    light.position.set(value(`light.${name}.right`), value(`light.${name}.up`), value(`light.${name}.toward`));
+    lights.push(light, light.target);
+  }
+  camera.add(...lights);
+  world.add(parallel, perspective);
+  const controls = new OrbitControls(camera, renderer.domElement);
+  let halfHeight = 1;
+
+  const render = () => {
+    renderer.render(world, camera);
+    const size = renderer.getSize(new THREE.Vector2());
+    for (const item of overlay) {
+      const at = item.at.clone().project(camera);
+      item.element.style.display = item.show() ? '' : 'none';
+      item.element.style.left = `${((at.x + 1) / 2) * size.x}px`;
+      item.element.style.top = `${((1 - at.y) / 2) * size.y}px`;
+    }
+  };
+  const fit = () => {
+    const width = figure.clientWidth;
+    const height = figure.clientHeight;
+    renderer.setSize(width, height);
+    const aspect = width / height;
+    parallel.left = -halfHeight * aspect;
+    parallel.right = halfHeight * aspect;
+    parallel.top = halfHeight;
+    parallel.bottom = -halfHeight;
+    parallel.updateProjectionMatrix();
+    perspective.aspect = aspect;
+    perspective.fov = (2 * Math.atan(halfHeight / distance) * 180) / Math.PI;
+    perspective.updateProjectionMatrix();
+    render();
+  };
+  const toggleProjection = () => {
+    const next = camera === parallel ? perspective : parallel;
+    next.position.copy(camera.position);
+    next.quaternion.copy(camera.quaternion);
+    next.up.copy(camera.up);
+    next.zoom = camera.zoom;
+    next.add(...lights);
+    camera = next;
+    controls.object = camera;
+    controls.update();
+    fit();
+  };
+  // The home view and the views along a, b and c are the core's (default_view, view_along).
+  const look = chosen => {
+    halfHeight = drawing.fitted_half_height / chosen.magnification;
+    camera.zoom = 1;
+    camera.position.copy(target).addScaledVector(new THREE.Vector3().fromArray(chosen.direction).normalize(), distance);
+    camera.up.fromArray(chosen.up);
+    camera.lookAt(target);
+    controls.target.copy(target);
+    controls.update();
+    fit();
+  };
+
+  // The toolbar, as the app's Structure view (StructureToolbar.qml): the colour scheme and the atoms, then labels,
+  // bonds, magnetic moments and axes; then the projection, the views along a, b and c and home; then Save image.
+  const toolbar = document.createElement('div');
+  toolbar.className = 'viewer-toolbar';
+  const toggles = [];
+  const group = () => {
+    const gap = document.createElement('span');
+    gap.className = 'gap';
+    toolbar.appendChild(gap);
+  };
+  const choose = (title, options, key) => {
+    const select = document.createElement('select');
+    select.title = title(options.find(option => option.token === shown[key]));
+    select.setAttribute('aria-label', title(options[0]).split(':')[0]);
+    for (const option of options) {
+      const item = document.createElement('option');
+      item.value = option.token;
+      item.textContent = option.short ?? option.name;
+      item.title = option.name;
+      select.appendChild(item);
+    }
+    select.value = shown[key];
+    select.addEventListener('change', () => {
+      shown[key] = select.value;
+      select.title = title(options.find(option => option.token === select.value));
+      refresh();
+    });
+    toolbar.appendChild(select);
+  };
+  const toggle = (onIcon, offIcon, title, key) => {
+    const icon = () => (shown[key] ? onIcon : offIcon);
+    const element = button(icon(), title, () => {
+      shown[key] = !shown[key];
+      refresh();
+    });
+    toggles.push({ element, icon, on: () => shown[key] });
+    toolbar.appendChild(element);
+  };
+  const features = structure.browser.controls;
+  choose(option => `Colour scheme: ${option.name}`, structure.browser.schemes, 'scheme');
+  if (features.atoms) {
+    choose(option => `Atoms: ${option.name}`, structure.browser.atoms, 'atoms');
+    if (features.labels) toggle('ed:aliases', 'ed:structure-labels-hidden', 'Labels', 'labels');
+    if (features.bonds) toggle('ed:bonds', 'ed:structure-bonds-hidden', 'Bonds', 'bonds');
+  }
+  if (features.moments) toggle('ed:magnetic-moments', 'ed:magnetic-moments-hidden', 'Magnetic moments', 'moments');
+  toggle('ed:coordinate-axes-shown', 'ed:coordinate-axes-hidden', 'Axes', 'axes');
+  group();
+  const projection = button('ed:cell', 'Parallel (orthographic) view', () => {
+    toggleProjection();
+    const usesPerspective = camera === perspective;
+    setButtonIcon(projection, usesPerspective ? 'ed:perspective-projection' : 'ed:cell');
+    projection.title = usesPerspective ? 'Perspective view' : 'Parallel (orthographic) view';
+  });
+  toolbar.appendChild(projection);
+  ['a', 'b', 'c'].forEach((name, axis) => {
+    const element = button(name, `View along ${name}`, () => look(structure.along[axis]));
+    element.classList.add('axis-button');
+    element.style.color = sceneStyle(`axis.${name}`).light;
+    toolbar.appendChild(element);
+  });
+  toolbar.appendChild(button('ed:home', 'Reset view', () => look(view)));
+  group();
+  toolbar.appendChild(button('ed:save-an-image', 'Save image', () => {
+    render();
+    renderer.domElement.toBlob(blob => saveBlob(blob, `${structure.id}.png`));
+  }));
+  figure.appendChild(toolbar);
+
+  const refresh = () => {
+    for (const item of toggles) {
+      setButtonIcon(item.element, item.icon());
+      item.element.setAttribute('aria-pressed', String(item.on()));
+    }
+    place();
+    render();
+  };
+  controls.addEventListener('change', render);
+  new ResizeObserver(fit).observe(figure);
+  refresh();
+  look(view);
+}
+
+for (const figure of document.querySelectorAll('.pattern-figure')) {
+  const experiment = model.experiments?.[Number(figure.dataset.index)];
+  if (experiment?.single_crystal) {
+    drawSingleCrystal(figure, experiment.single_crystal);
+  } else if (experiment) {
+    drawPattern(figure, experiment.pattern);
+  }
+}
+for (const figure of document.querySelectorAll('.structure-figure')) {
+  const structure = model.structures?.[Number(figure.dataset.index)];
+  if (structure) {
+    drawStructure(figure, structure);
+  }
+}
+const evolution = model.evolution ?? [];
+if (evolution.length > 0) {
+  for (const figure of document.querySelectorAll('.evolution-figure')) {
+    const series = evolution[Number(figure.dataset.index)];
+    if (series) drawEvolution(figure, series);
+  }
+}
+</script>
+</body>
+</html>

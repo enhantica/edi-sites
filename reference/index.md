@@ -6,7 +6,7 @@ Canonical page: https://easydiffraction.org/
 
 <nav class="ed-landing__interfaces" aria-label="Explore EasyDiffraction interfaces" markdown>
 
-[<span class="ed-interface-icons" aria-hidden="true">:fa5-desktop:</span> <span class="ed-icon-text">Application</span>](application/index.md "Web and desktop app documentation"){ .ed-interface-link .ed-icon-label }
+[<span class="ed-interface-icons" aria-hidden="true">:ed-graphics:</span> <span class="ed-icon-text">Application</span>](application/index.md "Web and desktop app documentation"){ .ed-interface-link .ed-icon-label }
 [<span class="ed-interface-icons" aria-hidden="true">:simple-python:</span> <span class="ed-icon-text">Python</span>](python/index.md "Python library documentation"){ .ed-interface-link .ed-icon-label }
 [<span class="ed-interface-icons" aria-hidden="true">:fa5-terminal:</span> <span class="ed-icon-text">Command line</span>](cli/index.md "Command line documentation"){ .ed-interface-link .ed-icon-label }
 
@@ -27,7 +27,7 @@ Canonical page: https://easydiffraction.org/
 
 </div>
 
-<p class="ed-landing__release" markdown="span">EasyDiffraction [26.17](https://easydiffraction.org/changelog/) · released 27 Nov 2026</p>
+<p class="ed-landing__release" markdown="span">EasyDiffraction [26.19](https://easydiffraction.org/changelog/) · released 15 Dec 2026</p>
 
 
 </div>

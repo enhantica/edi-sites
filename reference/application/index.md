@@ -15,7 +15,7 @@ The same application runs in your browser, with nothing to install, or on your d
 
 <!-- interface-preview:application -->
 <figure class="ed-interface-preview" data-interface-hero>
-<a class="gui-image-link" href="../assets/gui/y2o3/13-analysis-basic.webp?v=ed8fa3db8bad" data-gui-dark="b96240b0bec6" data-gui-open aria-haspopup="dialog" aria-label="Enlarge screenshot: EasyDiffraction graphical application"><svg class="gui-capture" viewBox="0 0 1480 800" width="1480" height="800" role="img" aria-label="EasyDiffraction graphical application"><title>EasyDiffraction graphical application</title><defs><clipPath id="interface-13-analysis-basic"><rect y="0" width="1480" height="800" rx="17.76" /></clipPath></defs><image href="../assets/gui/y2o3/13-analysis-basic.webp?v=ed8fa3db8bad" data-gui-dark="b96240b0bec6" width="1480" height="800" clip-path="url(#interface-13-analysis-basic)" /><rect class="gui-image-frame" y="0" width="1480" height="800" rx="17.76" /></svg></a>
+<a class="gui-image-link" href="../assets/gui/y2o3/13-analysis-basic.webp?v=0bbe7af49e09" data-gui-dark="38ee34a3dee9" data-gui-open aria-haspopup="dialog" aria-label="Enlarge screenshot: EasyDiffraction graphical application"><svg class="gui-capture" viewBox="0 0 1480 800" width="1480" height="800" role="img" aria-label="EasyDiffraction graphical application"><title>EasyDiffraction graphical application</title><defs><clipPath id="interface-13-analysis-basic"><rect y="0" width="1480" height="800" rx="17.76" /></clipPath></defs><image href="../assets/gui/y2o3/13-analysis-basic.webp?v=0bbe7af49e09" data-gui-dark="38ee34a3dee9" width="1480" height="800" clip-path="url(#interface-13-analysis-basic)" /><rect class="gui-image-frame" y="0" width="1480" height="800" rx="17.76" /></svg></a>
 </figure>
 <!-- /interface-preview -->
 
@@ -23,8 +23,11 @@ The workflow pages run across the top, the main view with the pattern, tables or
 controls for the current step are in the sidebar, and the status bar is at the bottom.
 [The application layout](https://easydiffraction.org/application/workspace/) explains each part.
 
+To switch icons, open :ed-preferences: **Preferences**, select :ed-appearance: **Appearance**, then choose
+**Solid**, **Light**, or **Technical** under **Icon style**.
+
 ## Next steps
 
-- [Follow an example fit](https://easydiffraction.org/application/tutorials/cases/pd-neut-cwl_y2o3-spodi/) from a new project to a fitted structure.
+- [Follow your first fit](https://easydiffraction.org/application/tutorials/lessons/3.3/): free the parameters in stages, run the fit and read the residual.
 - Read how files are opened and saved in the [web application](https://easydiffraction.org/application/browser/) or the [desktop application](https://easydiffraction.org/application/desktop/).
 - Browse the [application tutorials](https://easydiffraction.org/application/tutorials/).

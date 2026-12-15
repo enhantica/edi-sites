@@ -1,6 +1,6 @@
 Canonical page: https://easydiffraction.org/cli/fit/
 
-# :fa5-calculator: Run a fit
+# :ed-calculate: Run a fit
 
 The command line loads a complete project and runs the analysis its settings declare. Use it for a single pattern, joint experiments, or a scan.
 
@@ -52,7 +52,7 @@ For an archive:
     python -m edi fit project.zip --output fitted-project
     ```
 
-Without an output folder, `fit` leaves the input archive unchanged and warns that the results are not written back. See [files and output](https://easydiffraction.org/cli/files/).
+Without an output folder, `fit` leaves an input `.zip` unchanged and warns that the results are not written back. For a NeXus `.h5` project the standalone `edi fit` does the same, while `python -m edi fit` saves a successful fit back into the `.h5`; give `--output DIR` or `--dry` to keep it as it was. See [files and output](https://easydiffraction.org/cli/files/).
 
 ## Inspect more detail
 

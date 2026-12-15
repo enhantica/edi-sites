@@ -4,10 +4,10 @@ Canonical page: https://easydiffraction.org/cli/tutorials/assistant/
 
 ChatGPT or Claude, in their desktop apps or command-line tools, can write an
 EasyDiffraction project that `edi fit` fits. This page gives a prompt for the La₀.₅Ba₀.₅CoO₃
-example of the [La₀.₅Ba₀.₅CoO₃ on HRPT](https://easydiffraction.org/cli/tutorials/cases/pd-neut-cwl_lbco-hrpt/) tutorial.
+example of lesson [3.3. Your first fit](https://easydiffraction.org/cli/tutorials/lessons/3.3/).
 The prompt links the documentation and the Command line tutorials, so the assistant can read how
 EasyDiffraction is used, and it names the fit stages, so the project is fitted in the same order as
-the tutorial.
+the lesson.
 
 ## Get the two files
 
@@ -51,8 +51,8 @@ value with its standard uncertainty.
 
 The project it returns should fit with `edi fit`, from the
 [standalone executable](https://easydiffraction.org/cli/standalone/) or the [<span class="ed-interface-icons" aria-hidden="true">:simple-python:</span> <span class="ed-icon-text">Python package</span>](https://easydiffraction.org/cli/python/){ .ed-icon-label .ed-interface-link }. Compare its final
-values with the [La₀.₅Ba₀.₅CoO₃ on HRPT](https://easydiffraction.org/cli/tutorials/cases/pd-neut-cwl_lbco-hrpt/) tutorial's: an assistant can pick other
-starting values or miss a step, and the tutorial shows what each stage should give.
+values with lesson [3.3. Your first fit](https://easydiffraction.org/cli/tutorials/lessons/3.3/): an assistant can pick other
+starting values or miss a step, and the lesson shows what each stage should give.
 
 The same prompt, asking for a Jupyter notebook, is on the
 [<span class="ed-interface-icons" aria-hidden="true">:simple-python:</span> <span class="ed-icon-text">Python</span>](https://easydiffraction.org/python/tutorials/assistant/){ .ed-icon-label .ed-interface-link } tutorials. The application has an

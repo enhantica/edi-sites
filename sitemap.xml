@@ -115,7 +115,13 @@
         <loc>https://easydiffraction.org/application/experiment/instrument/</loc>
       </url>
       <url>
+        <loc>https://easydiffraction.org/application/experiment/k-vector-search/</loc>
+      </url>
+      <url>
         <loc>https://easydiffraction.org/application/experiment/linked-structures/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/experiment/magnetic-reflections/</loc>
       </url>
       <url>
         <loc>https://easydiffraction.org/application/experiment/measured-data/</loc>
@@ -187,6 +193,9 @@
         <loc>https://easydiffraction.org/application/structure/cell/</loc>
       </url>
       <url>
+        <loc>https://easydiffraction.org/application/structure/magnetic-analysis/</loc>
+      </url>
+      <url>
         <loc>https://easydiffraction.org/application/structure/magnetic-form-factors/</loc>
       </url>
       <url>
@@ -200,6 +209,9 @@
       </url>
       <url>
         <loc>https://easydiffraction.org/application/structure/magnetic-space-group/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/structure/mode-types/</loc>
       </url>
       <url>
         <loc>https://easydiffraction.org/application/structure/moments-in-the-cell/</loc>
@@ -223,6 +235,9 @@
         <loc>https://easydiffraction.org/application/structure/structures/</loc>
       </url>
       <url>
+        <loc>https://easydiffraction.org/application/structure/symmetry-modes/</loc>
+      </url>
+      <url>
         <loc>https://easydiffraction.org/application/structure/symmetry-operators/</loc>
       </url>
       <url>
@@ -232,76 +247,163 @@
         <loc>https://easydiffraction.org/application/tutorials/assistant/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/pd-neut-cwl_cosio-d20/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/pd-neut-cwl_cosio-d20_2k/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/1.1/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/pd-neut-cwl_cosio-d20_scan-213f/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/1.2/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/pd-neut-cwl_hs-hrpt/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/1.3/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/pd-neut-cwl_lbco-hrpt/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/2.1/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/pd-neut-cwl_lbco_simulation/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/2.2/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/pd-neut-cwl_lmo-echidna/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/2.3/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/pd-neut-cwl_y2o3-spodi/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/2.4/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/pd-neut-cwl_yalo3-al2o3-spodi/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/2.5/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/pd-neut-tof_cecoal-polaris/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/3.1/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/pd-neut-tof_ceo2-pearl/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/3.10/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/pd-neut-tof_ferrite-austenite-beer/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/3.11/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/pd-neut-tof_lbco-si-mcstas/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/3.12/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/pd-neut-tof_ncaf-wish/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/3.13/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/pd-neut-tof_si-sepd/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/3.14/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/pd-neut-xray-cwl_pbso4-d1a-lab/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/3.15/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/pd-xray-cwl_lam7o3-p021/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/3.16/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/pd-xray-cwl_latp-bm01_scan/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/3.17/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/pd-xray-cwl_pbso4-lab/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/3.2/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/sc-neut-cwl_cosio-heidi/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/3.3/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/sc-neut-cwl_pr2nio4-5c2/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/3.4/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/sc-neut-cwl_tb2ti2o7-heidi/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/3.5/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/sc-neut-cwl_tb2ti2o7-heidi_simulation/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/3.6/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/application/tutorials/cases/sc-neut-tof_taurine-senju/</loc>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/3.7/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/3.8/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/3.9/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/4.1/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/4.2/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/4.3/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/5.1/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/5.10/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/5.2/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/5.3/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/5.4/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/5.5/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/5.6/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/5.7/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/5.8/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/5.9/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/6.1/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/6.2/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/6.3/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/6.4/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/6.5/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/6.6/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/6.7/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/6.8/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/7.1/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/7.2/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/7.3/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/tours/interface/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/tours/tour-preferences/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/tutorials/lessons/tours/tour-sidebar/</loc>
       </url>
       <url>
         <loc>https://easydiffraction.org/application/workspace/</loc>
@@ -358,76 +460,148 @@
         <loc>https://easydiffraction.org/cli/tutorials/assistant/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/pd-neut-cwl_cosio-d20/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/pd-neut-cwl_cosio-d20_2k/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/1.1/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/pd-neut-cwl_cosio-d20_scan-213f/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/1.2/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/pd-neut-cwl_hs-hrpt/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/1.3/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/pd-neut-cwl_lbco-hrpt/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/2.1/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/pd-neut-cwl_lbco_simulation/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/2.2/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/pd-neut-cwl_lmo-echidna/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/2.3/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/pd-neut-cwl_y2o3-spodi/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/2.4/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/pd-neut-cwl_yalo3-al2o3-spodi/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/2.5/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/pd-neut-tof_cecoal-polaris/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/3.1/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/pd-neut-tof_ceo2-pearl/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/3.10/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/pd-neut-tof_ferrite-austenite-beer/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/3.11/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/pd-neut-tof_lbco-si-mcstas/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/3.12/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/pd-neut-tof_ncaf-wish/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/3.13/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/pd-neut-tof_si-sepd/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/3.14/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/pd-neut-xray-cwl_pbso4-d1a-lab/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/3.15/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/pd-xray-cwl_lam7o3-p021/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/3.16/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/pd-xray-cwl_latp-bm01_scan/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/3.17/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/pd-xray-cwl_pbso4-lab/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/3.2/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/sc-neut-cwl_cosio-heidi/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/3.3/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/sc-neut-cwl_pr2nio4-5c2/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/3.4/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/sc-neut-cwl_tb2ti2o7-heidi/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/3.5/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/sc-neut-cwl_tb2ti2o7-heidi_simulation/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/3.6/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/cli/tutorials/cases/sc-neut-tof_taurine-senju/</loc>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/3.7/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/3.8/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/3.9/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/4.1/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/4.2/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/4.3/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/5.1/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/5.10/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/5.2/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/5.3/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/5.4/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/5.5/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/5.6/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/5.7/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/5.8/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/5.9/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/6.1/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/6.2/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/6.3/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/6.4/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/6.5/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/6.6/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/6.7/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/6.8/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/cli/tutorials/lessons/7.3/</loc>
       </url>
       <url>
         <loc>https://easydiffraction.org/physics/</loc>
@@ -547,76 +721,142 @@
         <loc>https://easydiffraction.org/python/tutorials/assistant/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/pd-neut-cwl_cosio-d20/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/pd-neut-cwl_cosio-d20_2k/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/1.1/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/pd-neut-cwl_cosio-d20_scan-213f/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/1.2/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/pd-neut-cwl_hs-hrpt/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/1.3/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/pd-neut-cwl_lbco-hrpt/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/2.1/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/pd-neut-cwl_lbco_simulation/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/2.2/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/pd-neut-cwl_lmo-echidna/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/2.3/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/pd-neut-cwl_y2o3-spodi/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/2.4/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/pd-neut-cwl_yalo3-al2o3-spodi/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/2.5/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/pd-neut-tof_cecoal-polaris/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/3.1/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/pd-neut-tof_ceo2-pearl/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/3.10/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/pd-neut-tof_ferrite-austenite-beer/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/3.11/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/pd-neut-tof_lbco-si-mcstas/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/3.13/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/pd-neut-tof_ncaf-wish/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/3.14/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/pd-neut-tof_si-sepd/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/3.15/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/pd-neut-xray-cwl_pbso4-d1a-lab/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/3.16/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/pd-xray-cwl_lam7o3-p021/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/3.17/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/pd-xray-cwl_latp-bm01_scan/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/3.2/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/pd-xray-cwl_pbso4-lab/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/3.3/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/sc-neut-cwl_cosio-heidi/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/3.4/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/sc-neut-cwl_pr2nio4-5c2/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/3.5/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/sc-neut-cwl_tb2ti2o7-heidi/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/3.6/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/sc-neut-cwl_tb2ti2o7-heidi_simulation/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/3.7/</loc>
       </url>
       <url>
-        <loc>https://easydiffraction.org/python/tutorials/cases/sc-neut-tof_taurine-senju/</loc>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/3.8/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/3.9/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/4.1/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/4.2/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/4.3/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/5.1/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/5.10/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/5.2/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/5.3/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/5.4/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/5.5/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/5.6/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/5.7/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/5.8/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/5.9/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/6.1/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/6.2/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/6.3/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/6.4/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/6.5/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/6.6/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/6.7/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/python/tutorials/lessons/7.3/</loc>
       </url>
       <url>
         <loc>https://easydiffraction.org/user-guide/</loc>

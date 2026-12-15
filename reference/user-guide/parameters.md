@@ -6,7 +6,7 @@ Parameters describe both the sample and the experiment. Changing a cell length m
 
 [Look up GUI labels, Edi keys, Python paths and CIF names](https://easydiffraction.org/user-guide/parameters/#parameter-names). The tables below lead to a description of every category and field.
 
-In the app, right-click a value to see its full name with its datablock, such as `d20.peak.broad_gauss_v`; click the name to open its description.
+In the app, right-click a value to see its full name with its datablock, such as `d20.instrument_profile.broad_gauss_v`; click the name to open its description.
 
 ## A value and its context
 
@@ -26,7 +26,7 @@ The [project model](https://easydiffraction.org/user-guide/analysis-workflow/pro
 
 A **free** parameter is allowed to change during [fitting](https://easydiffraction.org/physics/rietveld/#eq-weighted-residual). An active **fixed** parameter contributes to the calculation but keeps the value you supplied. A stored-only field is different: retaining it does not establish a calculation effect. The [parameter index](https://easydiffraction.org/physics/parameters/) identifies the known stored-only fields and model-specific roles.
 
-Review the free set before fitting. Only quantities that can vary independently belong in it. A fit cannot vary a value that describes the setup, such as the crystal radius, one that symmetry or a constraint sets, one the fit's data cannot determine, such as a cell fitted only to single-crystal intensities, or one the calculation has no derivative for yet. A value saved as free that cannot be fitted is loaded as fixed, with a message saying so. Keep the chosen free set with the saved project. Edit the free set in the [<span class="ed-interface-icons" aria-hidden="true">:fa5-desktop:</span> <span class="ed-icon-text">Application</span>](https://easydiffraction.org/application/analysis/parameters/){ .ed-interface-link .ed-icon-label } or [<span class="ed-interface-icons" aria-hidden="true">:simple-python:</span> <span class="ed-icon-text">Python</span>](https://easydiffraction.org/python/structures/){ .ed-interface-link .ed-icon-label }. [<span class="ed-interface-icons" aria-hidden="true">:fa5-terminal:</span> <span class="ed-icon-text">Command line</span>](https://easydiffraction.org/cli/fit/){ .ed-interface-link .ed-icon-label } uses the choices saved in the project.
+Review the free set before fitting. Only quantities that can vary independently belong in it. A fit cannot vary a value that describes the setup, such as the crystal radius, one that symmetry or a constraint sets, one the fit's data cannot determine, such as a cell fitted only to single-crystal intensities, or one the calculation has no derivative for yet. A value saved as free that cannot be fitted is loaded as fixed, with a message saying so. Keep the chosen free set with the saved project. Edit the free set in the [<span class="ed-interface-icons" aria-hidden="true">:ed-graphics:</span> <span class="ed-icon-text">Application</span>](https://easydiffraction.org/application/analysis/parameters/){ .ed-interface-link .ed-icon-label } or [<span class="ed-interface-icons" aria-hidden="true">:simple-python:</span> <span class="ed-icon-text">Python</span>](https://easydiffraction.org/python/structures/){ .ed-interface-link .ed-icon-label }. [<span class="ed-interface-icons" aria-hidden="true">:fa5-terminal:</span> <span class="ed-icon-text">Command line</span>](https://easydiffraction.org/cli/fit/){ .ed-interface-link .ed-icon-label } uses the choices saved in the project.
 
 ## Uncertainties
 
@@ -81,38 +81,38 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
 
     | Parameter or field | GUI name |
     | --- | --- |
-    | [Cell length a](https://easydiffraction.org/physics/parameters/#cell-length-a) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#61874;</span> <span class="ed-reference-icon" aria-hidden="true">&#62789;</span> </span><span class="ed-icon-text">a</span></span> |
-    | [Cell length b](https://easydiffraction.org/physics/parameters/#cell-length-b) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#61874;</span> <span class="ed-reference-icon" aria-hidden="true">&#62789;</span> </span><span class="ed-icon-text">b</span></span> |
-    | [Cell length c](https://easydiffraction.org/physics/parameters/#cell-length-c) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#61874;</span> <span class="ed-reference-icon" aria-hidden="true">&#62789;</span> </span><span class="ed-icon-text">c</span></span> |
-    | [Cell angle α](https://easydiffraction.org/physics/parameters/#cell-angle-alpha) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#61874;</span> <span class="ed-reference-icon" aria-hidden="true">&#62789;</span> </span><span class="ed-icon-text">α</span></span> |
-    | [Cell angle β](https://easydiffraction.org/physics/parameters/#cell-angle-beta) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#61874;</span> <span class="ed-reference-icon" aria-hidden="true">&#62789;</span> </span><span class="ed-icon-text">β</span></span> |
-    | [Cell angle γ](https://easydiffraction.org/physics/parameters/#cell-angle-gamma) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#61874;</span> <span class="ed-reference-icon" aria-hidden="true">&#62789;</span> </span><span class="ed-icon-text">γ</span></span> |
+    | [Cell length a](https://easydiffraction.org/physics/parameters/#cell-length-a) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#61874;</span> <span class="ed-reference-icon" aria-hidden="true">&#57941;</span> </span><span class="ed-icon-text">a</span></span><br><small>Sidebar: Length a</small> |
+    | [Cell length b](https://easydiffraction.org/physics/parameters/#cell-length-b) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#61874;</span> <span class="ed-reference-icon" aria-hidden="true">&#57941;</span> </span><span class="ed-icon-text">b</span></span><br><small>Sidebar: Length b</small> |
+    | [Cell length c](https://easydiffraction.org/physics/parameters/#cell-length-c) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#61874;</span> <span class="ed-reference-icon" aria-hidden="true">&#57941;</span> </span><span class="ed-icon-text">c</span></span><br><small>Sidebar: Length c</small> |
+    | [Cell angle α](https://easydiffraction.org/physics/parameters/#cell-angle-alpha) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#61874;</span> <span class="ed-reference-icon" aria-hidden="true">&#58030;</span> </span><span class="ed-icon-text">α</span></span><br><small>Sidebar: Angle α</small> |
+    | [Cell angle β](https://easydiffraction.org/physics/parameters/#cell-angle-beta) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#61874;</span> <span class="ed-reference-icon" aria-hidden="true">&#58030;</span> </span><span class="ed-icon-text">β</span></span><br><small>Sidebar: Angle β</small> |
+    | [Cell angle γ](https://easydiffraction.org/physics/parameters/#cell-angle-gamma) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#61874;</span> <span class="ed-reference-icon" aria-hidden="true">&#58030;</span> </span><span class="ed-icon-text">γ</span></span><br><small>Sidebar: Angle γ</small> |
 
     <span class="ed-reference-anchor" id="names-atom-site">**[<span class="ed-reference-icon" data-reference-category="atom-site" aria-hidden="true">&#62930;</span> Atom site](https://easydiffraction.org/physics/parameters/#atom-site)**</span>
 
     | Parameter or field | GUI name |
     | --- | --- |
-    | [Atom-site identifier](https://easydiffraction.org/physics/parameters/#atom-site-id) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#62930;</span> </span><span class="ed-icon-text">id</span></span> |
-    | [Chemical element](https://easydiffraction.org/physics/parameters/#atom-site-type-symbol) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#62930;</span> </span><span class="ed-icon-text">type</span></span> |
-    | [Wyckoff position](https://easydiffraction.org/physics/parameters/#atom-site-wyckoff-letter) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#62930;</span> </span><span class="ed-icon-text">WP</span></span> |
-    | [Displacement parameter type](https://easydiffraction.org/physics/parameters/#atom-site-adp-type) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#62930;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> </span><span class="ed-icon-text">ADP type</span></span> |
-    | [Fractional x-coordinate](https://easydiffraction.org/physics/parameters/#atom-site-fract-x) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#62930;</span> <span class="ed-reference-icon" aria-hidden="true">&#62405;</span> </span><span class="ed-icon-text">x</span></span> |
-    | [Fractional y-coordinate](https://easydiffraction.org/physics/parameters/#atom-site-fract-y) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#62930;</span> <span class="ed-reference-icon" aria-hidden="true">&#62405;</span> </span><span class="ed-icon-text">y</span></span> |
-    | [Fractional z-coordinate](https://easydiffraction.org/physics/parameters/#atom-site-fract-z) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#62930;</span> <span class="ed-reference-icon" aria-hidden="true">&#62405;</span> </span><span class="ed-icon-text">z</span></span> |
-    | [Occupancy](https://easydiffraction.org/physics/parameters/#atom-site-occupancy) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#62930;</span> <span class="ed-reference-icon" aria-hidden="true">&#62837;</span> </span><span class="ed-icon-text">occ</span></span> |
-    | [Isotropic or equivalent displacement](https://easydiffraction.org/physics/parameters/#atom-site-adp-iso) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#62930;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> </span><span class="ed-icon-text">iso/eq</span></span> |
+    | [Atom-site identifier](https://easydiffraction.org/physics/parameters/#atom-site-id) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#62930;</span> </span><span class="ed-icon-text">id</span></span> |
+    | [Chemical element](https://easydiffraction.org/physics/parameters/#atom-site-type-symbol) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#62930;</span> </span><span class="ed-icon-text">type</span></span> |
+    | [Wyckoff position](https://easydiffraction.org/physics/parameters/#atom-site-wyckoff-letter) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#62930;</span> </span><span class="ed-icon-text">WP</span></span> |
+    | [Displacement parameter type](https://easydiffraction.org/physics/parameters/#atom-site-adp-type) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#62930;</span> <span class="ed-reference-icon" aria-hidden="true">&#57940;</span> </span><span class="ed-icon-text">ADP type</span></span> |
+    | [Fractional x-coordinate](https://easydiffraction.org/physics/parameters/#atom-site-fract-x) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#62930;</span> <span class="ed-reference-icon" aria-hidden="true">&#58031;</span> </span><span class="ed-icon-text">x</span></span><br><small>Sidebar: Fractional x</small> |
+    | [Fractional y-coordinate](https://easydiffraction.org/physics/parameters/#atom-site-fract-y) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#62930;</span> <span class="ed-reference-icon" aria-hidden="true">&#58031;</span> </span><span class="ed-icon-text">y</span></span><br><small>Sidebar: Fractional y</small> |
+    | [Fractional z-coordinate](https://easydiffraction.org/physics/parameters/#atom-site-fract-z) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#62930;</span> <span class="ed-reference-icon" aria-hidden="true">&#58031;</span> </span><span class="ed-icon-text">z</span></span><br><small>Sidebar: Fractional z</small> |
+    | [Occupancy](https://easydiffraction.org/physics/parameters/#atom-site-occupancy) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#62930;</span> <span class="ed-reference-icon" aria-hidden="true">&#58032;</span> </span><span class="ed-icon-text">Occ</span></span><br><small>Sidebar: Occupancy</small> |
+    | [Isotropic or equivalent displacement](https://easydiffraction.org/physics/parameters/#atom-site-adp-iso) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#62930;</span> <span class="ed-reference-icon" aria-hidden="true">&#57940;</span> </span><span class="ed-icon-text">iso/eq</span></span> |
 
     <span class="ed-reference-anchor" id="names-atom-site-aniso">**[<span class="ed-reference-icon" data-reference-category="atom-site-aniso" aria-hidden="true">&#61618;</span> Atomic displacement](https://easydiffraction.org/physics/parameters/#atom-site-aniso)**</span>
 
     | Parameter or field | GUI name |
     | --- | --- |
-    | [Anisotropic atom-site identifier](https://easydiffraction.org/physics/parameters/#atom-site-aniso-id) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> </span><span class="ed-icon-text">id</span></span> |
-    | [Displacement tensor component 11](https://easydiffraction.org/physics/parameters/#atom-site-aniso-adp-11) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> </span><span class="ed-icon-text">11</span></span> |
-    | [Displacement tensor component 22](https://easydiffraction.org/physics/parameters/#atom-site-aniso-adp-22) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> </span><span class="ed-icon-text">22</span></span> |
-    | [Displacement tensor component 33](https://easydiffraction.org/physics/parameters/#atom-site-aniso-adp-33) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> </span><span class="ed-icon-text">33</span></span> |
-    | [Displacement tensor component 12](https://easydiffraction.org/physics/parameters/#atom-site-aniso-adp-12) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> </span><span class="ed-icon-text">12</span></span> |
-    | [Displacement tensor component 13](https://easydiffraction.org/physics/parameters/#atom-site-aniso-adp-13) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> </span><span class="ed-icon-text">13</span></span> |
-    | [Displacement tensor component 23](https://easydiffraction.org/physics/parameters/#atom-site-aniso-adp-23) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> </span><span class="ed-icon-text">23</span></span> |
+    | [Anisotropic atom-site identifier](https://easydiffraction.org/physics/parameters/#atom-site-aniso-id) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> </span><span class="ed-icon-text">id</span></span> |
+    | [Displacement tensor component 11](https://easydiffraction.org/physics/parameters/#atom-site-aniso-adp-11) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> <span class="ed-reference-icon" aria-hidden="true">&#57940;</span> </span><span class="ed-icon-text">11</span></span> |
+    | [Displacement tensor component 22](https://easydiffraction.org/physics/parameters/#atom-site-aniso-adp-22) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> <span class="ed-reference-icon" aria-hidden="true">&#57940;</span> </span><span class="ed-icon-text">22</span></span> |
+    | [Displacement tensor component 33](https://easydiffraction.org/physics/parameters/#atom-site-aniso-adp-33) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> <span class="ed-reference-icon" aria-hidden="true">&#57940;</span> </span><span class="ed-icon-text">33</span></span> |
+    | [Displacement tensor component 12](https://easydiffraction.org/physics/parameters/#atom-site-aniso-adp-12) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> <span class="ed-reference-icon" aria-hidden="true">&#57940;</span> </span><span class="ed-icon-text">12</span></span> |
+    | [Displacement tensor component 13](https://easydiffraction.org/physics/parameters/#atom-site-aniso-adp-13) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> <span class="ed-reference-icon" aria-hidden="true">&#57940;</span> </span><span class="ed-icon-text">13</span></span> |
+    | [Displacement tensor component 23](https://easydiffraction.org/physics/parameters/#atom-site-aniso-adp-23) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#57867;</span> <span class="ed-reference-icon" aria-hidden="true">&#61618;</span> <span class="ed-reference-icon" aria-hidden="true">&#57940;</span> </span><span class="ed-icon-text">23</span></span> |
 
     <span class="ed-reference-anchor" id="names-scattering-length">**[<span class="ed-reference-icon" data-reference-category="scattering-length" aria-hidden="true">&#62789;</span> Scattering length](https://easydiffraction.org/physics/parameters/#scattering-length)**</span>
 
@@ -591,13 +591,27 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
     | [Step](https://easydiffraction.org/physics/parameters/#data-range-time-of-flight-step) | step |
     | [Time of flight](https://easydiffraction.org/physics/parameters/#data-range-time-of-flight) | TOF |
 
+    <span class="ed-reference-anchor" id="names-instrument-profile-table">**[<span class="ed-reference-icon" data-reference-category="instrument-profile-table" aria-hidden="true">&#61646;</span> Instrument profile table](https://easydiffraction.org/physics/parameters/#instrument-profile-table)**</span>
+
+    | Parameter or field | GUI name |
+    | --- | --- |
+    | [Id](https://easydiffraction.org/physics/parameters/#instrument-profile-table-id) | id |
+    | [Scattering angle](https://easydiffraction.org/physics/parameters/#instrument-profile-table-two-theta) | 2θ |
+    | [Interplanar spacing](https://easydiffraction.org/physics/parameters/#instrument-profile-table-d-spacing) | d |
+    | [H_G](https://easydiffraction.org/physics/parameters/#instrument-profile-table-broad-gauss-fwhm) | H_G |
+    | [Σ²](https://easydiffraction.org/physics/parameters/#instrument-profile-table-broad-gauss-variance) | σ² |
+    | [H_L](https://easydiffraction.org/physics/parameters/#instrument-profile-table-broad-lorentz-fwhm) | H_L |
+    | [Α](https://easydiffraction.org/physics/parameters/#instrument-profile-table-rise-alpha) | α |
+    | [Β](https://easydiffraction.org/physics/parameters/#instrument-profile-table-decay-beta) | β |
+    | [Shift](https://easydiffraction.org/physics/parameters/#instrument-profile-table-centre-shift) | shift |
+
     <span class="ed-reference-anchor" id="names-background">**[<span class="ed-reference-icon" data-reference-category="background" aria-hidden="true">&#63550;</span> Background](https://easydiffraction.org/physics/parameters/#background)**</span>
 
     | Parameter or field | GUI name |
     | --- | --- |
-    | [Background anchor intensity](https://easydiffraction.org/physics/parameters/#background-intensity) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63550;</span> <span class="ed-reference-icon" aria-hidden="true">&#63228;</span> </span><span class="ed-icon-text">intensity</span></span> |
+    | [Background anchor intensity](https://easydiffraction.org/physics/parameters/#background-intensity) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63550;</span> <span class="ed-reference-icon" aria-hidden="true">&#63228;</span> </span><span class="ed-icon-text">Intensity</span></span> |
     | [Background anchor position](https://easydiffraction.org/physics/parameters/#background-position) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63550;</span> </span><span class="ed-icon-text">position</span></span> |
-    | [Background coefficient](https://easydiffraction.org/physics/parameters/#background-coef) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63550;</span> </span><span class="ed-icon-text">coefficient</span></span> |
+    | [Background coefficient](https://easydiffraction.org/physics/parameters/#background-coef) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63550;</span> </span><span class="ed-icon-text">Coefficient</span></span> |
     | [Background term order](https://easydiffraction.org/physics/parameters/#background-order) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63550;</span> </span><span class="ed-icon-text">order</span></span> |
     | [Polynomial background origin](https://easydiffraction.org/physics/parameters/#background-origin) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63550;</span> </span><span class="ed-icon-text">origin</span></span> |
     | [Chebyshev domain minimum](https://easydiffraction.org/physics/parameters/#background-x-min) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63550;</span> </span><span class="ed-icon-text">x min</span></span> |
@@ -625,56 +639,119 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
 
     | Parameter or field | GUI name |
     | --- | --- |
-    | [TOF offset](https://easydiffraction.org/physics/parameters/#instrument-calib-d-to-tof-offset) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62263;</span> </span><span class="ed-icon-text">TOF offset</span></span> |
-    | [TOF linear](https://easydiffraction.org/physics/parameters/#instrument-calib-d-to-tof-linear) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63417;</span> </span><span class="ed-icon-text">TOF linear</span></span> |
-    | [TOF quadratic](https://easydiffraction.org/physics/parameters/#instrument-calib-d-to-tof-quadratic) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63417;</span> </span><span class="ed-icon-text">TOF quadratic</span></span> |
-    | [TOF reciprocal](https://easydiffraction.org/physics/parameters/#instrument-calib-d-to-tof-reciprocal) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63417;</span> </span><span class="ed-icon-text">TOF reciprocal</span></span> |
-    | [Zero-point angular offset](https://easydiffraction.org/physics/parameters/#instrument-calib-twotheta-offset) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62263;</span> </span><span class="ed-icon-text">2θ offset</span></span> |
-    | [Wavelength](https://easydiffraction.org/physics/parameters/#instrument-setup-wavelength) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63417;</span> </span><span class="ed-icon-text">Wavelength</span></span> |
-    | [Sample displacement](https://easydiffraction.org/physics/parameters/#instrument-calib-sample-displacement) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62263;</span> </span><span class="ed-icon-text">Sample displacement</span></span> |
-    | [Sample transparency](https://easydiffraction.org/physics/parameters/#instrument-calib-sample-transparency) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62263;</span> </span><span class="ed-icon-text">Sample transparency</span></span> |
-    | [Polarization coefficient](https://easydiffraction.org/physics/parameters/#instrument-setup-polarization-coefficient) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> </span><span class="ed-icon-text">Polarization coefficient</span></span> |
-    | [Monochromator 2θ](https://easydiffraction.org/physics/parameters/#instrument-setup-monochromator-twotheta) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> </span><span class="ed-icon-text">Monochromator 2θ</span></span> |
-    | [Secondary wavelength](https://easydiffraction.org/physics/parameters/#instrument-setup-wavelength-2) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63417;</span> </span><span class="ed-icon-text">Wavelength 2</span></span> |
-    | [Secondary-to-primary intensity ratio](https://easydiffraction.org/physics/parameters/#instrument-setup-wavelength-2-to-1-ratio) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63417;</span> </span><span class="ed-icon-text">Intensity ratio 2/1</span></span> |
+    | [TOF offset](https://easydiffraction.org/physics/parameters/#instrument-calib-d-to-tof-offset) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#57882;</span> </span><span class="ed-icon-text">TOF offset</span></span> |
+    | [TOF linear](https://easydiffraction.org/physics/parameters/#instrument-calib-d-to-tof-linear) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#58037;</span> </span><span class="ed-icon-text">TOF d</span></span><br><small>Sidebar: TOF d term</small> |
+    | [TOF quadratic](https://easydiffraction.org/physics/parameters/#instrument-calib-d-to-tof-quadratic) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#58037;</span> </span><span class="ed-icon-text">TOF d²</span></span><br><small>Sidebar: TOF d² term</small> |
+    | [TOF reciprocal](https://easydiffraction.org/physics/parameters/#instrument-calib-d-to-tof-reciprocal) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#58037;</span> </span><span class="ed-icon-text">TOF d⁻¹</span></span><br><small>Sidebar: TOF d⁻¹ term</small> |
+    | [Zero-point angular offset](https://easydiffraction.org/physics/parameters/#instrument-calib-twotheta-offset) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#57882;</span> </span><span class="ed-icon-text">2θ offset</span></span> |
+    | [Wavelength](https://easydiffraction.org/physics/parameters/#instrument-setup-wavelength) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#58033;</span> </span><span class="ed-icon-text">λ</span></span><br><small>Sidebar: Wavelength</small> |
+    | [Sample displacement](https://easydiffraction.org/physics/parameters/#instrument-calib-sample-displacement) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#57882;</span> </span><span class="ed-icon-text">Displacement</span></span> |
+    | [Sample transparency](https://easydiffraction.org/physics/parameters/#instrument-calib-sample-transparency) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#57882;</span> </span><span class="ed-icon-text">Transparency</span></span> |
+    | [Polarization coefficient](https://easydiffraction.org/physics/parameters/#instrument-setup-polarization-coefficient) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#58034;</span> </span><span class="ed-icon-text">K</span></span><br><small>Sidebar: Polarization</small> |
+    | [Monochromator 2θ](https://easydiffraction.org/physics/parameters/#instrument-setup-monochromator-twotheta) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#58030;</span> </span><span class="ed-icon-text">2θₘ</span></span><br><small>Sidebar: Monochr. 2θ</small> |
+    | [Secondary wavelength](https://easydiffraction.org/physics/parameters/#instrument-setup-wavelength-2) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#58033;</span> </span><span class="ed-icon-text">λ₂</span></span> |
+    | [Secondary-to-primary intensity ratio](https://easydiffraction.org/physics/parameters/#instrument-setup-wavelength-2-to-1-ratio) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#58035;</span> </span><span class="ed-icon-text">I₂/I₁</span></span><br><small>Sidebar: Ratio I₂/I₁</small> |
     | [Instrument](https://easydiffraction.org/physics/parameters/#instrument-name) | instrument |
     | [Facility](https://easydiffraction.org/physics/parameters/#instrument-facility) | facility |
     | [2θ bank](https://easydiffraction.org/physics/parameters/#instrument-setup-twotheta-bank) | 2θ bank |
 
-    <span class="ed-reference-anchor" id="names-peak">**[<span class="ed-reference-icon" data-reference-category="peak" aria-hidden="true">&#63007;</span> Peak profile](https://easydiffraction.org/physics/parameters/#peak)**</span>
+    <span class="ed-reference-anchor" id="names-peak-profile">**[<span class="ed-reference-icon" data-reference-category="peak-profile" aria-hidden="true">&#63007;</span> Peak profile](https://easydiffraction.org/physics/parameters/#peak-profile)**</span>
 
     | Parameter or field | GUI name |
     | --- | --- |
-    | [Exponential rise coefficient α₀](https://easydiffraction.org/physics/parameters/#peak-rise-alpha-0) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">α₀</span></span> |
-    | [Exponential rise coefficient α₁](https://easydiffraction.org/physics/parameters/#peak-rise-alpha-1) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">α₁</span></span> |
-    | [Exponential decay coefficient β₀](https://easydiffraction.org/physics/parameters/#peak-decay-beta-0) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">β₀</span></span> |
-    | [Exponential decay coefficient β₁](https://easydiffraction.org/physics/parameters/#peak-decay-beta-1) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">β₁</span></span> |
-    | [Gaussian broadening σ₀²](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-sigma-0) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">σ₀²</span></span> |
-    | [Gaussian broadening σ₁²](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-sigma-1) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">σ₁²</span></span> |
-    | [Gaussian broadening σ₂²](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-sigma-2) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">σ₂²</span></span> |
-    | [Gaussian broadening size G](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-size) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">size G</span></span> |
-    | [Gaussian broadening strain G](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-strain) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">strain G</span></span> |
-    | [Lorentzian broadening γ₀](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-gamma-0) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">γ₀</span></span> |
-    | [Lorentzian broadening γ₁](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-gamma-1) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">γ₁</span></span> |
-    | [Lorentzian broadening γ₂](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-gamma-2) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">γ₂</span></span> |
-    | [Lorentzian broadening size L](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-size) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">size L</span></span> |
-    | [Lorentzian broadening strain L](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-strain) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">strain L</span></span> |
-    | [Gaussian broadening U](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-u) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">U</span></span> |
-    | [Gaussian broadening V](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-v) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">V</span></span> |
-    | [Gaussian broadening W](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-w) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">W</span></span> |
-    | [Lorentzian broadening X](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-x) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">X</span></span> |
-    | [Lorentzian broadening Y](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-y) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">Y</span></span> |
-    | [Pseudo-Voigt mixing intercept](https://easydiffraction.org/physics/parameters/#peak-mixing-eta-0) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">Eta0</span></span> |
-    | [Pseudo-Voigt mixing slope](https://easydiffraction.org/physics/parameters/#peak-mixing-eta-1) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">Eta1</span></span> |
-    | [FCJ asymmetry S/L](https://easydiffraction.org/physics/parameters/#peak-asym-fcj-1) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#62741;</span> </span><span class="ed-icon-text">S/L</span></span> |
-    | [FCJ asymmetry D/L](https://easydiffraction.org/physics/parameters/#peak-asym-fcj-2) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#62741;</span> </span><span class="ed-icon-text">D/L</span></span> |
-    | [Bérar-Baldinozzi asymmetry A₀](https://easydiffraction.org/physics/parameters/#peak-asym-beba-a0) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#62741;</span> </span><span class="ed-icon-text">A₀</span></span> |
-    | [Bérar-Baldinozzi asymmetry B₀](https://easydiffraction.org/physics/parameters/#peak-asym-beba-b0) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#62741;</span> </span><span class="ed-icon-text">B₀</span></span> |
-    | [Bérar-Baldinozzi asymmetry A₁](https://easydiffraction.org/physics/parameters/#peak-asym-beba-a1) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#62741;</span> </span><span class="ed-icon-text">A₁</span></span> |
-    | [Bérar-Baldinozzi asymmetry B₁](https://easydiffraction.org/physics/parameters/#peak-asym-beba-b1) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#62741;</span> </span><span class="ed-icon-text">B₁</span></span> |
-    | [Bérar-Baldinozzi asymmetry AsyLim](https://easydiffraction.org/physics/parameters/#peak-asym-beba-limit) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#62741;</span> </span><span class="ed-icon-text">AsyLim</span></span> |
-    | [Profile](https://easydiffraction.org/physics/parameters/#peak-type) | profile |
-    | [Peak calculation cutoff](https://easydiffraction.org/physics/parameters/#peak-cutoff-fwhm) | cutoff (FWHM) |
+    | [Pseudo-Voigt mixing intercept](https://easydiffraction.org/physics/parameters/#peak-profile-mixing-eta-0) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58039;</span> </span><span class="ed-icon-text">η₀</span></span><br><small>Sidebar: Mixing η₀</small> |
+    | [Pseudo-Voigt mixing slope](https://easydiffraction.org/physics/parameters/#peak-profile-mixing-eta-1) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58039;</span> </span><span class="ed-icon-text">η₁</span></span><br><small>Sidebar: Mixing η₁</small> |
+    | [Function](https://easydiffraction.org/physics/parameters/#peak-profile-function) | function |
+    | [Peak calculation cutoff](https://easydiffraction.org/physics/parameters/#peak-profile-cutoff-widths) | cutoff widths |
+
+    <span class="ed-reference-anchor" id="names-instrument-profile">**[<span class="ed-reference-icon" data-reference-category="instrument-profile" aria-hidden="true">&#63007;</span> Instrument profile](https://easydiffraction.org/physics/parameters/#instrument-profile)**</span>
+
+    | Parameter or field | GUI name |
+    | --- | --- |
+    | [Exponential rise coefficient α₀](https://easydiffraction.org/physics/parameters/#instrument-profile-rise-alpha-0) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58042;</span> </span><span class="ed-icon-text">α₀</span></span><br><small>Sidebar: Rise α₀</small> |
+    | [Exponential rise coefficient α₁](https://easydiffraction.org/physics/parameters/#instrument-profile-rise-alpha-1) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58042;</span> </span><span class="ed-icon-text">α₁</span></span><br><small>Sidebar: Rise α₁</small> |
+    | [Exponential decay coefficient β₀](https://easydiffraction.org/physics/parameters/#instrument-profile-decay-beta-0) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58043;</span> </span><span class="ed-icon-text">β₀</span></span><br><small>Sidebar: Decay β₀</small> |
+    | [Exponential decay coefficient β₁](https://easydiffraction.org/physics/parameters/#instrument-profile-decay-beta-1) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58043;</span> </span><span class="ed-icon-text">β₁</span></span><br><small>Sidebar: Decay β₁</small> |
+    | [Gaussian broadening σ₀²](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-sigma-0) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58076;</span> </span><span class="ed-icon-text">σ₀²</span></span><br><small>Sidebar: Gauss σ₀²</small> |
+    | [Gaussian broadening σ₁²](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-sigma-1) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58076;</span> </span><span class="ed-icon-text">σ₁²</span></span><br><small>Sidebar: Gauss σ₁²</small> |
+    | [Gaussian broadening σ₂²](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-sigma-2) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58076;</span> </span><span class="ed-icon-text">σ₂²</span></span><br><small>Sidebar: Gauss σ₂²</small> |
+    | [Lorentzian broadening γ₀](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-gamma-0) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58076;</span> </span><span class="ed-icon-text">γ₀</span></span><br><small>Sidebar: Lorentz γ₀</small> |
+    | [Lorentzian broadening γ₁](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-gamma-1) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58076;</span> </span><span class="ed-icon-text">γ₁</span></span><br><small>Sidebar: Lorentz γ₁</small> |
+    | [Lorentzian broadening γ₂](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-gamma-2) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58076;</span> </span><span class="ed-icon-text">γ₂</span></span><br><small>Sidebar: Lorentz γ₂</small> |
+    | [Gaussian broadening U](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-u) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58076;</span> </span><span class="ed-icon-text">U</span></span><br><small>Sidebar: Gauss U</small> |
+    | [Gaussian broadening V](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-v) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58076;</span> </span><span class="ed-icon-text">V</span></span><br><small>Sidebar: Gauss V</small> |
+    | [Gaussian broadening W](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-w) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58076;</span> </span><span class="ed-icon-text">W</span></span><br><small>Sidebar: Gauss W</small> |
+    | [Lorentzian broadening X](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-x) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58076;</span> </span><span class="ed-icon-text">X</span></span><br><small>Sidebar: Lorentz X</small> |
+    | [Lorentzian broadening Y](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-y) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58076;</span> </span><span class="ed-icon-text">Y</span></span><br><small>Sidebar: Lorentz Y</small> |
+    | [Lorentzian broadening Z](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-z) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58076;</span> </span><span class="ed-icon-text">Z</span></span><br><small>Sidebar: Lorentz Z</small> |
+    | [FCJ asymmetry S/L](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-fcj-sl) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58040;</span> </span><span class="ed-icon-text">S/L</span></span><br><small>Sidebar: Asym S/L</small> |
+    | [FCJ asymmetry D/L](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-fcj-dl) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58040;</span> </span><span class="ed-icon-text">D/L</span></span><br><small>Sidebar: Asym D/L</small> |
+    | [Bérar-Baldinozzi asymmetry A₀](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-bb-a0) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58040;</span> </span><span class="ed-icon-text">A₀</span></span><br><small>Sidebar: Asym A₀</small> |
+    | [Bérar-Baldinozzi asymmetry B₀](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-bb-b0) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58040;</span> </span><span class="ed-icon-text">B₀</span></span><br><small>Sidebar: Asym B₀</small> |
+    | [Bérar-Baldinozzi asymmetry A₁](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-bb-a1) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58040;</span> </span><span class="ed-icon-text">A₁</span></span><br><small>Sidebar: Asym A₁</small> |
+    | [Bérar-Baldinozzi asymmetry B₁](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-bb-b1) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58040;</span> </span><span class="ed-icon-text">B₁</span></span><br><small>Sidebar: Asym B₁</small> |
+    | [Bérar-Baldinozzi asymmetry AsyLim](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-bb-limit) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58041;</span> </span><span class="ed-icon-text">AsyLim</span></span> |
+    | [Gaussian broadening Gaussian width law](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-law) | Gaussian width law |
+    | [Lorentzian broadening Lorentzian width law](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-law) | Lorentzian width law |
+    | [Resolution](https://easydiffraction.org/physics/parameters/#instrument-profile-kind) | resolution |
+
+    <span class="ed-reference-anchor" id="names-microstructure">**[<span class="ed-reference-icon" data-reference-category="microstructure" aria-hidden="true">&#63007;</span> Microstructure](https://easydiffraction.org/physics/parameters/#microstructure)**</span>
+
+    | Parameter or field | GUI name |
+    | --- | --- |
+    | [Ξ size](https://easydiffraction.org/physics/parameters/#microstructure-size-mixing) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">Size ξ</span></span> |
+    | [Ξ strain](https://easydiffraction.org/physics/parameters/#microstructure-strain-mixing) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">Strain ξ</span></span> |
+    | [Size G](https://easydiffraction.org/physics/parameters/#microstructure-size-gauss) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58044;</span> </span><span class="ed-icon-text">Size G</span></span> |
+    | [Strain G](https://easydiffraction.org/physics/parameters/#microstructure-strain-gauss) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58045;</span> </span><span class="ed-icon-text">Strain G</span></span> |
+    | [Size L](https://easydiffraction.org/physics/parameters/#microstructure-size-lorentz) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58044;</span> </span><span class="ed-icon-text">Size L</span></span> |
+    | [Strain L](https://easydiffraction.org/physics/parameters/#microstructure-strain-lorentz) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58045;</span> </span><span class="ed-icon-text">Strain L</span></span> |
+    | [Structure](https://easydiffraction.org/physics/parameters/#microstructure-structure-id) | structure |
+    | [Size model](https://easydiffraction.org/physics/parameters/#microstructure-size-model) | size model |
+    | [Ellipsoid form](https://easydiffraction.org/physics/parameters/#microstructure-size-ellipsoid-form) | ellipsoid form |
+    | [Axial form](https://easydiffraction.org/physics/parameters/#microstructure-size-axial-form) | axial form |
+    | [Strain model](https://easydiffraction.org/physics/parameters/#microstructure-strain-model) | strain model |
+    | [H](https://easydiffraction.org/physics/parameters/#microstructure-size-index-h) | h |
+    | [K](https://easydiffraction.org/physics/parameters/#microstructure-size-index-k) | k |
+    | [L](https://easydiffraction.org/physics/parameters/#microstructure-size-index-l) | l |
+
+    <span class="ed-reference-anchor" id="names-microstructure-size-coefficient">**[<span class="ed-reference-icon" data-reference-category="microstructure-size-coefficient" aria-hidden="true">&#63007;</span> Size coefficient](https://easydiffraction.org/physics/parameters/#microstructure-size-coefficient)**</span>
+
+    | Parameter or field | GUI name |
+    | --- | --- |
+    | [Value](https://easydiffraction.org/physics/parameters/#microstructure-size-coefficient-value) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">Size value</span></span> |
+    | [Structure](https://easydiffraction.org/physics/parameters/#microstructure-size-coefficient-structure-id) | structure |
+    | [Basis label](https://easydiffraction.org/physics/parameters/#microstructure-size-coefficient-basis-label) | basis label |
+
+    <span class="ed-reference-anchor" id="names-microstructure-strain-coefficient">**[<span class="ed-reference-icon" data-reference-category="microstructure-strain-coefficient" aria-hidden="true">&#63007;</span> Strain coefficient](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient)**</span>
+
+    | Parameter or field | GUI name |
+    | --- | --- |
+    | [Value](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient-value) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">Strain value</span></span> |
+    | [Structure](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient-structure-id) | structure |
+    | [Basis label](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient-basis-label) | basis label |
+
+    <span class="ed-reference-anchor" id="names-microstructure-shape">**[<span class="ed-reference-icon" data-reference-category="microstructure-shape" aria-hidden="true">&#63007;</span> Crystallite shape](https://easydiffraction.org/physics/parameters/#microstructure-shape)**</span>
+
+    | Parameter or field | GUI name |
+    | --- | --- |
+    | [L₁](https://easydiffraction.org/physics/parameters/#microstructure-shape-length-1) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#57941;</span> </span><span class="ed-icon-text">L₁</span></span><br><small>Sidebar: Length L₁</small> |
+    | [L₂](https://easydiffraction.org/physics/parameters/#microstructure-shape-length-2) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#57941;</span> </span><span class="ed-icon-text">L₂</span></span><br><small>Sidebar: Length L₂</small> |
+    | [L₃](https://easydiffraction.org/physics/parameters/#microstructure-shape-length-3) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#57941;</span> </span><span class="ed-icon-text">L₃</span></span><br><small>Sidebar: Length L₃</small> |
+    | [Φ₁](https://easydiffraction.org/physics/parameters/#microstructure-shape-angle-1) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58030;</span> </span><span class="ed-icon-text">φ₁</span></span><br><small>Sidebar: Angle φ₁</small> |
+    | [Φ₂](https://easydiffraction.org/physics/parameters/#microstructure-shape-angle-2) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58030;</span> </span><span class="ed-icon-text">φ₂</span></span><br><small>Sidebar: Angle φ₂</small> |
+    | [Φ₃](https://easydiffraction.org/physics/parameters/#microstructure-shape-angle-3) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> <span class="ed-reference-icon" aria-hidden="true">&#58030;</span> </span><span class="ed-icon-text">φ₃</span></span><br><small>Sidebar: Angle φ₃</small> |
+    | [Τ](https://easydiffraction.org/physics/parameters/#microstructure-shape-size-tau) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#63007;</span> </span><span class="ed-icon-text">τ</span></span><br><small>Sidebar: Dispersion τ</small> |
+    | [Structure](https://easydiffraction.org/physics/parameters/#microstructure-shape-structure-id) | structure |
+    | [V](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-volume) | V |
+    | [D sphere](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-diameter) | D sphere |
+    | [LVol 1](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-lvol-1) | LVol 1 |
+    | [LArea 1](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-larea-1) | LArea 1 |
+    | [LVol 2](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-lvol-2) | LVol 2 |
+    | [LArea 2](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-larea-2) | LArea 2 |
+    | [LVol 3](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-lvol-3) | LVol 3 |
+    | [LArea 3](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-larea-3) | LArea 3 |
+    | [Shape](https://easydiffraction.org/physics/parameters/#microstructure-shape-shape) | shape |
+    | [Shape axis](https://easydiffraction.org/physics/parameters/#microstructure-shape-shape-axis) | shape axis |
 
     <span class="ed-reference-anchor" id="names-excluded-region">**[<span class="ed-reference-icon" data-reference-category="excluded-region" aria-hidden="true">&#61741;</span> Excluded region](https://easydiffraction.org/physics/parameters/#excluded-region)**</span>
 
@@ -691,13 +768,13 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
     | [Domain radius](https://easydiffraction.org/physics/parameters/#extinction-domain-radius) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62373;</span> </span><span class="ed-icon-text">Domain radius</span></span> |
     | [Mosaic spread](https://easydiffraction.org/physics/parameters/#extinction-mosaic-spread) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62373;</span> </span><span class="ed-icon-text">Mosaic spread</span></span> |
     | [Crystal radius](https://easydiffraction.org/physics/parameters/#extinction-crystal-radius) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62373;</span> </span><span class="ed-icon-text">Crystal radius</span></span> |
-    | [Extinction coefficient](https://easydiffraction.org/physics/parameters/#extinction-coefficient) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62373;</span> </span><span class="ed-icon-text">Extinction coefficient</span></span> |
-    | [X11](https://easydiffraction.org/physics/parameters/#extinction-coefficient-11) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62373;</span> </span><span class="ed-icon-text">x11</span></span> |
-    | [X22](https://easydiffraction.org/physics/parameters/#extinction-coefficient-22) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62373;</span> </span><span class="ed-icon-text">x22</span></span> |
-    | [X33](https://easydiffraction.org/physics/parameters/#extinction-coefficient-33) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62373;</span> </span><span class="ed-icon-text">x33</span></span> |
-    | [X12](https://easydiffraction.org/physics/parameters/#extinction-coefficient-12) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62373;</span> </span><span class="ed-icon-text">x12</span></span> |
-    | [X13](https://easydiffraction.org/physics/parameters/#extinction-coefficient-13) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62373;</span> </span><span class="ed-icon-text">x13</span></span> |
-    | [X23](https://easydiffraction.org/physics/parameters/#extinction-coefficient-23) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62373;</span> </span><span class="ed-icon-text">x23</span></span> |
+    | [Extinction coefficient](https://easydiffraction.org/physics/parameters/#extinction-coefficient) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62373;</span> </span><span class="ed-icon-text">x</span></span><br><small>Sidebar: Extinct. x</small> |
+    | [X11](https://easydiffraction.org/physics/parameters/#extinction-coefficient-11) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62373;</span> </span><span class="ed-icon-text">x₁₁</span></span><br><small>Sidebar: Extinct. x₁₁</small> |
+    | [X22](https://easydiffraction.org/physics/parameters/#extinction-coefficient-22) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62373;</span> </span><span class="ed-icon-text">x₂₂</span></span><br><small>Sidebar: Extinct. x₂₂</small> |
+    | [X33](https://easydiffraction.org/physics/parameters/#extinction-coefficient-33) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62373;</span> </span><span class="ed-icon-text">x₃₃</span></span><br><small>Sidebar: Extinct. x₃₃</small> |
+    | [X12](https://easydiffraction.org/physics/parameters/#extinction-coefficient-12) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62373;</span> </span><span class="ed-icon-text">x₁₂</span></span><br><small>Sidebar: Extinct. x₁₂</small> |
+    | [X13](https://easydiffraction.org/physics/parameters/#extinction-coefficient-13) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62373;</span> </span><span class="ed-icon-text">x₁₃</span></span><br><small>Sidebar: Extinct. x₁₃</small> |
+    | [X23](https://easydiffraction.org/physics/parameters/#extinction-coefficient-23) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62373;</span> </span><span class="ed-icon-text">x₂₃</span></span><br><small>Sidebar: Extinct. x₂₃</small> |
     | [Type](https://easydiffraction.org/physics/parameters/#extinction-type) | type |
     | [Mosaic distribution](https://easydiffraction.org/physics/parameters/#extinction-mosaic-distribution) | mosaic distribution |
 
@@ -705,25 +782,27 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
 
     | Parameter or field | GUI name |
     | --- | --- |
-    | [Scale](https://easydiffraction.org/physics/parameters/#linked-structure-scale) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#62614;</span> </span><span class="ed-icon-text">scale</span></span> |
+    | [Scale](https://easydiffraction.org/physics/parameters/#linked-structure-scale) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#62973;</span> <span class="ed-reference-icon" aria-hidden="true">&#62614;</span> </span><span class="ed-icon-text">Scale</span></span> |
     | [Structure](https://easydiffraction.org/physics/parameters/#linked-structure-structure-id) | structure |
     | [Enabled](https://easydiffraction.org/physics/parameters/#linked-structure-enabled) | enabled |
     | [Phase mass fraction](https://easydiffraction.org/physics/parameters/#linked-structure-weight-fraction) | weight fraction |
+    | [Mode](https://easydiffraction.org/physics/parameters/#linked-structure-magnetic-d-min-mode) | mode |
+    | [Min d](https://easydiffraction.org/physics/parameters/#linked-structure-magnetic-d-min) | min d |
 
     <span class="ed-reference-anchor" id="names-absorption">**[<span class="ed-reference-icon" data-reference-category="absorption" aria-hidden="true">&#61507;</span> Absorption](https://easydiffraction.org/physics/parameters/#absorption)**</span>
 
     | Parameter or field | GUI name |
     | --- | --- |
-    | [ABSCOR1](https://easydiffraction.org/physics/parameters/#absorption-abscor1) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#61507;</span> </span><span class="ed-icon-text">ABSCOR1</span></span> |
-    | [ΜR](https://easydiffraction.org/physics/parameters/#absorption-mu-r) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#61507;</span> </span><span class="ed-icon-text">μR</span></span> |
+    | [ABSCOR1](https://easydiffraction.org/physics/parameters/#absorption-abscor1) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#61507;</span> </span><span class="ed-icon-text">μR/λ</span></span><br><small>Sidebar: Absorption μR/λ</small> |
+    | [ΜR](https://easydiffraction.org/physics/parameters/#absorption-mu-r) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#61507;</span> </span><span class="ed-icon-text">μR</span></span><br><small>Sidebar: Absorption μR</small> |
     | [Type](https://easydiffraction.org/physics/parameters/#absorption-type) | type |
 
     <span class="ed-reference-anchor" id="names-preferred-orientation">**[<span class="ed-reference-icon" data-reference-category="preferred-orientation" aria-hidden="true">&#61774;</span> Preferred orientation](https://easydiffraction.org/physics/parameters/#preferred-orientation)**</span>
 
     | Parameter or field | GUI name |
     | --- | --- |
-    | [March-Dollase coefficient](https://easydiffraction.org/physics/parameters/#preferred-orientation-march-r) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#61774;</span> </span><span class="ed-icon-text">r</span></span> |
-    | [Randomly oriented fraction](https://easydiffraction.org/physics/parameters/#preferred-orientation-march-random-fract) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#61774;</span> </span><span class="ed-icon-text">f rand</span></span> |
+    | [March-Dollase coefficient](https://easydiffraction.org/physics/parameters/#preferred-orientation-march-r) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#61774;</span> </span><span class="ed-icon-text">r</span></span><br><small>Sidebar: March r</small> |
+    | [Randomly oriented fraction](https://easydiffraction.org/physics/parameters/#preferred-orientation-march-random-fract) | <span class="ed-icon-label"><span class="ed-icon-group" aria-hidden="true"><span class="ed-reference-icon" aria-hidden="true">&#62992;</span> <span class="ed-reference-icon" aria-hidden="true">&#61774;</span> </span><span class="ed-icon-text">f rand</span></span><br><small>Sidebar: Random fraction</small> |
     | [Structure](https://easydiffraction.org/physics/parameters/#preferred-orientation-structure-id) | structure |
     | [Miller index h](https://easydiffraction.org/physics/parameters/#preferred-orientation-index-h) | h |
     | [Miller index k](https://easydiffraction.org/physics/parameters/#preferred-orientation-index-k) | k |
@@ -828,6 +907,20 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
     | [Step](https://easydiffraction.org/physics/parameters/#data-range-time-of-flight-step) | <code>_data_range.time_of_flight_step</code> |
     | [Time of flight](https://easydiffraction.org/physics/parameters/#data-range-time-of-flight) | <code>_data_range.time_of_flight</code> |
 
+    **[<span class="ed-reference-icon" data-reference-category="instrument-profile-table" aria-hidden="true">&#61646;</span> Instrument profile table](https://easydiffraction.org/physics/parameters/#instrument-profile-table)**
+
+    | Parameter or field | Edi name |
+    | --- | --- |
+    | [Id](https://easydiffraction.org/physics/parameters/#instrument-profile-table-id) | <code>_instrument_profile_table.id</code> |
+    | [Scattering angle](https://easydiffraction.org/physics/parameters/#instrument-profile-table-two-theta) | <code>_instrument_profile_table.two_theta</code> |
+    | [Interplanar spacing](https://easydiffraction.org/physics/parameters/#instrument-profile-table-d-spacing) | <code>_instrument_profile_table.d_spacing</code> |
+    | [H_G](https://easydiffraction.org/physics/parameters/#instrument-profile-table-broad-gauss-fwhm) | <code>_instrument_profile_table.broad_gauss_fwhm</code> |
+    | [Σ²](https://easydiffraction.org/physics/parameters/#instrument-profile-table-broad-gauss-variance) | <code>_instrument_profile_table.broad_gauss_variance</code> |
+    | [H_L](https://easydiffraction.org/physics/parameters/#instrument-profile-table-broad-lorentz-fwhm) | <code>_instrument_profile_table.broad_lorentz_fwhm</code> |
+    | [Α](https://easydiffraction.org/physics/parameters/#instrument-profile-table-rise-alpha) | <code>_instrument_profile_table.rise_alpha</code> |
+    | [Β](https://easydiffraction.org/physics/parameters/#instrument-profile-table-decay-beta) | <code>_instrument_profile_table.decay_beta</code> |
+    | [Shift](https://easydiffraction.org/physics/parameters/#instrument-profile-table-centre-shift) | <code>_instrument_profile_table.centre_shift</code> |
+
     **[<span class="ed-reference-icon" data-reference-category="background" aria-hidden="true">&#63550;</span> Background](https://easydiffraction.org/physics/parameters/#background)**
 
     | Parameter or field | Edi name |
@@ -878,40 +971,103 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
     | [Facility](https://easydiffraction.org/physics/parameters/#instrument-facility) | <code>_instrument.facility</code> |
     | [2θ bank](https://easydiffraction.org/physics/parameters/#instrument-setup-twotheta-bank) | <code>_instrument.setup_twotheta_bank</code> |
 
-    **[<span class="ed-reference-icon" data-reference-category="peak" aria-hidden="true">&#63007;</span> Peak profile](https://easydiffraction.org/physics/parameters/#peak)**
+    **[<span class="ed-reference-icon" data-reference-category="peak-profile" aria-hidden="true">&#63007;</span> Peak profile](https://easydiffraction.org/physics/parameters/#peak-profile)**
 
     | Parameter or field | Edi name |
     | --- | --- |
-    | [Exponential rise coefficient α₀](https://easydiffraction.org/physics/parameters/#peak-rise-alpha-0) | <code>_peak.rise_alpha_0</code> |
-    | [Exponential rise coefficient α₁](https://easydiffraction.org/physics/parameters/#peak-rise-alpha-1) | <code>_peak.rise_alpha_1</code> |
-    | [Exponential decay coefficient β₀](https://easydiffraction.org/physics/parameters/#peak-decay-beta-0) | <code>_peak.decay_beta_0</code> |
-    | [Exponential decay coefficient β₁](https://easydiffraction.org/physics/parameters/#peak-decay-beta-1) | <code>_peak.decay_beta_1</code> |
-    | [Gaussian broadening σ₀²](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-sigma-0) | <code>_peak.broad_gauss_sigma_0</code> |
-    | [Gaussian broadening σ₁²](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-sigma-1) | <code>_peak.broad_gauss_sigma_1</code> |
-    | [Gaussian broadening σ₂²](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-sigma-2) | <code>_peak.broad_gauss_sigma_2</code> |
-    | [Gaussian broadening size G](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-size) | <code>_peak.broad_gauss_size</code> |
-    | [Gaussian broadening strain G](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-strain) | <code>_peak.broad_gauss_strain</code> |
-    | [Lorentzian broadening γ₀](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-gamma-0) | <code>_peak.broad_lorentz_gamma_0</code> |
-    | [Lorentzian broadening γ₁](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-gamma-1) | <code>_peak.broad_lorentz_gamma_1</code> |
-    | [Lorentzian broadening γ₂](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-gamma-2) | <code>_peak.broad_lorentz_gamma_2</code> |
-    | [Lorentzian broadening size L](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-size) | <code>_peak.broad_lorentz_size</code> |
-    | [Lorentzian broadening strain L](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-strain) | <code>_peak.broad_lorentz_strain</code> |
-    | [Gaussian broadening U](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-u) | <code>_peak.broad_gauss_u</code> |
-    | [Gaussian broadening V](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-v) | <code>_peak.broad_gauss_v</code> |
-    | [Gaussian broadening W](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-w) | <code>_peak.broad_gauss_w</code> |
-    | [Lorentzian broadening X](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-x) | <code>_peak.broad_lorentz_x</code> |
-    | [Lorentzian broadening Y](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-y) | <code>_peak.broad_lorentz_y</code> |
-    | [Pseudo-Voigt mixing intercept](https://easydiffraction.org/physics/parameters/#peak-mixing-eta-0) | <code>_peak.mixing_eta_0</code> |
-    | [Pseudo-Voigt mixing slope](https://easydiffraction.org/physics/parameters/#peak-mixing-eta-1) | <code>_peak.mixing_eta_1</code> |
-    | [FCJ asymmetry S/L](https://easydiffraction.org/physics/parameters/#peak-asym-fcj-1) | <code>_peak.asym_fcj_1</code> |
-    | [FCJ asymmetry D/L](https://easydiffraction.org/physics/parameters/#peak-asym-fcj-2) | <code>_peak.asym_fcj_2</code> |
-    | [Bérar-Baldinozzi asymmetry A₀](https://easydiffraction.org/physics/parameters/#peak-asym-beba-a0) | <code>_peak.asym_beba_a0</code> |
-    | [Bérar-Baldinozzi asymmetry B₀](https://easydiffraction.org/physics/parameters/#peak-asym-beba-b0) | <code>_peak.asym_beba_b0</code> |
-    | [Bérar-Baldinozzi asymmetry A₁](https://easydiffraction.org/physics/parameters/#peak-asym-beba-a1) | <code>_peak.asym_beba_a1</code> |
-    | [Bérar-Baldinozzi asymmetry B₁](https://easydiffraction.org/physics/parameters/#peak-asym-beba-b1) | <code>_peak.asym_beba_b1</code> |
-    | [Bérar-Baldinozzi asymmetry AsyLim](https://easydiffraction.org/physics/parameters/#peak-asym-beba-limit) | <code>_peak.asym_beba_limit</code> |
-    | [Profile](https://easydiffraction.org/physics/parameters/#peak-type) | <code>_peak.type</code> |
-    | [Peak calculation cutoff](https://easydiffraction.org/physics/parameters/#peak-cutoff-fwhm) | <code>_peak.cutoff_fwhm</code> |
+    | [Pseudo-Voigt mixing intercept](https://easydiffraction.org/physics/parameters/#peak-profile-mixing-eta-0) | <code>_peak_profile.mixing_eta_0</code> |
+    | [Pseudo-Voigt mixing slope](https://easydiffraction.org/physics/parameters/#peak-profile-mixing-eta-1) | <code>_peak_profile.mixing_eta_1</code> |
+    | [Function](https://easydiffraction.org/physics/parameters/#peak-profile-function) | <code>_peak_profile.function</code> |
+    | [Peak calculation cutoff](https://easydiffraction.org/physics/parameters/#peak-profile-cutoff-widths) | <code>_peak_profile.cutoff_widths</code> |
+
+    **[<span class="ed-reference-icon" data-reference-category="instrument-profile" aria-hidden="true">&#63007;</span> Instrument profile](https://easydiffraction.org/physics/parameters/#instrument-profile)**
+
+    | Parameter or field | Edi name |
+    | --- | --- |
+    | [Exponential rise coefficient α₀](https://easydiffraction.org/physics/parameters/#instrument-profile-rise-alpha-0) | <code>_instrument_profile.rise_alpha_0</code> |
+    | [Exponential rise coefficient α₁](https://easydiffraction.org/physics/parameters/#instrument-profile-rise-alpha-1) | <code>_instrument_profile.rise_alpha_1</code> |
+    | [Exponential decay coefficient β₀](https://easydiffraction.org/physics/parameters/#instrument-profile-decay-beta-0) | <code>_instrument_profile.decay_beta_0</code> |
+    | [Exponential decay coefficient β₁](https://easydiffraction.org/physics/parameters/#instrument-profile-decay-beta-1) | <code>_instrument_profile.decay_beta_1</code> |
+    | [Gaussian broadening σ₀²](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-sigma-0) | <code>_instrument_profile.broad_gauss_sigma_0</code> |
+    | [Gaussian broadening σ₁²](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-sigma-1) | <code>_instrument_profile.broad_gauss_sigma_1</code> |
+    | [Gaussian broadening σ₂²](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-sigma-2) | <code>_instrument_profile.broad_gauss_sigma_2</code> |
+    | [Lorentzian broadening γ₀](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-gamma-0) | <code>_instrument_profile.broad_lorentz_gamma_0</code> |
+    | [Lorentzian broadening γ₁](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-gamma-1) | <code>_instrument_profile.broad_lorentz_gamma_1</code> |
+    | [Lorentzian broadening γ₂](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-gamma-2) | <code>_instrument_profile.broad_lorentz_gamma_2</code> |
+    | [Gaussian broadening U](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-u) | <code>_instrument_profile.broad_gauss_u</code> |
+    | [Gaussian broadening V](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-v) | <code>_instrument_profile.broad_gauss_v</code> |
+    | [Gaussian broadening W](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-w) | <code>_instrument_profile.broad_gauss_w</code> |
+    | [Lorentzian broadening X](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-x) | <code>_instrument_profile.broad_lorentz_x</code> |
+    | [Lorentzian broadening Y](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-y) | <code>_instrument_profile.broad_lorentz_y</code> |
+    | [Lorentzian broadening Z](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-z) | <code>_instrument_profile.broad_lorentz_z</code> |
+    | [FCJ asymmetry S/L](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-fcj-sl) | <code>_instrument_profile.asym_fcj_sl</code> |
+    | [FCJ asymmetry D/L](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-fcj-dl) | <code>_instrument_profile.asym_fcj_dl</code> |
+    | [Bérar-Baldinozzi asymmetry A₀](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-bb-a0) | <code>_instrument_profile.asym_bb_a0</code> |
+    | [Bérar-Baldinozzi asymmetry B₀](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-bb-b0) | <code>_instrument_profile.asym_bb_b0</code> |
+    | [Bérar-Baldinozzi asymmetry A₁](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-bb-a1) | <code>_instrument_profile.asym_bb_a1</code> |
+    | [Bérar-Baldinozzi asymmetry B₁](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-bb-b1) | <code>_instrument_profile.asym_bb_b1</code> |
+    | [Bérar-Baldinozzi asymmetry AsyLim](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-bb-limit) | <code>_instrument_profile.asym_bb_limit</code> |
+    | [Gaussian broadening Gaussian width law](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-law) | <code>_instrument_profile.broad_gauss_law</code> |
+    | [Lorentzian broadening Lorentzian width law](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-law) | <code>_instrument_profile.broad_lorentz_law</code> |
+    | [Resolution](https://easydiffraction.org/physics/parameters/#instrument-profile-kind) | <code>_instrument_profile.kind</code> |
+
+    **[<span class="ed-reference-icon" data-reference-category="microstructure" aria-hidden="true">&#63007;</span> Microstructure](https://easydiffraction.org/physics/parameters/#microstructure)**
+
+    | Parameter or field | Edi name |
+    | --- | --- |
+    | [Ξ size](https://easydiffraction.org/physics/parameters/#microstructure-size-mixing) | <code>_microstructure.size_mixing</code> |
+    | [Ξ strain](https://easydiffraction.org/physics/parameters/#microstructure-strain-mixing) | <code>_microstructure.strain_mixing</code> |
+    | [Size G](https://easydiffraction.org/physics/parameters/#microstructure-size-gauss) | <code>_microstructure.size_gauss</code> |
+    | [Strain G](https://easydiffraction.org/physics/parameters/#microstructure-strain-gauss) | <code>_microstructure.strain_gauss</code> |
+    | [Size L](https://easydiffraction.org/physics/parameters/#microstructure-size-lorentz) | <code>_microstructure.size_lorentz</code> |
+    | [Strain L](https://easydiffraction.org/physics/parameters/#microstructure-strain-lorentz) | <code>_microstructure.strain_lorentz</code> |
+    | [Structure](https://easydiffraction.org/physics/parameters/#microstructure-structure-id) | <code>_microstructure.structure_id</code> |
+    | [Size model](https://easydiffraction.org/physics/parameters/#microstructure-size-model) | <code>_microstructure.size_model</code> |
+    | [Ellipsoid form](https://easydiffraction.org/physics/parameters/#microstructure-size-ellipsoid-form) | <code>_microstructure.size_ellipsoid_form</code> |
+    | [Axial form](https://easydiffraction.org/physics/parameters/#microstructure-size-axial-form) | <code>_microstructure.size_axial_form</code> |
+    | [Strain model](https://easydiffraction.org/physics/parameters/#microstructure-strain-model) | <code>_microstructure.strain_model</code> |
+    | [H](https://easydiffraction.org/physics/parameters/#microstructure-size-index-h) | <code>_microstructure.size_index_h</code> |
+    | [K](https://easydiffraction.org/physics/parameters/#microstructure-size-index-k) | <code>_microstructure.size_index_k</code> |
+    | [L](https://easydiffraction.org/physics/parameters/#microstructure-size-index-l) | <code>_microstructure.size_index_l</code> |
+
+    **[<span class="ed-reference-icon" data-reference-category="microstructure-size-coefficient" aria-hidden="true">&#63007;</span> Size coefficient](https://easydiffraction.org/physics/parameters/#microstructure-size-coefficient)**
+
+    | Parameter or field | Edi name |
+    | --- | --- |
+    | [Value](https://easydiffraction.org/physics/parameters/#microstructure-size-coefficient-value) | <code>_microstructure_size_coefficient.value</code> |
+    | [Structure](https://easydiffraction.org/physics/parameters/#microstructure-size-coefficient-structure-id) | <code>_microstructure_size_coefficient.structure_id</code> |
+    | [Basis label](https://easydiffraction.org/physics/parameters/#microstructure-size-coefficient-basis-label) | <code>_microstructure_size_coefficient.basis_label</code> |
+
+    **[<span class="ed-reference-icon" data-reference-category="microstructure-strain-coefficient" aria-hidden="true">&#63007;</span> Strain coefficient](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient)**
+
+    | Parameter or field | Edi name |
+    | --- | --- |
+    | [Value](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient-value) | <code>_microstructure_strain_coefficient.value</code> |
+    | [Structure](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient-structure-id) | <code>_microstructure_strain_coefficient.structure_id</code> |
+    | [Basis label](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient-basis-label) | <code>_microstructure_strain_coefficient.basis_label</code> |
+
+    **[<span class="ed-reference-icon" data-reference-category="microstructure-shape" aria-hidden="true">&#63007;</span> Crystallite shape](https://easydiffraction.org/physics/parameters/#microstructure-shape)**
+
+    | Parameter or field | Edi name |
+    | --- | --- |
+    | [L₁](https://easydiffraction.org/physics/parameters/#microstructure-shape-length-1) | <code>_microstructure_shape.length_1</code> |
+    | [L₂](https://easydiffraction.org/physics/parameters/#microstructure-shape-length-2) | <code>_microstructure_shape.length_2</code> |
+    | [L₃](https://easydiffraction.org/physics/parameters/#microstructure-shape-length-3) | <code>_microstructure_shape.length_3</code> |
+    | [Φ₁](https://easydiffraction.org/physics/parameters/#microstructure-shape-angle-1) | <code>_microstructure_shape.angle_1</code> |
+    | [Φ₂](https://easydiffraction.org/physics/parameters/#microstructure-shape-angle-2) | <code>_microstructure_shape.angle_2</code> |
+    | [Φ₃](https://easydiffraction.org/physics/parameters/#microstructure-shape-angle-3) | <code>_microstructure_shape.angle_3</code> |
+    | [Τ](https://easydiffraction.org/physics/parameters/#microstructure-shape-size-tau) | <code>_microstructure_shape.size_tau</code> |
+    | [Structure](https://easydiffraction.org/physics/parameters/#microstructure-shape-structure-id) | <code>_microstructure_shape.structure_id</code> |
+    | [V](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-volume) | <code>_microstructure_shape.crystallite_volume</code> |
+    | [D sphere](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-diameter) | <code>_microstructure_shape.crystallite_diameter</code> |
+    | [LVol 1](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-lvol-1) | <code>_microstructure_shape.crystallite_lvol_1</code> |
+    | [LArea 1](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-larea-1) | <code>_microstructure_shape.crystallite_larea_1</code> |
+    | [LVol 2](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-lvol-2) | <code>_microstructure_shape.crystallite_lvol_2</code> |
+    | [LArea 2](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-larea-2) | <code>_microstructure_shape.crystallite_larea_2</code> |
+    | [LVol 3](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-lvol-3) | <code>_microstructure_shape.crystallite_lvol_3</code> |
+    | [LArea 3](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-larea-3) | <code>_microstructure_shape.crystallite_larea_3</code> |
+    | [Shape](https://easydiffraction.org/physics/parameters/#microstructure-shape-shape) | <code>_microstructure_shape.shape</code> |
+    | [Shape axis](https://easydiffraction.org/physics/parameters/#microstructure-shape-shape-axis) | <code>_microstructure_shape.shape_axis</code> |
 
     **[<span class="ed-reference-icon" data-reference-category="excluded-region" aria-hidden="true">&#61741;</span> Excluded region](https://easydiffraction.org/physics/parameters/#excluded-region)**
 
@@ -946,6 +1102,8 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
     | [Structure](https://easydiffraction.org/physics/parameters/#linked-structure-structure-id) | <code>_linked_structure.structure_id</code> |
     | [Enabled](https://easydiffraction.org/physics/parameters/#linked-structure-enabled) | <code>_linked_structure.enabled</code> |
     | [Phase mass fraction](https://easydiffraction.org/physics/parameters/#linked-structure-weight-fraction) | <code>_linked_structure.weight_fraction</code> |
+    | [Mode](https://easydiffraction.org/physics/parameters/#linked-structure-magnetic-d-min-mode) | <code>_linked_structure.magnetic_d_min_mode</code> |
+    | [Min d](https://easydiffraction.org/physics/parameters/#linked-structure-magnetic-d-min) | <code>_linked_structure.magnetic_d_min</code> |
 
     **[<span class="ed-reference-icon" data-reference-category="absorption" aria-hidden="true">&#61507;</span> Absorption](https://easydiffraction.org/physics/parameters/#absorption)**
 
@@ -1065,6 +1223,20 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
     | [Step](https://easydiffraction.org/physics/parameters/#data-range-time-of-flight-step) | — |
     | [Time of flight](https://easydiffraction.org/physics/parameters/#data-range-time-of-flight) | — |
 
+    **[<span class="ed-reference-icon" data-reference-category="instrument-profile-table" aria-hidden="true">&#61646;</span> Instrument profile table](https://easydiffraction.org/physics/parameters/#instrument-profile-table)**
+
+    | Parameter or field | Python name |
+    | --- | --- |
+    | [Id](https://easydiffraction.org/physics/parameters/#instrument-profile-table-id) | — |
+    | [Scattering angle](https://easydiffraction.org/physics/parameters/#instrument-profile-table-two-theta) | — |
+    | [Interplanar spacing](https://easydiffraction.org/physics/parameters/#instrument-profile-table-d-spacing) | — |
+    | [H_G](https://easydiffraction.org/physics/parameters/#instrument-profile-table-broad-gauss-fwhm) | — |
+    | [Σ²](https://easydiffraction.org/physics/parameters/#instrument-profile-table-broad-gauss-variance) | — |
+    | [H_L](https://easydiffraction.org/physics/parameters/#instrument-profile-table-broad-lorentz-fwhm) | — |
+    | [Α](https://easydiffraction.org/physics/parameters/#instrument-profile-table-rise-alpha) | — |
+    | [Β](https://easydiffraction.org/physics/parameters/#instrument-profile-table-decay-beta) | — |
+    | [Shift](https://easydiffraction.org/physics/parameters/#instrument-profile-table-centre-shift) | — |
+
     **[<span class="ed-reference-icon" data-reference-category="background" aria-hidden="true">&#63550;</span> Background](https://easydiffraction.org/physics/parameters/#background)**
 
     | Parameter or field | Python name |
@@ -1115,40 +1287,103 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
     | [Facility](https://easydiffraction.org/physics/parameters/#instrument-facility) | <code>project.experiments[0].instrument.facility</code> |
     | [2θ bank](https://easydiffraction.org/physics/parameters/#instrument-setup-twotheta-bank) | <code>project.experiments[0].instrument.setup_twotheta_bank</code> |
 
-    **[<span class="ed-reference-icon" data-reference-category="peak" aria-hidden="true">&#63007;</span> Peak profile](https://easydiffraction.org/physics/parameters/#peak)**
+    **[<span class="ed-reference-icon" data-reference-category="peak-profile" aria-hidden="true">&#63007;</span> Peak profile](https://easydiffraction.org/physics/parameters/#peak-profile)**
 
     | Parameter or field | Python name |
     | --- | --- |
-    | [Exponential rise coefficient α₀](https://easydiffraction.org/physics/parameters/#peak-rise-alpha-0) | <code>project.experiments[0].peak.rise_alpha_0</code> |
-    | [Exponential rise coefficient α₁](https://easydiffraction.org/physics/parameters/#peak-rise-alpha-1) | <code>project.experiments[0].peak.rise_alpha_1</code> |
-    | [Exponential decay coefficient β₀](https://easydiffraction.org/physics/parameters/#peak-decay-beta-0) | <code>project.experiments[0].peak.decay_beta_0</code> |
-    | [Exponential decay coefficient β₁](https://easydiffraction.org/physics/parameters/#peak-decay-beta-1) | <code>project.experiments[0].peak.decay_beta_1</code> |
-    | [Gaussian broadening σ₀²](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-sigma-0) | <code>project.experiments[0].peak.broad_gauss_sigma_0</code> |
-    | [Gaussian broadening σ₁²](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-sigma-1) | <code>project.experiments[0].peak.broad_gauss_sigma_1</code> |
-    | [Gaussian broadening σ₂²](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-sigma-2) | <code>project.experiments[0].peak.broad_gauss_sigma_2</code> |
-    | [Gaussian broadening size G](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-size) | <code>project.experiments[0].peak.broad_gauss_size</code> |
-    | [Gaussian broadening strain G](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-strain) | <code>project.experiments[0].peak.broad_gauss_strain</code> |
-    | [Lorentzian broadening γ₀](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-gamma-0) | <code>project.experiments[0].peak.broad_lorentz_gamma_0</code> |
-    | [Lorentzian broadening γ₁](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-gamma-1) | <code>project.experiments[0].peak.broad_lorentz_gamma_1</code> |
-    | [Lorentzian broadening γ₂](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-gamma-2) | <code>project.experiments[0].peak.broad_lorentz_gamma_2</code> |
-    | [Lorentzian broadening size L](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-size) | <code>project.experiments[0].peak.broad_lorentz_size</code> |
-    | [Lorentzian broadening strain L](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-strain) | <code>project.experiments[0].peak.broad_lorentz_strain</code> |
-    | [Gaussian broadening U](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-u) | <code>project.experiments[0].peak.broad_gauss_u</code> |
-    | [Gaussian broadening V](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-v) | <code>project.experiments[0].peak.broad_gauss_v</code> |
-    | [Gaussian broadening W](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-w) | <code>project.experiments[0].peak.broad_gauss_w</code> |
-    | [Lorentzian broadening X](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-x) | <code>project.experiments[0].peak.broad_lorentz_x</code> |
-    | [Lorentzian broadening Y](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-y) | <code>project.experiments[0].peak.broad_lorentz_y</code> |
-    | [Pseudo-Voigt mixing intercept](https://easydiffraction.org/physics/parameters/#peak-mixing-eta-0) | <code>project.experiments[0].peak.mixing_eta_0</code> |
-    | [Pseudo-Voigt mixing slope](https://easydiffraction.org/physics/parameters/#peak-mixing-eta-1) | <code>project.experiments[0].peak.mixing_eta_1</code> |
-    | [FCJ asymmetry S/L](https://easydiffraction.org/physics/parameters/#peak-asym-fcj-1) | <code>project.experiments[0].peak.asym_fcj_1</code> |
-    | [FCJ asymmetry D/L](https://easydiffraction.org/physics/parameters/#peak-asym-fcj-2) | <code>project.experiments[0].peak.asym_fcj_2</code> |
-    | [Bérar-Baldinozzi asymmetry A₀](https://easydiffraction.org/physics/parameters/#peak-asym-beba-a0) | <code>project.experiments[0].peak.asym_beba_a0</code> |
-    | [Bérar-Baldinozzi asymmetry B₀](https://easydiffraction.org/physics/parameters/#peak-asym-beba-b0) | <code>project.experiments[0].peak.asym_beba_b0</code> |
-    | [Bérar-Baldinozzi asymmetry A₁](https://easydiffraction.org/physics/parameters/#peak-asym-beba-a1) | <code>project.experiments[0].peak.asym_beba_a1</code> |
-    | [Bérar-Baldinozzi asymmetry B₁](https://easydiffraction.org/physics/parameters/#peak-asym-beba-b1) | <code>project.experiments[0].peak.asym_beba_b1</code> |
-    | [Bérar-Baldinozzi asymmetry AsyLim](https://easydiffraction.org/physics/parameters/#peak-asym-beba-limit) | <code>project.experiments[0].peak.asym_beba_limit</code> |
-    | [Profile](https://easydiffraction.org/physics/parameters/#peak-type) | <code>project.experiments[0].peak.type</code> |
-    | [Peak calculation cutoff](https://easydiffraction.org/physics/parameters/#peak-cutoff-fwhm) | <code>project.experiments[0].peak.cutoff_fwhm</code> |
+    | [Pseudo-Voigt mixing intercept](https://easydiffraction.org/physics/parameters/#peak-profile-mixing-eta-0) | <code>project.experiments[0].peak_profile.mixing_eta_0</code> |
+    | [Pseudo-Voigt mixing slope](https://easydiffraction.org/physics/parameters/#peak-profile-mixing-eta-1) | <code>project.experiments[0].peak_profile.mixing_eta_1</code> |
+[source line withheld]
+    | [Peak calculation cutoff](https://easydiffraction.org/physics/parameters/#peak-profile-cutoff-widths) | <code>project.experiments[0].peak_profile.cutoff_widths</code> |
+
+    **[<span class="ed-reference-icon" data-reference-category="instrument-profile" aria-hidden="true">&#63007;</span> Instrument profile](https://easydiffraction.org/physics/parameters/#instrument-profile)**
+
+    | Parameter or field | Python name |
+    | --- | --- |
+    | [Exponential rise coefficient α₀](https://easydiffraction.org/physics/parameters/#instrument-profile-rise-alpha-0) | <code>project.experiments[0].instrument_profile.rise_alpha_0</code> |
+    | [Exponential rise coefficient α₁](https://easydiffraction.org/physics/parameters/#instrument-profile-rise-alpha-1) | <code>project.experiments[0].instrument_profile.rise_alpha_1</code> |
+    | [Exponential decay coefficient β₀](https://easydiffraction.org/physics/parameters/#instrument-profile-decay-beta-0) | <code>project.experiments[0].instrument_profile.decay_beta_0</code> |
+    | [Exponential decay coefficient β₁](https://easydiffraction.org/physics/parameters/#instrument-profile-decay-beta-1) | <code>project.experiments[0].instrument_profile.decay_beta_1</code> |
+    | [Gaussian broadening σ₀²](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-sigma-0) | <code>project.experiments[0].instrument_profile.broad_gauss_sigma_0</code> |
+    | [Gaussian broadening σ₁²](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-sigma-1) | <code>project.experiments[0].instrument_profile.broad_gauss_sigma_1</code> |
+    | [Gaussian broadening σ₂²](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-sigma-2) | <code>project.experiments[0].instrument_profile.broad_gauss_sigma_2</code> |
+    | [Lorentzian broadening γ₀](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-gamma-0) | <code>project.experiments[0].instrument_profile.broad_lorentz_gamma_0</code> |
+    | [Lorentzian broadening γ₁](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-gamma-1) | <code>project.experiments[0].instrument_profile.broad_lorentz_gamma_1</code> |
+    | [Lorentzian broadening γ₂](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-gamma-2) | <code>project.experiments[0].instrument_profile.broad_lorentz_gamma_2</code> |
+    | [Gaussian broadening U](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-u) | <code>project.experiments[0].instrument_profile.broad_gauss_u</code> |
+    | [Gaussian broadening V](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-v) | <code>project.experiments[0].instrument_profile.broad_gauss_v</code> |
+    | [Gaussian broadening W](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-w) | <code>project.experiments[0].instrument_profile.broad_gauss_w</code> |
+    | [Lorentzian broadening X](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-x) | <code>project.experiments[0].instrument_profile.broad_lorentz_x</code> |
+    | [Lorentzian broadening Y](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-y) | <code>project.experiments[0].instrument_profile.broad_lorentz_y</code> |
+    | [Lorentzian broadening Z](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-z) | — |
+    | [FCJ asymmetry S/L](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-fcj-sl) | <code>project.experiments[0].instrument_profile.asym_fcj_sl</code> |
+    | [FCJ asymmetry D/L](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-fcj-dl) | <code>project.experiments[0].instrument_profile.asym_fcj_dl</code> |
+    | [Bérar-Baldinozzi asymmetry A₀](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-bb-a0) | <code>project.experiments[0].instrument_profile.asym_bb_a0</code> |
+    | [Bérar-Baldinozzi asymmetry B₀](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-bb-b0) | <code>project.experiments[0].instrument_profile.asym_bb_b0</code> |
+    | [Bérar-Baldinozzi asymmetry A₁](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-bb-a1) | <code>project.experiments[0].instrument_profile.asym_bb_a1</code> |
+    | [Bérar-Baldinozzi asymmetry B₁](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-bb-b1) | <code>project.experiments[0].instrument_profile.asym_bb_b1</code> |
+    | [Bérar-Baldinozzi asymmetry AsyLim](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-bb-limit) | <code>project.experiments[0].instrument_profile.asym_bb_limit</code> |
+    | [Gaussian broadening Gaussian width law](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-law) | — |
+    | [Lorentzian broadening Lorentzian width law](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-law) | — |
+    | [Resolution](https://easydiffraction.org/physics/parameters/#instrument-profile-kind) | — |
+
+    **[<span class="ed-reference-icon" data-reference-category="microstructure" aria-hidden="true">&#63007;</span> Microstructure](https://easydiffraction.org/physics/parameters/#microstructure)**
+
+    | Parameter or field | Python name |
+    | --- | --- |
+    | [Ξ size](https://easydiffraction.org/physics/parameters/#microstructure-size-mixing) | — |
+    | [Ξ strain](https://easydiffraction.org/physics/parameters/#microstructure-strain-mixing) | — |
+    | [Size G](https://easydiffraction.org/physics/parameters/#microstructure-size-gauss) | — |
+    | [Strain G](https://easydiffraction.org/physics/parameters/#microstructure-strain-gauss) | — |
+    | [Size L](https://easydiffraction.org/physics/parameters/#microstructure-size-lorentz) | — |
+    | [Strain L](https://easydiffraction.org/physics/parameters/#microstructure-strain-lorentz) | — |
+    | [Structure](https://easydiffraction.org/physics/parameters/#microstructure-structure-id) | — |
+    | [Size model](https://easydiffraction.org/physics/parameters/#microstructure-size-model) | — |
+    | [Ellipsoid form](https://easydiffraction.org/physics/parameters/#microstructure-size-ellipsoid-form) | — |
+    | [Axial form](https://easydiffraction.org/physics/parameters/#microstructure-size-axial-form) | — |
+    | [Strain model](https://easydiffraction.org/physics/parameters/#microstructure-strain-model) | — |
+    | [H](https://easydiffraction.org/physics/parameters/#microstructure-size-index-h) | — |
+    | [K](https://easydiffraction.org/physics/parameters/#microstructure-size-index-k) | — |
+    | [L](https://easydiffraction.org/physics/parameters/#microstructure-size-index-l) | — |
+
+    **[<span class="ed-reference-icon" data-reference-category="microstructure-size-coefficient" aria-hidden="true">&#63007;</span> Size coefficient](https://easydiffraction.org/physics/parameters/#microstructure-size-coefficient)**
+
+    | Parameter or field | Python name |
+    | --- | --- |
+    | [Value](https://easydiffraction.org/physics/parameters/#microstructure-size-coefficient-value) | — |
+    | [Structure](https://easydiffraction.org/physics/parameters/#microstructure-size-coefficient-structure-id) | — |
+    | [Basis label](https://easydiffraction.org/physics/parameters/#microstructure-size-coefficient-basis-label) | — |
+
+    **[<span class="ed-reference-icon" data-reference-category="microstructure-strain-coefficient" aria-hidden="true">&#63007;</span> Strain coefficient](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient)**
+
+    | Parameter or field | Python name |
+    | --- | --- |
+    | [Value](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient-value) | — |
+    | [Structure](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient-structure-id) | — |
+    | [Basis label](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient-basis-label) | — |
+
+    **[<span class="ed-reference-icon" data-reference-category="microstructure-shape" aria-hidden="true">&#63007;</span> Crystallite shape](https://easydiffraction.org/physics/parameters/#microstructure-shape)**
+
+    | Parameter or field | Python name |
+    | --- | --- |
+    | [L₁](https://easydiffraction.org/physics/parameters/#microstructure-shape-length-1) | — |
+    | [L₂](https://easydiffraction.org/physics/parameters/#microstructure-shape-length-2) | — |
+    | [L₃](https://easydiffraction.org/physics/parameters/#microstructure-shape-length-3) | — |
+    | [Φ₁](https://easydiffraction.org/physics/parameters/#microstructure-shape-angle-1) | — |
+    | [Φ₂](https://easydiffraction.org/physics/parameters/#microstructure-shape-angle-2) | — |
+    | [Φ₃](https://easydiffraction.org/physics/parameters/#microstructure-shape-angle-3) | — |
+    | [Τ](https://easydiffraction.org/physics/parameters/#microstructure-shape-size-tau) | — |
+    | [Structure](https://easydiffraction.org/physics/parameters/#microstructure-shape-structure-id) | — |
+    | [V](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-volume) | — |
+    | [D sphere](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-diameter) | — |
+    | [LVol 1](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-lvol-1) | — |
+    | [LArea 1](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-larea-1) | — |
+    | [LVol 2](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-lvol-2) | — |
+    | [LArea 2](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-larea-2) | — |
+    | [LVol 3](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-lvol-3) | — |
+    | [LArea 3](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-larea-3) | — |
+    | [Shape](https://easydiffraction.org/physics/parameters/#microstructure-shape-shape) | — |
+    | [Shape axis](https://easydiffraction.org/physics/parameters/#microstructure-shape-shape-axis) | — |
 
     **[<span class="ed-reference-icon" data-reference-category="excluded-region" aria-hidden="true">&#61741;</span> Excluded region](https://easydiffraction.org/physics/parameters/#excluded-region)**
 
@@ -1183,6 +1418,8 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
     | [Structure](https://easydiffraction.org/physics/parameters/#linked-structure-structure-id) | <code>project.experiments[0].linked_structures[0].structure_id</code> |
     | [Enabled](https://easydiffraction.org/physics/parameters/#linked-structure-enabled) | <code>project.experiments[0].linked_structures[0].enabled</code> |
     | [Phase mass fraction](https://easydiffraction.org/physics/parameters/#linked-structure-weight-fraction) | — |
+    | [Mode](https://easydiffraction.org/physics/parameters/#linked-structure-magnetic-d-min-mode) | <code>project.experiments[0].linked_structures[0].magnetic_d_min_mode</code> |
+    | [Min d](https://easydiffraction.org/physics/parameters/#linked-structure-magnetic-d-min) | <code>project.experiments[0].linked_structures[0].magnetic_d_min</code> |
 
     **[<span class="ed-reference-icon" data-reference-category="absorption" aria-hidden="true">&#61507;</span> Absorption](https://easydiffraction.org/physics/parameters/#absorption)**
 
@@ -1302,6 +1539,20 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
     | [Step](https://easydiffraction.org/physics/parameters/#data-range-time-of-flight-step) | <code>_edi_data_range.time_of_flight_step</code> |
     | [Time of flight](https://easydiffraction.org/physics/parameters/#data-range-time-of-flight) | <code>_edi_data_range.time_of_flight</code> |
 
+    **[<span class="ed-reference-icon" data-reference-category="instrument-profile-table" aria-hidden="true">&#61646;</span> Instrument profile table](https://easydiffraction.org/physics/parameters/#instrument-profile-table)**
+
+    | Parameter or field | CIF name |
+    | --- | --- |
+    | [Id](https://easydiffraction.org/physics/parameters/#instrument-profile-table-id) | <code>_edi_instrument_profile_table.id</code> |
+    | [Scattering angle](https://easydiffraction.org/physics/parameters/#instrument-profile-table-two-theta) | <code>_edi_instrument_profile_table.two_theta</code> |
+    | [Interplanar spacing](https://easydiffraction.org/physics/parameters/#instrument-profile-table-d-spacing) | <code>_edi_instrument_profile_table.d_spacing</code> |
+    | [H_G](https://easydiffraction.org/physics/parameters/#instrument-profile-table-broad-gauss-fwhm) | <code>_edi_instrument_profile_table.broad_gauss_fwhm</code> |
+    | [Σ²](https://easydiffraction.org/physics/parameters/#instrument-profile-table-broad-gauss-variance) | <code>_edi_instrument_profile_table.broad_gauss_variance</code> |
+    | [H_L](https://easydiffraction.org/physics/parameters/#instrument-profile-table-broad-lorentz-fwhm) | <code>_edi_instrument_profile_table.broad_lorentz_fwhm</code> |
+    | [Α](https://easydiffraction.org/physics/parameters/#instrument-profile-table-rise-alpha) | <code>_edi_instrument_profile_table.rise_alpha</code> |
+    | [Β](https://easydiffraction.org/physics/parameters/#instrument-profile-table-decay-beta) | <code>_edi_instrument_profile_table.decay_beta</code> |
+    | [Shift](https://easydiffraction.org/physics/parameters/#instrument-profile-table-centre-shift) | <code>_edi_instrument_profile_table.centre_shift</code> |
+
     **[<span class="ed-reference-icon" data-reference-category="background" aria-hidden="true">&#63550;</span> Background](https://easydiffraction.org/physics/parameters/#background)**
 
     | Parameter or field | CIF name |
@@ -1352,40 +1603,103 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
     | [Facility](https://easydiffraction.org/physics/parameters/#instrument-facility) | <code>_diffrn_source.facility</code> |
     | [2θ bank](https://easydiffraction.org/physics/parameters/#instrument-setup-twotheta-bank) | <code>_pd_meas.2theta_fixed</code><details><summary>Accepted aliases</summary><code>_pd_meas_2theta_fixed</code><br><code>_instr.2theta_bank</code></details> |
 
-    **[<span class="ed-reference-icon" data-reference-category="peak" aria-hidden="true">&#63007;</span> Peak profile](https://easydiffraction.org/physics/parameters/#peak)**
+    **[<span class="ed-reference-icon" data-reference-category="peak-profile" aria-hidden="true">&#63007;</span> Peak profile](https://easydiffraction.org/physics/parameters/#peak-profile)**
 
     | Parameter or field | CIF name |
     | --- | --- |
-    | [Exponential rise coefficient α₀](https://easydiffraction.org/physics/parameters/#peak-rise-alpha-0) | <code>_edi_peak.rise_alpha_0</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.rise_alpha_0</code></details> |
-    | [Exponential rise coefficient α₁](https://easydiffraction.org/physics/parameters/#peak-rise-alpha-1) | <code>_edi_peak.rise_alpha_1</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.rise_alpha_1</code></details> |
-    | [Exponential decay coefficient β₀](https://easydiffraction.org/physics/parameters/#peak-decay-beta-0) | <code>_edi_peak.decay_beta_0</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.decay_beta_0</code></details> |
-    | [Exponential decay coefficient β₁](https://easydiffraction.org/physics/parameters/#peak-decay-beta-1) | <code>_edi_peak.decay_beta_1</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.decay_beta_1</code></details> |
-    | [Gaussian broadening σ₀²](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-sigma-0) | <code>_edi_peak.broad_gauss_sigma_0</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.broad_gauss_sigma_0</code></details> |
-    | [Gaussian broadening σ₁²](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-sigma-1) | <code>_edi_peak.broad_gauss_sigma_1</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.broad_gauss_sigma_1</code></details> |
-    | [Gaussian broadening σ₂²](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-sigma-2) | <code>_edi_peak.broad_gauss_sigma_2</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.broad_gauss_sigma_2</code></details> |
-    | [Gaussian broadening size G](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-size) | <code>_edi_peak.broad_gauss_size</code> |
-    | [Gaussian broadening strain G](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-strain) | <code>_edi_peak.broad_gauss_strain</code> |
-    | [Lorentzian broadening γ₀](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-gamma-0) | <code>_edi_peak.broad_lorentz_gamma_0</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.broad_lorentz_gamma_0</code></details> |
-    | [Lorentzian broadening γ₁](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-gamma-1) | <code>_edi_peak.broad_lorentz_gamma_1</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.broad_lorentz_gamma_1</code></details> |
-    | [Lorentzian broadening γ₂](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-gamma-2) | <code>_edi_peak.broad_lorentz_gamma_2</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.broad_lorentz_gamma_2</code></details> |
-    | [Lorentzian broadening size L](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-size) | <code>_edi_peak.broad_lorentz_size</code> |
-    | [Lorentzian broadening strain L](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-strain) | <code>_edi_peak.broad_lorentz_strain</code> |
-    | [Gaussian broadening U](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-u) | <code>_edi_peak.broad_gauss_u</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.broad_gauss_u</code></details> |
-    | [Gaussian broadening V](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-v) | <code>_edi_peak.broad_gauss_v</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.broad_gauss_v</code></details> |
-    | [Gaussian broadening W](https://easydiffraction.org/physics/parameters/#peak-broad-gauss-w) | <code>_edi_peak.broad_gauss_w</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.broad_gauss_w</code></details> |
-    | [Lorentzian broadening X](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-x) | <code>_edi_peak.broad_lorentz_x</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.broad_lorentz_x</code></details> |
-    | [Lorentzian broadening Y](https://easydiffraction.org/physics/parameters/#peak-broad-lorentz-y) | <code>_edi_peak.broad_lorentz_y</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.broad_lorentz_y</code></details> |
-    | [Pseudo-Voigt mixing intercept](https://easydiffraction.org/physics/parameters/#peak-mixing-eta-0) | <code>_edi_peak.mixing_eta_0</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.mixing_eta_0</code></details> |
-    | [Pseudo-Voigt mixing slope](https://easydiffraction.org/physics/parameters/#peak-mixing-eta-1) | <code>_edi_peak.mixing_eta_1</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.mixing_eta_1</code></details> |
-    | [FCJ asymmetry S/L](https://easydiffraction.org/physics/parameters/#peak-asym-fcj-1) | <code>_edi_peak.asym_fcj_1</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.asym_fcj_1</code></details> |
-    | [FCJ asymmetry D/L](https://easydiffraction.org/physics/parameters/#peak-asym-fcj-2) | <code>_edi_peak.asym_fcj_2</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.asym_fcj_2</code></details> |
-    | [Bérar-Baldinozzi asymmetry A₀](https://easydiffraction.org/physics/parameters/#peak-asym-beba-a0) | <code>_edi_peak.asym_beba_a0</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.asym_beba_a0</code></details> |
-    | [Bérar-Baldinozzi asymmetry B₀](https://easydiffraction.org/physics/parameters/#peak-asym-beba-b0) | <code>_edi_peak.asym_beba_b0</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.asym_beba_b0</code></details> |
-    | [Bérar-Baldinozzi asymmetry A₁](https://easydiffraction.org/physics/parameters/#peak-asym-beba-a1) | <code>_edi_peak.asym_beba_a1</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.asym_beba_a1</code></details> |
-    | [Bérar-Baldinozzi asymmetry B₁](https://easydiffraction.org/physics/parameters/#peak-asym-beba-b1) | <code>_edi_peak.asym_beba_b1</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.asym_beba_b1</code></details> |
-    | [Bérar-Baldinozzi asymmetry AsyLim](https://easydiffraction.org/physics/parameters/#peak-asym-beba-limit) | <code>_edi_peak.asym_beba_limit</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.asym_beba_limit</code></details> |
-    | [Profile](https://easydiffraction.org/physics/parameters/#peak-type) | <code>_edi_peak.type</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.type</code></details> |
-    | [Peak calculation cutoff](https://easydiffraction.org/physics/parameters/#peak-cutoff-fwhm) | <code>_edi_peak.cutoff_fwhm</code><details><summary>Accepted aliases</summary><code>_easydiffraction_peak.cutoff_fwhm</code></details> |
+    | [Pseudo-Voigt mixing intercept](https://easydiffraction.org/physics/parameters/#peak-profile-mixing-eta-0) | <code>_edi_peak_profile.mixing_eta_0</code><details><summary>Accepted aliases</summary><code>_edi_peak.mixing_eta_0</code><br><code>_easydiffraction_peak.mixing_eta_0</code></details> |
+    | [Pseudo-Voigt mixing slope](https://easydiffraction.org/physics/parameters/#peak-profile-mixing-eta-1) | <code>_edi_peak_profile.mixing_eta_1</code><details><summary>Accepted aliases</summary><code>_edi_peak.mixing_eta_1</code><br><code>_easydiffraction_peak.mixing_eta_1</code></details> |
+    | [Function](https://easydiffraction.org/physics/parameters/#peak-profile-function) | <code>_edi_peak_profile.function</code><details><summary>Accepted aliases</summary><code>_edi_peak.type</code><br><code>_easydiffraction_peak.type</code></details> |
+    | [Peak calculation cutoff](https://easydiffraction.org/physics/parameters/#peak-profile-cutoff-widths) | <code>_edi_peak_profile.cutoff_widths</code><details><summary>Accepted aliases</summary><code>_edi_peak.cutoff_fwhm</code><br><code>_easydiffraction_peak.cutoff_fwhm</code></details> |
+
+    **[<span class="ed-reference-icon" data-reference-category="instrument-profile" aria-hidden="true">&#63007;</span> Instrument profile](https://easydiffraction.org/physics/parameters/#instrument-profile)**
+
+    | Parameter or field | CIF name |
+    | --- | --- |
+    | [Exponential rise coefficient α₀](https://easydiffraction.org/physics/parameters/#instrument-profile-rise-alpha-0) | <code>_edi_instrument_profile.rise_alpha_0</code><details><summary>Accepted aliases</summary><code>_edi_peak.rise_alpha_0</code><br><code>_easydiffraction_peak.rise_alpha_0</code></details> |
+    | [Exponential rise coefficient α₁](https://easydiffraction.org/physics/parameters/#instrument-profile-rise-alpha-1) | <code>_edi_instrument_profile.rise_alpha_1</code><details><summary>Accepted aliases</summary><code>_edi_peak.rise_alpha_1</code><br><code>_easydiffraction_peak.rise_alpha_1</code></details> |
+    | [Exponential decay coefficient β₀](https://easydiffraction.org/physics/parameters/#instrument-profile-decay-beta-0) | <code>_edi_instrument_profile.decay_beta_0</code><details><summary>Accepted aliases</summary><code>_edi_peak.decay_beta_0</code><br><code>_easydiffraction_peak.decay_beta_0</code></details> |
+    | [Exponential decay coefficient β₁](https://easydiffraction.org/physics/parameters/#instrument-profile-decay-beta-1) | <code>_edi_instrument_profile.decay_beta_1</code><details><summary>Accepted aliases</summary><code>_edi_peak.decay_beta_1</code><br><code>_easydiffraction_peak.decay_beta_1</code></details> |
+    | [Gaussian broadening σ₀²](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-sigma-0) | <code>_edi_instrument_profile.broad_gauss_sigma_0</code><details><summary>Accepted aliases</summary><code>_edi_peak.broad_gauss_sigma_0</code><br><code>_easydiffraction_peak.broad_gauss_sigma_0</code></details> |
+    | [Gaussian broadening σ₁²](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-sigma-1) | <code>_edi_instrument_profile.broad_gauss_sigma_1</code><details><summary>Accepted aliases</summary><code>_edi_peak.broad_gauss_sigma_1</code><br><code>_easydiffraction_peak.broad_gauss_sigma_1</code></details> |
+    | [Gaussian broadening σ₂²](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-sigma-2) | <code>_edi_instrument_profile.broad_gauss_sigma_2</code><details><summary>Accepted aliases</summary><code>_edi_peak.broad_gauss_sigma_2</code><br><code>_easydiffraction_peak.broad_gauss_sigma_2</code></details> |
+    | [Lorentzian broadening γ₀](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-gamma-0) | <code>_edi_instrument_profile.broad_lorentz_gamma_0</code><details><summary>Accepted aliases</summary><code>_edi_peak.broad_lorentz_gamma_0</code><br><code>_easydiffraction_peak.broad_lorentz_gamma_0</code></details> |
+    | [Lorentzian broadening γ₁](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-gamma-1) | <code>_edi_instrument_profile.broad_lorentz_gamma_1</code><details><summary>Accepted aliases</summary><code>_edi_peak.broad_lorentz_gamma_1</code><br><code>_easydiffraction_peak.broad_lorentz_gamma_1</code></details> |
+    | [Lorentzian broadening γ₂](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-gamma-2) | <code>_edi_instrument_profile.broad_lorentz_gamma_2</code><details><summary>Accepted aliases</summary><code>_edi_peak.broad_lorentz_gamma_2</code><br><code>_easydiffraction_peak.broad_lorentz_gamma_2</code></details> |
+    | [Gaussian broadening U](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-u) | <code>_edi_instrument_profile.broad_gauss_u</code><details><summary>Accepted aliases</summary><code>_edi_peak.broad_gauss_u</code><br><code>_easydiffraction_peak.broad_gauss_u</code></details> |
+    | [Gaussian broadening V](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-v) | <code>_edi_instrument_profile.broad_gauss_v</code><details><summary>Accepted aliases</summary><code>_edi_peak.broad_gauss_v</code><br><code>_easydiffraction_peak.broad_gauss_v</code></details> |
+    | [Gaussian broadening W](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-w) | <code>_edi_instrument_profile.broad_gauss_w</code><details><summary>Accepted aliases</summary><code>_edi_peak.broad_gauss_w</code><br><code>_easydiffraction_peak.broad_gauss_w</code></details> |
+    | [Lorentzian broadening X](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-x) | <code>_edi_instrument_profile.broad_lorentz_x</code><details><summary>Accepted aliases</summary><code>_edi_peak.broad_lorentz_x</code><br><code>_easydiffraction_peak.broad_lorentz_x</code></details> |
+    | [Lorentzian broadening Y](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-y) | <code>_edi_instrument_profile.broad_lorentz_y</code><details><summary>Accepted aliases</summary><code>_edi_peak.broad_lorentz_y</code><br><code>_easydiffraction_peak.broad_lorentz_y</code></details> |
+    | [Lorentzian broadening Z](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-z) | <code>_edi_instrument_profile.broad_lorentz_z</code> |
+    | [FCJ asymmetry S/L](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-fcj-sl) | <code>_edi_instrument_profile.asym_fcj_sl</code><details><summary>Accepted aliases</summary><code>_edi_peak.asym_fcj_1</code><br><code>_easydiffraction_peak.asym_fcj_1</code></details> |
+    | [FCJ asymmetry D/L](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-fcj-dl) | <code>_edi_instrument_profile.asym_fcj_dl</code><details><summary>Accepted aliases</summary><code>_edi_peak.asym_fcj_2</code><br><code>_easydiffraction_peak.asym_fcj_2</code></details> |
+    | [Bérar-Baldinozzi asymmetry A₀](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-bb-a0) | <code>_edi_instrument_profile.asym_bb_a0</code><details><summary>Accepted aliases</summary><code>_edi_peak.asym_beba_a0</code><br><code>_easydiffraction_peak.asym_beba_a0</code></details> |
+    | [Bérar-Baldinozzi asymmetry B₀](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-bb-b0) | <code>_edi_instrument_profile.asym_bb_b0</code><details><summary>Accepted aliases</summary><code>_edi_peak.asym_beba_b0</code><br><code>_easydiffraction_peak.asym_beba_b0</code></details> |
+    | [Bérar-Baldinozzi asymmetry A₁](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-bb-a1) | <code>_edi_instrument_profile.asym_bb_a1</code><details><summary>Accepted aliases</summary><code>_edi_peak.asym_beba_a1</code><br><code>_easydiffraction_peak.asym_beba_a1</code></details> |
+    | [Bérar-Baldinozzi asymmetry B₁](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-bb-b1) | <code>_edi_instrument_profile.asym_bb_b1</code><details><summary>Accepted aliases</summary><code>_edi_peak.asym_beba_b1</code><br><code>_easydiffraction_peak.asym_beba_b1</code></details> |
+    | [Bérar-Baldinozzi asymmetry AsyLim](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-bb-limit) | <code>_edi_instrument_profile.asym_bb_limit</code><details><summary>Accepted aliases</summary><code>_edi_peak.asym_beba_limit</code><br><code>_easydiffraction_peak.asym_beba_limit</code></details> |
+    | [Gaussian broadening Gaussian width law](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-law) | <code>_edi_instrument_profile.broad_gauss_law</code> |
+    | [Lorentzian broadening Lorentzian width law](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-law) | <code>_edi_instrument_profile.broad_lorentz_law</code> |
+    | [Resolution](https://easydiffraction.org/physics/parameters/#instrument-profile-kind) | <code>_edi_instrument_profile.kind</code> |
+
+    **[<span class="ed-reference-icon" data-reference-category="microstructure" aria-hidden="true">&#63007;</span> Microstructure](https://easydiffraction.org/physics/parameters/#microstructure)**
+
+    | Parameter or field | CIF name |
+    | --- | --- |
+    | [Ξ size](https://easydiffraction.org/physics/parameters/#microstructure-size-mixing) | <code>_edi_microstructure.size_mixing</code> |
+    | [Ξ strain](https://easydiffraction.org/physics/parameters/#microstructure-strain-mixing) | <code>_edi_microstructure.strain_mixing</code> |
+    | [Size G](https://easydiffraction.org/physics/parameters/#microstructure-size-gauss) | <code>_edi_microstructure.size_gauss</code> |
+    | [Strain G](https://easydiffraction.org/physics/parameters/#microstructure-strain-gauss) | <code>_edi_microstructure.strain_gauss</code> |
+    | [Size L](https://easydiffraction.org/physics/parameters/#microstructure-size-lorentz) | <code>_edi_microstructure.size_lorentz</code> |
+    | [Strain L](https://easydiffraction.org/physics/parameters/#microstructure-strain-lorentz) | <code>_edi_microstructure.strain_lorentz</code> |
+    | [Structure](https://easydiffraction.org/physics/parameters/#microstructure-structure-id) | <code>_edi_microstructure.structure_id</code> |
+    | [Size model](https://easydiffraction.org/physics/parameters/#microstructure-size-model) | <code>_edi_microstructure.size_model</code> |
+    | [Ellipsoid form](https://easydiffraction.org/physics/parameters/#microstructure-size-ellipsoid-form) | <code>_edi_microstructure.size_ellipsoid_form</code> |
+    | [Axial form](https://easydiffraction.org/physics/parameters/#microstructure-size-axial-form) | <code>_edi_microstructure.size_axial_form</code> |
+    | [Strain model](https://easydiffraction.org/physics/parameters/#microstructure-strain-model) | <code>_edi_microstructure.strain_model</code> |
+    | [H](https://easydiffraction.org/physics/parameters/#microstructure-size-index-h) | <code>_edi_microstructure.size_index_h</code> |
+    | [K](https://easydiffraction.org/physics/parameters/#microstructure-size-index-k) | <code>_edi_microstructure.size_index_k</code> |
+    | [L](https://easydiffraction.org/physics/parameters/#microstructure-size-index-l) | <code>_edi_microstructure.size_index_l</code> |
+
+    **[<span class="ed-reference-icon" data-reference-category="microstructure-size-coefficient" aria-hidden="true">&#63007;</span> Size coefficient](https://easydiffraction.org/physics/parameters/#microstructure-size-coefficient)**
+
+    | Parameter or field | CIF name |
+    | --- | --- |
+    | [Value](https://easydiffraction.org/physics/parameters/#microstructure-size-coefficient-value) | <code>_edi_microstructure_size_coefficient.value</code> |
+    | [Structure](https://easydiffraction.org/physics/parameters/#microstructure-size-coefficient-structure-id) | <code>_edi_microstructure_size_coefficient.structure_id</code> |
+    | [Basis label](https://easydiffraction.org/physics/parameters/#microstructure-size-coefficient-basis-label) | <code>_edi_microstructure_size_coefficient.basis_label</code> |
+
+    **[<span class="ed-reference-icon" data-reference-category="microstructure-strain-coefficient" aria-hidden="true">&#63007;</span> Strain coefficient](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient)**
+
+    | Parameter or field | CIF name |
+    | --- | --- |
+    | [Value](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient-value) | <code>_edi_microstructure_strain_coefficient.value</code> |
+    | [Structure](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient-structure-id) | <code>_edi_microstructure_strain_coefficient.structure_id</code> |
+    | [Basis label](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient-basis-label) | <code>_edi_microstructure_strain_coefficient.basis_label</code> |
+
+    **[<span class="ed-reference-icon" data-reference-category="microstructure-shape" aria-hidden="true">&#63007;</span> Crystallite shape](https://easydiffraction.org/physics/parameters/#microstructure-shape)**
+
+    | Parameter or field | CIF name |
+    | --- | --- |
+    | [L₁](https://easydiffraction.org/physics/parameters/#microstructure-shape-length-1) | <code>_edi_microstructure_shape.length_1</code> |
+    | [L₂](https://easydiffraction.org/physics/parameters/#microstructure-shape-length-2) | <code>_edi_microstructure_shape.length_2</code> |
+    | [L₃](https://easydiffraction.org/physics/parameters/#microstructure-shape-length-3) | <code>_edi_microstructure_shape.length_3</code> |
+    | [Φ₁](https://easydiffraction.org/physics/parameters/#microstructure-shape-angle-1) | <code>_edi_microstructure_shape.angle_1</code> |
+    | [Φ₂](https://easydiffraction.org/physics/parameters/#microstructure-shape-angle-2) | <code>_edi_microstructure_shape.angle_2</code> |
+    | [Φ₃](https://easydiffraction.org/physics/parameters/#microstructure-shape-angle-3) | <code>_edi_microstructure_shape.angle_3</code> |
+    | [Τ](https://easydiffraction.org/physics/parameters/#microstructure-shape-size-tau) | <code>_edi_microstructure_shape.size_tau</code> |
+    | [Structure](https://easydiffraction.org/physics/parameters/#microstructure-shape-structure-id) | <code>_edi_microstructure_shape.structure_id</code> |
+    | [V](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-volume) | <code>_edi_microstructure_shape.crystallite_volume</code> |
+    | [D sphere](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-diameter) | <code>_edi_microstructure_shape.crystallite_diameter</code> |
+    | [LVol 1](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-lvol-1) | <code>_edi_microstructure_shape.crystallite_lvol_1</code> |
+    | [LArea 1](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-larea-1) | <code>_edi_microstructure_shape.crystallite_larea_1</code> |
+    | [LVol 2](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-lvol-2) | <code>_edi_microstructure_shape.crystallite_lvol_2</code> |
+    | [LArea 2](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-larea-2) | <code>_edi_microstructure_shape.crystallite_larea_2</code> |
+    | [LVol 3](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-lvol-3) | <code>_edi_microstructure_shape.crystallite_lvol_3</code> |
+    | [LArea 3](https://easydiffraction.org/physics/parameters/#microstructure-shape-crystallite-larea-3) | <code>_edi_microstructure_shape.crystallite_larea_3</code> |
+    | [Shape](https://easydiffraction.org/physics/parameters/#microstructure-shape-shape) | <code>_edi_microstructure_shape.shape</code> |
+    | [Shape axis](https://easydiffraction.org/physics/parameters/#microstructure-shape-shape-axis) | <code>_edi_microstructure_shape.shape_axis</code> |
 
     **[<span class="ed-reference-icon" data-reference-category="excluded-region" aria-hidden="true">&#61741;</span> Excluded region](https://easydiffraction.org/physics/parameters/#excluded-region)**
 
@@ -1420,6 +1734,8 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
     | [Structure](https://easydiffraction.org/physics/parameters/#linked-structure-structure-id) | <code>_pd_phase_block.id</code><details><summary>Accepted aliases</summary><code>_pd_phase_block_id</code><br><code>_easydiffraction_sc_crystal_block.id</code><br><code>_sc_crystal_block.id</code></details> |
     | [Enabled](https://easydiffraction.org/physics/parameters/#linked-structure-enabled) | <code>_edi_linked_structure.enabled</code> |
     | [Phase mass fraction](https://easydiffraction.org/physics/parameters/#linked-structure-weight-fraction) | <code>_edi_linked_structure.weight_fraction</code> |
+    | [Mode](https://easydiffraction.org/physics/parameters/#linked-structure-magnetic-d-min-mode) | <code>_edi_linked_structure.magnetic_d_min_mode</code> |
+    | [Min d](https://easydiffraction.org/physics/parameters/#linked-structure-magnetic-d-min) | <code>_edi_linked_structure.magnetic_d_min</code> |
 
     **[<span class="ed-reference-icon" data-reference-category="absorption" aria-hidden="true">&#61507;</span> Absorption](https://easydiffraction.org/physics/parameters/#absorption)**
 

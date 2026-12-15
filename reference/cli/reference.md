@@ -34,7 +34,7 @@ python -m edi fit PROJECT [--output DIR] [--dry]
     [--verbosity off|compact|full] [--report human|machine] [--stream]
 ```
 
-Default output is the human report at compact verbosity. A successful fit normally saves its folder. `--dry` executes without writing; a zip requires `--output DIR` to retain results. [Full guide](https://easydiffraction.org/cli/fit/).
+Default output is the human report at compact verbosity. A successful fit normally saves its folder, or with `python -m edi` the `.h5` file it was given. `--dry` executes without writing; a zip requires `--output DIR` to retain results. [Full guide](https://easydiffraction.org/cli/fit/).
 
 ## Calculate
 
@@ -43,7 +43,7 @@ python -m edi calc PROJECT [--output DIR] [--dry]
     [--verbosity off|compact|full] [--report machine|human]
 ```
 
-Default output is the machine report at compact verbosity. The project supplies its grid and model. [Full guide](https://easydiffraction.org/cli/calculate/).
+Default output is the machine report at compact verbosity. The project supplies its grid and model. A powder `.h5` needs `--output DIR` or `--dry`; a single-crystal-only `.h5` is saved back without them. [Full guide](https://easydiffraction.org/cli/calculate/).
 
 ## Report
 

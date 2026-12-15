@@ -1,6 +1,6 @@
 Canonical page: https://easydiffraction.org/python/results/
 
-# :fa5-calculator: Read the result
+# :ed-calculate: Read the result
 
 Inspect the pattern, parameter values and uncertainties together. Agreement factors summarize a fit; they do not replace a scientific assessment of the model.
 

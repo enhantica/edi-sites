@@ -1,6 +1,6 @@
 Canonical page: https://easydiffraction.org/user-guide/analysis-workflow/structure/
 
-# :fa5-layer-group: Structure
+# :ed-structure: Structure
 
 A structure describes a crystalline phase used to calculate diffraction. It combines a symmetry setting, unit-cell geometry and atom sites. It can be imported from a structural CIF or assembled from crystallographic information.
 
@@ -25,6 +25,27 @@ A symmetry-related value is not an additional independent fitting direction. A t
 | Wyckoff position | Describes the site's symmetry position | Restrictions on coordinates and site multiplicity |
 
 Keep the [displacement convention](https://easydiffraction.org/physics/displacement/) used by the source structure; quantities expressed with different conventions should not be compared by name alone. Use [parameters](https://easydiffraction.org/user-guide/parameters/) for free/fixed values, uncertainty and constraints.
+
+## Calculation method {#calculation-method}
+
+Each structure has a calculation method. It says where the intensity of each reflection comes from.
+
+| Method | Needs | Gives | Use it to |
+| --- | --- | --- | --- |
+| Rietveld, the default | Cell, space group, atom sites with displacements (and moments), peak profile, background | The structure, phase scales, weight fractions and R Bragg | Fit the structure |
+| Le Bail | Cell, space group, peak profile, background | The cell, profile and background, and one intensity per reflection without an s.u. | Settle the cell and profile before Rietveld; test a space group or a propagation vector |
+| Pawley | The same as Le Bail | The same, with an s.u. for every fitted intensity (held ones have none) | Extract intensities with their uncertainties, for example for structure solution |
+
+Le Bail shares the measured counts out between the reflections after each fit step. It is fast and stable, but its intensities have no uncertainties. Pawley fits every intensity as a parameter. That gives uncertainties, but it is slower and less stable where peaks overlap; no intensity goes below zero. Neither method gives a phase scale, weight fractions or R Bragg. One case differs: when every Pawley intensity of a structure in an experiment is held, as for a FullProf phase with fixed relative intensities (`Jbt=3`), the intensities stay at their values, F² converted from the file with no s.u., and the phase scale can be fitted instead when it is free; see [projects from other programs](https://easydiffraction.org/user-guide/data-formats/#other-programs).
+
+A good way to start on a new pattern:
+
+1. Load the structure, for example from a CIF with its atoms.
+2. Switch it to **Le Bail** and fit the cell, peak profile, background and zero.
+3. Switch back to **Rietveld**. Every atom, displacement and moment from the CIF is still there, and the phase scale gets a new start from the pattern.
+4. Free the atoms you want and continue the fit from the Le Bail cell and profile.
+
+Under Le Bail or Pawley the atoms stay saved with the structure, free marks included, and the fit leaves them out. A structure without atoms can be fitted with Le Bail or Pawley too. The method applies to powder diffraction only. Each experiment keeps its own intensities, also in a joint fit, and a sequential scan carries them from one dataset to the next. The method is saved in the structure block as `_structure.calc_method`, only when it is not Rietveld, and the intensities in the experiment file, where they start the next fit.
 
 ## A structure file
 
@@ -67,4 +88,4 @@ A project may contain several structures. An experiment links the structures tha
 
 Check which phases should contribute and whether their links are enabled. Structural quantities describe the sample; background and peak-profile terms belong to the experiment even though they also affect the calculated pattern.
 
-Edit structures in the [<span class="ed-interface-icons" aria-hidden="true">:fa5-desktop:</span> <span class="ed-icon-text">Application</span>](https://easydiffraction.org/application/structure/structures/){ .ed-interface-link .ed-icon-label } or [<span class="ed-interface-icons" aria-hidden="true">:simple-python:</span> <span class="ed-icon-text">Python</span>](https://easydiffraction.org/python/structures/){ .ed-interface-link .ed-icon-label }, then [calculate the saved model from Command line](https://easydiffraction.org/cli/calculate/).
+Edit structures in the [<span class="ed-interface-icons" aria-hidden="true">:ed-graphics:</span> <span class="ed-icon-text">Application</span>](https://easydiffraction.org/application/structure/structures/){ .ed-interface-link .ed-icon-label } or [<span class="ed-interface-icons" aria-hidden="true">:simple-python:</span> <span class="ed-icon-text">Python</span>](https://easydiffraction.org/python/structures/){ .ed-interface-link .ed-icon-label }, then [calculate the saved model from Command line](https://easydiffraction.org/cli/calculate/).

@@ -1,6 +1,6 @@
 Canonical page: https://easydiffraction.org/cli/calculate/
 
-# :fa5-calculator: Calculate a project
+# :ed-calculate: Calculate a project
 
 `calc` predicts the data from the current model. It does not optimize parameters, and it can run a complete simulation project without measured observations.
 
@@ -45,7 +45,7 @@ The calculation still runs and reports its result. The project's files stay unch
     python -m edi calc project.zip --output calculated-project
     ```
 
-A zip input is never rewritten by the calculation command. Without `--output`, it runs without retaining its changes and warns accordingly. [Files and output](https://easydiffraction.org/cli/files/) describes the input forms.
+A zip input is never rewritten by the calculation command. Without `--output`, it runs without retaining its changes and warns accordingly. A NeXus `.h5` input of a powder project needs `--output DIR` or `--dry`; a single-crystal-only `.h5` is saved back into the file unless one of them is given. [Files and output](https://easydiffraction.org/cli/files/) describes the input forms.
 
 ## Select the report channel
 
