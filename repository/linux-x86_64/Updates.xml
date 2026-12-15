@@ -6,8 +6,8 @@
   <Name>org.easydiffraction.app</Name>
   <DisplayName>EasyDiffraction</DisplayName>
   <Description>Calculate diffraction patterns and fit a structural model to your data.</Description>
-  <Version>26.18</Version>
-  <ReleaseDate>2026-12-01</ReleaseDate>
+  <Version>26.19</Version>
+  <ReleaseDate>2026-12-15</ReleaseDate>
   <Default>true</Default>
   <ForcedInstallation>true</ForcedInstallation>
   <RequiresAdminRights>false</RequiresAdminRights>
@@ -15,89 +15,89 @@
   <SortingPriority>200</SortingPriority>
   <Script>installscript.qs</Script>
   <Dependencies>org.easydiffraction.app.maintenancetool</Dependencies>
-  <UpdateFile CompressedSize="87067236" OS="Any" UncompressedSize="342406662"/>
-  <ContentSha1>dc56e02f1e086af108f346b4a9574c408790b097</ContentSha1>
+  <UpdateFile CompressedSize="95528931" OS="Any" UncompressedSize="374854398"/>
+  <ContentSha1>9bef894ba14f8ed8f5c8ab7cf0260a643bc872c8</ContentSha1>
   <DownloadableArchives>bin.7z,lib.7z,libexec.7z,share.7z,content.7z</DownloadableArchives>
-  <SHA1>080b39607ea3389b1ad784bb22f923ebd523fd7b</SHA1>
+  <SHA1>a6c8dcc780059398cb47f3fd47a85929fea55965</SHA1>
  </PackageUpdate>
  <PackageUpdate>
   <Name>org.easydiffraction.app.assistant</Name>
-  <DisplayName>ChatGPT</DisplayName>
+  <DisplayName>AI assistant: ChatGPT</DisplayName>
   <Description>Optional runtime for the ChatGPT assistant in EasyDiffraction.</Description>
-  <Version>26.18</Version>
-  <ReleaseDate>2026-12-01</ReleaseDate>
+  <Version>26.19</Version>
+  <ReleaseDate>2026-12-15</ReleaseDate>
   <Dependencies>org.easydiffraction.app</Dependencies>
   <Default>false</Default>
   <RequiresAdminRights>false</RequiresAdminRights>
   <Replaces>org.easyscience.edi.assistant</Replaces>
   <SortingPriority>100</SortingPriority>
   <Script>assistantscript.qs</Script>
-  <UpdateFile CompressedSize="76393873" OS="Any" UncompressedSize="307823758"/>
-  <ContentSha1>57645395d80396b524745af8552b7a1588c10f0a</ContentSha1>
+  <UpdateFile CompressedSize="104893038" OS="Any" UncompressedSize="402776336"/>
+  <ContentSha1>1c33a9e99670fad268048930621d0457a52ecbe4</ContentSha1>
   <DownloadableArchives>libexec.7z,content.7z</DownloadableArchives>
   <UserInterfaces>AssistantForm.ui,ProgressForm.ui,DoneForm.ui</UserInterfaces>
-  <SHA1>dbc2a811733eeb55b769be9b12ca21bfa6d7eff4</SHA1>
+  <SHA1>d806c39bf5ef6a95d66d1d7f6af59167b9567428</SHA1>
  </PackageUpdate>
  <PackageUpdate>
   <Name>org.easydiffraction.app.claude</Name>
-  <DisplayName>Claude</DisplayName>
+  <DisplayName>AI assistant: Claude</DisplayName>
   <Description>Optional runtime for the Claude assistant in EasyDiffraction.</Description>
-  <Version>26.18</Version>
-  <ReleaseDate>2026-12-01</ReleaseDate>
+  <Version>26.19</Version>
+  <ReleaseDate>2026-12-15</ReleaseDate>
   <Dependencies>org.easydiffraction.app</Dependencies>
   <Default>false</Default>
   <RequiresAdminRights>false</RequiresAdminRights>
   <SortingPriority>90</SortingPriority>
-  <UpdateFile CompressedSize="124393934" OS="Any" UncompressedSize="371430668"/>
-  <ContentSha1>18cfa59f431914c705acfde16d30dfb2aac5dec8</ContentSha1>
+  <UpdateFile CompressedSize="124393933" OS="Any" UncompressedSize="371430668"/>
+  <ContentSha1>5b6b9d233b41802d66542005511b4c2780a9bb8c</ContentSha1>
   <DownloadableArchives>libexec.7z,content.7z</DownloadableArchives>
-  <SHA1>a96c36212d00f274b33e862b448cc4908f0dce42</SHA1>
+  <SHA1>a5c8f083937a90f27c4a8b6a13524f55759cebf5</SHA1>
  </PackageUpdate>
  <PackageUpdate>
   <Name>org.easydiffraction.app.copilot</Name>
-  <DisplayName>GitHub Copilot</DisplayName>
+  <DisplayName>AI assistant: GitHub Copilot</DisplayName>
   <Description>Optional runtime for the GitHub Copilot assistant in EasyDiffraction.</Description>
-  <Version>26.18</Version>
-  <ReleaseDate>2026-12-01</ReleaseDate>
+  <Version>26.19</Version>
+  <ReleaseDate>2026-12-15</ReleaseDate>
   <Dependencies>org.easydiffraction.app</Dependencies>
   <Default>false</Default>
   <RequiresAdminRights>false</RequiresAdminRights>
   <SortingPriority>80</SortingPriority>
-  <UpdateFile CompressedSize="151806953" OS="Any" UncompressedSize="233594614"/>
-  <ContentSha1>af20fb3c952315a973167647b2bbb043d62c30ed</ContentSha1>
+  <UpdateFile CompressedSize="151806951" OS="Any" UncompressedSize="233594614"/>
+  <ContentSha1>eb0d7b3014544a5dfede6862031584ae847f5279</ContentSha1>
   <DownloadableArchives>libexec.7z,content.7z</DownloadableArchives>
-  <SHA1>eecdfa0d9349f4867b294398e0772c5aad73b7d1</SHA1>
+  <SHA1>c510e646707757eef28d1d3bd2e397f7652d10f2</SHA1>
  </PackageUpdate>
  <PackageUpdate>
   <Name>org.easydiffraction.app.maintenancetool</Name>
   <DisplayName>Maintenance tool</DisplayName>
   <Description>Updates and removes EasyDiffraction.</Description>
-  <Version>26.18</Version>
-  <ReleaseDate>2026-12-01</ReleaseDate>
+  <Version>26.19</Version>
+  <ReleaseDate>2026-12-15</ReleaseDate>
   <Virtual>true</Virtual>
   <ForcedInstallation>true</ForcedInstallation>
   <RequiresAdminRights>false</RequiresAdminRights>
   <Replaces>org.easyscience.edi.maintenancetool</Replaces>
   <SortingPriority>150</SortingPriority>
   <Script>maintenancescript.qs</Script>
-  <UpdateFile CompressedSize="3788737" OS="Any" UncompressedSize="12398469"/>
-  <ContentSha1>954b42dcc2601bd087620f0952b4950a3d5acd76</ContentSha1>
+  <UpdateFile CompressedSize="3788754" OS="Any" UncompressedSize="12398469"/>
+  <ContentSha1>528d4c618a9f58246e571ef2489fc64efaaa8a3c</ContentSha1>
   <DownloadableArchives>maintenance-update.7z</DownloadableArchives>
-  <SHA1>d30446962774ced433ac85523e26fcaef2acae78</SHA1>
+  <SHA1>43e7d42b849bfc4f0c74362b5b6f0d23e85b8e29</SHA1>
  </PackageUpdate>
  <PackageUpdate>
   <Name>org.easydiffraction.app.voice</Name>
-  <DisplayName>Voice input for AI assistant</DisplayName>
+  <DisplayName>Voice input for AI assistants</DisplayName>
   <Description>Speech recognition on this computer for the AI assistant.</Description>
-  <Version>26.18</Version>
-  <ReleaseDate>2026-12-01</ReleaseDate>
+  <Version>26.19</Version>
+  <ReleaseDate>2026-12-15</ReleaseDate>
   <Dependencies>org.easydiffraction.app</Dependencies>
   <Default>false</Default>
   <RequiresAdminRights>false</RequiresAdminRights>
   <SortingPriority>70</SortingPriority>
-  <UpdateFile CompressedSize="180452499" OS="Any" UncompressedSize="190971445"/>
-  <ContentSha1>850f7dc87a96561389de68e982c7a0736a0165b5</ContentSha1>
+  <UpdateFile CompressedSize="180452502" OS="Any" UncompressedSize="190971445"/>
+  <ContentSha1>aee4d1f249926d67959738a5542e9bf0e531421a</ContentSha1>
   <DownloadableArchives>share.7z,content.7z</DownloadableArchives>
-  <SHA1>93fe58eca8383dba062030edee7aeaf80e4022e8</SHA1>
+  <SHA1>caea141f597e47070eb232e0acb22060d9e4b038</SHA1>
  </PackageUpdate>
 </Updates>
