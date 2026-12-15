@@ -26,6 +26,9 @@ Each surface lists only its own column: the application's About window reads thi
 | nanobind | 2.13.0 | BSD-3-Clause | — | — | compiled in | — | the Python bindings, compiled into the Python extension |
 | robin-map |  | MIT | — | — | compiled in | — | the hash map inside nanobind, compiled into the Python extension |
 | miniz | 3.0.2 | MIT | compiled in | compiled in | compiled in | compiled in | reads and writes project .zip archives, compiled into edi's core |
+| HDF5 | 2.2.0 | BSD-3-Clause | compiled in | compiled in | compiled in | compiled in | reads and writes NeXus and HDF5 files, built from source and compiled into edi's core |
+| HighFive | 3.3.0 | BSL-1.0 | compiled in | compiled in | compiled in | compiled in | the C++ headers edi reads HDF5 through, compiled into edi's core |
+| zlib | 1.3.2 | Zlib | compiled in | compiled in | compiled in | compiled in | compressed HDF5 datasets, compiled into edi's core with HDF5 |
 | JKQTMathText / JKQTCommon | 5.0.0 (9e9f0af8) | LGPL-2.1-or-later | linked | — | — | — | native assistant equation layout and generated images; only MathText/Common |
 | Emscripten runtime | 4.0.7 | MIT AND Apache-2.0 WITH LLVM-exception | — | compiled in | — | — | the C and C++ runtime of the web build (Emscripten's libc from musl, libc++ and libc++abi from LLVM) |
 
@@ -54,15 +57,14 @@ transitive attribution, corresponding-source delivery or platform installer qual
 
 | Component | Version | Licence | Desktop app | Web app | Python package | CLI | In edi |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| OpenAI Codex | 0.162.1 | Apache-2.0 | bundled | — | — | — | official app-server and code-mode host in the desktop runtime package |
+| OpenAI Codex | 0.172.0 | Apache-2.0 | bundled | — | — | — | official app-server, exec-server and code-mode host in the desktop runtime package |
 | jwt-cpp | 0.7.2 | MIT | compiled in | — | — | — | native OpenID signature validation; headers in third_party/jwt-cpp |
 | picojson | bundled with jwt-cpp 0.7.2 | BSD-2-Clause | compiled in | — | — | — | the JSON adapter included with jwt-cpp |
 | ripgrep | 15.2.0 | MIT OR Unlicense | bundled | — | — | — | the official runtime package's rg executable, used under MIT |
-| zsh | 77045ef | Zsh | bundled | — | — | — | the official runtime package's patched shell helper; source and patch in data/assistant/runtime/PROVENANCE.md |
-| bubblewrap | vendored at Codex 092d3acd | LGPL-2.0-or-later | bundled (Linux) | — | — | — | the Linux runtime package's sandbox helper; corresponding-source delivery remains a release obligation |
-| rusty-V8 | 150.4.0 | MIT | bundled | — | — | — | Deno Rust bindings embedded in the code-mode host |
-| V8 (Codex code-mode host) | ac1e2398 | BSD-3-Clause AND additional notices | bundled | — | — | — | the V8 engine embedded in the code-mode host; distinct from Qt V8 |
-| ICU data (deno_core_icudata) | 0.77.0 / ee5f27ad | Unicode-3.0 AND additional notices | bundled | — | — | — | the ICU data embedded in the code-mode host via deno_core_icudata |
+| bubblewrap | vendored at Codex 3d86e43 | LGPL-2.0-or-later | bundled (Linux) | — | — | — | the Linux runtime package's sandbox helper; corresponding-source delivery remains a release obligation |
+| rusty-V8 | 152.2.0 | MIT | bundled | — | — | — | Deno Rust bindings embedded in the code-mode host |
+| V8 (Codex code-mode host) | c4ca1ecc | BSD-3-Clause AND additional notices | bundled | — | — | — | the V8 engine embedded in the code-mode host; distinct from Qt V8 |
+| ICU data (deno_core_icudata) | 0.78.0 / d578f2e8 | Unicode-3.0 AND additional notices | bundled | — | — | — | the ICU data embedded in the code-mode host via deno_core_icudata |
 | Claude Code | 2.1.326 | LicenseRef-Anthropic-terms | bundled | — | — | — | Anthropic's runtime for the Claude assistant, shipped unmodified |
 | GitHub Copilot CLI | 1.0.116 | LicenseRef-GitHub-Copilot-CLI | bundled | — | — | — | GitHub's runtime for the GitHub Copilot assistant, shipped unmodified |
 
@@ -133,7 +135,7 @@ The desktop app links these as shared libraries; the web build compiles Qt's own
 | Encode Sans |  | OFL-1.1 | bundled | bundled | — | — | fit summary arrow, bundled |
 | Noto Sans, Noto Sans Mono |  | OFL-1.1 | bundled | bundled | — | — | interface fonts, bundled |
 | Baloo 2 |  | OFL-1.1 | bundled | bundled | — | — | the wordmark font, bundled |
-| Font Awesome Free |  | OFL-1.1 AND CC-BY-4.0 | bundled | bundled | — | — | icons: the font under OFL-1.1, the icon designs under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); seven designs also draw the HTML report's structure view buttons |
+| Font Awesome Free |  | OFL-1.1 AND CC-BY-4.0 | bundled | bundled | — | — | icons: the font under OFL-1.1, the icon designs under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); seven designs also draw the HTML report's structure view button; two (link, equals) are cut into the Edi Sans value badgess |
 
 ## Acknowledgements
 
