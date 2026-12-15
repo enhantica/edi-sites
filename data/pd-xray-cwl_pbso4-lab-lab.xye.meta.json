@@ -7,7 +7,7 @@
  ],
  "formula": "O Pb S",
  "name": "PbSO₄ [Pnma]",
- "description": "Rietveld round-robin data · Cu Kα doublet · Bérar-Baldinozzi asymmetry",
+ "description": "Lead sulfate · Lab X-ray powder data · Peak asymmetry fit",
  "radiation": "xray",
  "technique": "powder constant wavelength",
  "source": "EasyDiffraction"

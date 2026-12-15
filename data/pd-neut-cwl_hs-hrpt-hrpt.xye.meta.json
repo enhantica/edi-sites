@@ -8,7 +8,7 @@
  ],
  "formula": "Cl Cu O Zn",
  "name": "ZnCu₃(OD)₆Cl₂ [R-3m]",
- "description": "Herbertsmithite · Deuterated kagome antiferromagnet · Bérar-Baldinozzi asymmetry",
+ "description": "Herbertsmithite · Neutron powder data · Peak asymmetry fit",
  "radiation": "neutron",
  "technique": "powder constant wavelength",
  "instrument": "HRPT",

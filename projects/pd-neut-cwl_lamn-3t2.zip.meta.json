@@ -1,0 +1,14 @@
+{
+ "id": "pd-neut-cwl_lamn-3t2",
+ "elements": [
+  "La",
+  "Mn",
+  "O"
+ ],
+ "formula": "La Mn O",
+ "name": "LaMnO₃ [Pbnm]",
+ "description": "Perovskite manganite · Size and strain · Stephens anisotropic strain",
+ "radiation": "neutron",
+ "technique": "powder constant wavelength",
+ "source": "EasyDiffraction"
+}

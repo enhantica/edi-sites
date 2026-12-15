@@ -1,0 +1,16 @@
+{
+ "id": "pd-neut-cwl_cosio-d20_scan-213f-scan-files",
+ "elements": [
+  "Co",
+  "O",
+  "Si"
+ ],
+ "formula": "Co O Si",
+ "name": "Co₂SiO₄ [Pnma.1]",
+ "description": "Olivine · 213 cooling patterns · Magnetic fit in sequence",
+ "radiation": "neutron",
+ "technique": "powder constant wavelength",
+ "instrument": "D20",
+ "facility": "ILL",
+ "source": "EasyDiffraction"
+}

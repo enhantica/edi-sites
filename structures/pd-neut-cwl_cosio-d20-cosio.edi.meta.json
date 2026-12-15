@@ -1,6 +1,6 @@
 {
  "id": "pd-neut-cwl_cosio-d20-cosio",
  "name": "Co₂SiO₄ [Pnma]",
- "description": "Olivine · Coordinates, displacements and oxygen occupancies",
+ "description": "Olivine · Neutron powder data · Atom positions and site filling",
  "source": "EasyDiffraction"
 }

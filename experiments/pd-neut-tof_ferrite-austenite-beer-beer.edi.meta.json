@@ -1,0 +1,18 @@
+{
+ "id": "pd-neut-tof_ferrite-austenite-beer-beer",
+ "structures": [
+  "pd-neut-tof_ferrite-austenite-beer-ferrite",
+  "pd-neut-tof_ferrite-austenite-beer-austenite"
+ ],
+ "elements": [
+  "Fe"
+ ],
+ "formula": "Fe",
+ "name": "Ferrite [Im-3m] / Austenite [Fm-3m]",
+ "description": "Duplex steel · 2 simulated neutron banks · Joint calibration",
+ "radiation": "neutron",
+ "technique": "powder time-of-flight",
+ "instrument": "BEER",
+ "facility": "ESS",
+ "source": "EasyDiffraction"
+}

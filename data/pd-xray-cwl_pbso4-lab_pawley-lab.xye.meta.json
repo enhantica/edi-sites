@@ -1,0 +1,8 @@
+{
+ "id": "pd-xray-cwl_pbso4-lab_pawley-lab-data",
+ "name": "PbSO₄ [Pnma]",
+ "description": "Rietveld round-robin data · Pawley fit · Cell and space group, no atoms",
+ "radiation": "xray",
+ "technique": "powder constant wavelength",
+ "source": "EasyDiffraction"
+}

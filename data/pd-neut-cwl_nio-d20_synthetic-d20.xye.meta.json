@@ -6,7 +6,7 @@
  ],
  "formula": "Ni O",
  "name": "NiO [C_c2/c]",
- "description": "Simulated pattern · Type IV magnetic structure, k = (½, ½, ½)",
+ "description": "Magnetic nickel oxide · Simulated neutron data · Magnetic moment fit",
  "radiation": "neutron",
  "technique": "powder constant wavelength",
  "instrument": "D20",

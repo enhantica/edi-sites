@@ -1,6 +1,6 @@
 {
  "id": "pd-xray-cwl_pbso4-lab-pbso4",
  "name": "PbSO₄ [Pnma]",
- "description": "Rietveld round-robin data · Cu Kα doublet · Bérar-Baldinozzi asymmetry",
+ "description": "Lead sulfate · Lab X-ray powder data · Peak asymmetry fit",
  "source": "EasyDiffraction"
 }

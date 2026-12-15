@@ -9,7 +9,7 @@
  ],
  "formula": "C H N O S",
  "name": "Taurine [P2₁/c]",
- "description": "Single crystal · Time of flight · Six datasets · Anisotropic displacements",
+ "description": "Taurine crystal · 6 time-of-flight sets · Joint atom motion fit",
  "radiation": "neutron",
  "technique": "single crystal time-of-flight",
  "instrument": "SENJU",

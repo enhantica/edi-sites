@@ -9,7 +9,7 @@
  ],
  "formula": "Ba Co La O Si",
  "name": "La₀.₅Ba₀.₅CoO₃ [Pm-3m] / Silicon [Fd-3m]",
- "description": "2 phases · Simulated TOF pattern · Jorgensen profile",
+ "description": "Perovskite and silicon · Simulated time-of-flight data · 2-phase fit",
  "radiation": "neutron",
  "technique": "powder time-of-flight",
  "instrument": "McStas",

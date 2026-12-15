@@ -7,7 +7,7 @@
  ],
  "formula": "Co O Si",
  "name": "Co₂SiO₄ [Pnma.1]",
- "description": "Olivine at 2.3 K · Magnetic structure, k = 0",
+ "description": "Olivine at 2.3 K · Neutron powder data · Magnetic structure fit",
  "radiation": "neutron",
  "technique": "powder constant wavelength",
  "instrument": "D20",

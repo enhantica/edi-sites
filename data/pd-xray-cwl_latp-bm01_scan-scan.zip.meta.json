@@ -9,7 +9,7 @@
  ],
  "formula": "Al Li O P Ti",
  "name": "LATP [R-3c] / AlPO₄ [C222₁] / AlPO₄ [P6₃mc]",
- "description": "3 phases · 73 synchrotron patterns · Linked displacement parameters",
+ "description": "3 phosphate phases · 73 X-ray patterns · Linked atom motion fit",
  "radiation": "xray",
  "technique": "powder constant wavelength",
  "instrument": "BM01",

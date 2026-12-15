@@ -13,7 +13,7 @@
  ],
  "formula": "Co Cr Cu Fe La Mn Ni O Ti",
  "name": "La(Ti,Cr,Mn,Fe,Co,Ni,Cu)O₃ [Pnma]",
- "description": "High-entropy perovskite · Seven cations on one site · Synchrotron X-ray",
+ "description": "7 metals share 1 site · Synchrotron X-rays · Fit of atom positions",
  "radiation": "xray",
  "technique": "powder constant wavelength",
  "instrument": "P02.1",

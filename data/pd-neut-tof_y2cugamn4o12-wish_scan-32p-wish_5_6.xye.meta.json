@@ -1,0 +1,18 @@
+{
+ "id": "pd-neut-tof_y2cugamn4o12-wish_scan-32p-wish_5_6-data",
+ "elements": [
+  "Cu",
+  "Ga",
+  "Mn",
+  "O",
+  "Y"
+ ],
+ "formula": "Cu Ga Mn O Y",
+ "name": "Y₂CuGaMn₄O₁₂ [P4₂/nm′c′]",
+ "description": "Magnetic oxide · 32 temperatures × 4 banks · Joint fits",
+ "radiation": "neutron",
+ "technique": "powder time-of-flight",
+ "instrument": "WISH",
+ "facility": "ISIS",
+ "source": "EasyDiffraction"
+}

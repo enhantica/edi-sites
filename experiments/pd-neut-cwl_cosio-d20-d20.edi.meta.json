@@ -10,7 +10,7 @@
  ],
  "formula": "Co O Si",
  "name": "Co₂SiO₄ [Pnma]",
- "description": "Olivine · Coordinates, displacements and oxygen occupancies",
+ "description": "Olivine · Neutron powder data · Atom positions and site filling",
  "radiation": "neutron",
  "technique": "powder constant wavelength",
  "instrument": "D20",

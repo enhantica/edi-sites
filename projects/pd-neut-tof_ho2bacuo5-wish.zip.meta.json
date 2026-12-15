@@ -8,7 +8,7 @@
  ],
  "formula": "Ba Cu Ho O",
  "name": "Ho₂BaCuO₅ [P2₁'/c] / Ho₂O₃ [Ia-3]",
- "description": "Four detector bank pairs fitted jointly · Magnetic and displacive symmetry-mode amplitudes · FullProf's example",
+ "description": "2 oxides · 4 neutron bank pairs · Joint fit of moments and shifts",
  "radiation": "neutron",
  "technique": "powder time-of-flight",
  "instrument": "WISH",

@@ -8,7 +8,7 @@
  ],
  "formula": "Ba Co La O",
  "name": "La₀.₅Ba₀.₅CoO₃ [Pm-3m]",
- "description": "Cubic perovskite · Simulated pattern without measured data",
+ "description": "Cubic perovskite · No measured data · Simulated neutron pattern",
  "radiation": "neutron",
  "technique": "powder constant wavelength",
  "instrument": "HRPT",

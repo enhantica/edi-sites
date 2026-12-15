@@ -11,7 +11,7 @@
  ],
  "formula": "Al O Y",
  "name": "YAlO₃ [Pbnm] / Al₂O₃ [R-3c]",
- "description": "2 phases at 3 K · Shared Bérar-Baldinozzi profile · Cylinder absorption",
+ "description": "2 phases at 3 K · Neutron powder data · Shared peak shape fit",
  "radiation": "neutron",
  "technique": "powder constant wavelength",
  "instrument": "SPODI",

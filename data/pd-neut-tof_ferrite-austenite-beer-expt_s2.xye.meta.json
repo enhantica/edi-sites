@@ -5,7 +5,7 @@
  ],
  "formula": "Fe",
  "name": "Ferrite [Im-3m] / Austenite [Fm-3m]",
- "description": "Instrument calibration · 2 McStas-simulated banks fitted jointly · Per-bank zero and resolution",
+ "description": "Duplex steel · 2 simulated neutron banks · Joint calibration",
  "radiation": "neutron",
  "technique": "powder time-of-flight",
  "instrument": "BEER",
