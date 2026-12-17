@@ -140,7 +140,7 @@ print(sorted(p.name for p in Path('latp_scan/analysis').iterdir()))
 # ## Result
 #
 # - Check the scan's coverage and its fit quality separately.
-# - Coverage: the saved `latp_scan/analysis/results.csv` has 73 result rows. Line 2 records `experiments/bm01_scan/latp_312.dat` and line 74 `experiments/bm01_scan/latp_240.dat`, both with success True.
+# - Coverage: the saved `latp_scan/analysis/results.csv` has 73 result rows. Line 2 records `latp_312.dat` and line 74 `latp_240.dat`, each with its full path in edi's data cache, both with success True.
 # - Fit quality: Rwp from about 2.8 % to 4.7 % and Rp from about 2.5 % to 4.0 % over the scan, the `fit_result.r_wp` and `fit_result.r_p` columns, with the template's largest misfit on the tallest peak near 11.07°. The reduced χ² is about 10⁷ to 10⁸ because the uncertainties in these files are tiny: it says that they are much smaller than the misfit, not how good the model is.
 # - Each file has 195 points with intensity −1 and no s.u., 14235 in all, which the scan skips and lists in `latp_scan/analysis/scan-notes.csv`.
 

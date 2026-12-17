@@ -8,7 +8,7 @@ installation works in scripts, notebooks, and with `python -m edi`.
 ## Install
 
 Use CPython 3.12 or newer. Check the release assets for a wheel for your platform.
-The package comes from the [v26.19 release](https://github.com/enhantica/edi/releases/tag/v26.19)
+The package comes from the [v26.20 release](https://github.com/enhantica/edi/releases/tag/v26.20)
 on GitHub; its dependencies come from PyPI.
 
 === "Pixi"
@@ -31,7 +31,7 @@ on GitHub; its dependencies come from PyPI.
     Then add the package and check it:
 
     ```console
-    pixi add --pypi "easydiffraction==26.19"
+    pixi add --pypi "easydiffraction==26.20"
     pixi run python -c "import easydiffraction as edi; print(edi.Project)"
     pixi run python -m edi --help
     ```
@@ -50,7 +50,7 @@ on GitHub; its dependencies come from PyPI.
     `.\.venv\Scripts\Activate.ps1` in Windows PowerShell. Then install and check:
 
     ```console
-    python -m pip install "easydiffraction==26.19" --extra-index-url https://download.easydiffraction.org/pypi/simple/
+    python -m pip install "easydiffraction==26.20" --extra-index-url https://download.easydiffraction.org/pypi/simple/
     python -c "import easydiffraction as edi; print(edi.Project)"
     python -m edi --help
     ```

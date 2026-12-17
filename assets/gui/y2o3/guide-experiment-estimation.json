@@ -7,7 +7,7 @@
     ],
     "id": "guide-experiment-estimation",
     "image": "guide-experiment-estimation.webp",
-    "image_sha256": "40ebc4003b639139bb5ff12b3eb88f6efec53a3f60bc9dba872a1d150111eed2",
+    "image_sha256": "3ef0b50d68efbc3205c5b27d99462c360fc098b450d0a7643fd4bfe970b64124",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -1644,7 +1644,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "6765efd5c10b64de40cebe1b21905b72738763da3caab215d4bdf3ca44901d5f",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "success",

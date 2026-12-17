@@ -7,7 +7,7 @@
     ],
     "id": "group-symop",
     "image": "group-symop.webp",
-    "image_sha256": "99b4acfe1e2cdafa74924904909637b6441a6a6ee08fa5ff3663baa737011290",
+    "image_sha256": "de765c85b1693b9996cb25c6b6611c0a863113134ebeb7aff43708ca78e05811",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -1678,7 +1678,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "d4ba732b583adf3824747d14986b5bd01df6fa7b2ff27db64d9f7af84cb134af",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "",

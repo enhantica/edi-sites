@@ -8,7 +8,7 @@
     ],
     "id": "scan-experiment-tools",
     "image": "scan-experiment-tools.webp",
-    "image_sha256": "ec1df5f3962468c458f0a9fbdc8e414e3a768c07bc4f4fb522ee0bd0e6b93bb6",
+    "image_sha256": "eb16b97caaf9978de9f6b53b943e4efcacd7974d08c87601954fd275948b1743",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -1606,7 +1606,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "aafcab47cdbae3d354c535ccd24a07dc035693feaeac8140bf3854dd1017fb84",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "success",

@@ -65,7 +65,7 @@ print(extinction.type)
 print(extinction.coefficient_11, extinction.coefficient_22, extinction.coefficient_33)
 
 # %% [markdown]
-# <a id="step-06"></a>6. Fit all six banks together. The fit uses every bank, not only bank 1: 947 of the 1540 reflections have F² above 3 times its s.u. (`_refine_ls.threshold_sigma 3`), with 135 free parameters. The reduced χ² drops from 6566.11 to 30.27 in 4 iterations, with wR(F²) 12.19 %. The CLI keeps the fit-time statistics in `taurine-fit.txt`.
+# <a id="step-06"></a>6. Fit all six banks together. The fit uses every bank, not only bank 1: 947 of the 1540 reflections have F² above 3 times its s.u., with 135 free parameters. The reduced χ² drops from 6566.11 to 30.27 in 4 iterations, with wR(F²) 12.19 %. The CLI keeps the fit-time statistics in `taurine-fit.txt`.
 
 # %%
 project.analysis.fit()

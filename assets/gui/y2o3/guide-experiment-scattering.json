@@ -7,7 +7,7 @@
     ],
     "id": "guide-experiment-scattering",
     "image": "guide-experiment-scattering.webp",
-    "image_sha256": "a865c2794dac050df17a8325a3084e4eab7081e42993c16a9a2f6b100962e35f",
+    "image_sha256": "503ef8e3c9e8902a85da990ccf9acc4cfaadf803a7131db091345177f818bbd1",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -1578,7 +1578,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "6765efd5c10b64de40cebe1b21905b72738763da3caab215d4bdf3ca44901d5f",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "success",

@@ -7,7 +7,7 @@
     ],
     "id": "scan-analysis-stacked",
     "image": "scan-analysis-stacked.webp",
-    "image_sha256": "2905deb4c62013c6e157406f8367e6e0402cb89e885fecca47176c824845abbb",
+    "image_sha256": "10ee129785348d421b606810cdf7e6a821be7b54e4fdb1e1281883ed76efec6c",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -3295,7 +3295,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "aafcab47cdbae3d354c535ccd24a07dc035693feaeac8140bf3854dd1017fb84",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "success",

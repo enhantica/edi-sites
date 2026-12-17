@@ -63,10 +63,7 @@ The tutorials form one learning path: lessons in order, section by section, each
 - 5.4. Compare candidates (Advanced): [App](https://easydiffraction.org/application/tutorials/lessons/5.4/) · [Python](https://easydiffraction.org/python/tutorials/lessons/5.4/) · [Command line](https://easydiffraction.org/cli/tutorials/lessons/5.4/)
 - 5.5. Type IV (Advanced): [App](https://easydiffraction.org/application/tutorials/lessons/5.5/) · [Python](https://easydiffraction.org/python/tutorials/lessons/5.5/) · [Command line](https://easydiffraction.org/cli/tutorials/lessons/5.5/)
 - 5.6. Fit a magnetic single crystal (Advanced): [App](https://easydiffraction.org/application/tutorials/lessons/5.6/) · [Python](https://easydiffraction.org/python/tutorials/lessons/5.6/) · [Command line](https://easydiffraction.org/cli/tutorials/lessons/5.6/)
-- 5.7. Fit by symmetry modes (Advanced): [App](https://easydiffraction.org/application/tutorials/lessons/5.7/) · [Python](https://easydiffraction.org/python/tutorials/lessons/5.7/) · [Command line](https://easydiffraction.org/cli/tutorials/lessons/5.7/)
-- 5.8. Fit CeB₆ with two propagation vectors (Advanced): [App](https://easydiffraction.org/application/tutorials/lessons/5.8/) · [Python](https://easydiffraction.org/python/tutorials/lessons/5.8/) · [Command line](https://easydiffraction.org/cli/tutorials/lessons/5.8/)
 - 5.9. Fit two arms of the Ho₂BaNiO₅ star (Advanced): [App](https://easydiffraction.org/application/tutorials/lessons/5.9/) · [Python](https://easydiffraction.org/python/tutorials/lessons/5.9/) · [Command line](https://easydiffraction.org/cli/tutorials/lessons/5.9/)
-- 5.10. Refine four patterns for a W-type hexaferrite (Advanced): [App](https://easydiffraction.org/application/tutorials/lessons/5.10/) · [Python](https://easydiffraction.org/python/tutorials/lessons/5.10/) · [Command line](https://easydiffraction.org/cli/tutorials/lessons/5.10/)
 
 ## 6. Several phases and datasets
 

@@ -8,7 +8,7 @@
     ],
     "id": "joint-project-tools",
     "image": "joint-project-tools.webp",
-    "image_sha256": "6ef5d56b37dd78b9a85e7db7662bb6dcadd5d4874157bbad88ca064b8e5c69aa",
+    "image_sha256": "601e6fa0f8562ed11e3914755bdf6a7f0e3647f27ca9a3d5b91f771e8683cc42",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -768,7 +768,7 @@
                 19
             ],
             "enabled": true,
-            "label": "485.45→3.92 12 2.9s",
+            "label": "485.45→3.92 12 3.4s",
             "visible_bounds": [
                 1145,
                 769,
@@ -956,7 +956,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "421fa758d05d55b5026a9b4a6bc0faf95a341ed0a3b03e0d879da9be240759c6",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 2,
         "fit_outcome": "success",

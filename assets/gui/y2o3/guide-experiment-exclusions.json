@@ -7,7 +7,7 @@
     ],
     "id": "guide-experiment-exclusions",
     "image": "guide-experiment-exclusions.webp",
-    "image_sha256": "4d9334de515df69bcbe82894ce12f6cb24aed9fd8250886731a0ea0429a9ea65",
+    "image_sha256": "2cfe762809dfe151948fa234bcac35f1ed04817cb0a2fca4e90c8cd8b8636cab",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -1812,7 +1812,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "6765efd5c10b64de40cebe1b21905b72738763da3caab215d4bdf3ca44901d5f",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "success",

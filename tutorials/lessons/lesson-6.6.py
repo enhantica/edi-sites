@@ -27,12 +27,9 @@
 import easydiffraction as edi
 
 # %% [markdown]
-# <a id="step-01"></a>1. Open the supplied WISH scan template. Use a source build for the Python notebook. In a checkout of the [EasyDiffraction source](https://github.com/enhantica/edi) that includes the public Parameter.shared property, run `pixi run core-build`. Start JupyterLab with `pixi run jupyter lab` from that checkout and use its Python kernel.
+# <a id="step-01"></a>1. Open the supplied WISH scan template. For Python and the command line, [install EasyDiffraction](https://easydiffraction.org/python/setup/) as usual.
 
 # %%
-if not hasattr(edi.Parameter, "shared"):
-    raise RuntimeError('Use an EasyDiffraction build with the public Parameter.shared property. See the setup instructions above.')
-
 import csv
 from pathlib import Path
 

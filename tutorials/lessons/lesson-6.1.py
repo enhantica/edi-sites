@@ -160,7 +160,7 @@ for link in experiment.linked_structures:
 # - `YAlO3 27.919(77) 0.9922244185235997(0.00049528990293157835)` from saved `yap/experiments/spodi.edi`: scale about 27.92, weight fraction about 0.992.
 # - `Al2O3 0.187(12) 0.007775581476400308(0.00049528990293157835)` from saved `yap/experiments/spodi.edi`: scale about 0.187, weight fraction about 0.0078, or 0.78 %.
 # - Python prints the weight fractions straight after the fit, from the unrounded scales: 0.9922 and 0.0078, the same to 4 decimals.
-# - Without the correction, reduced χ² stays near 9.73 (within 0.01). Both scales fall by about 3.7 % (about 27.92 to 26.88 and 0.187 to 0.180). The phase fractions agree to four decimal places. On the command line, `yap` holds the Hewat fit and `yap-no-absorption` holds the fit without the correction.
+# - Without the correction, reduced χ² stays near 9.73 (within 0.01). Both scales fall by nearly 4 % (about 27.92 to 26.88 and 0.187 to 0.179). The phase fractions agree to four decimal places. On the command line, `yap` holds the Hewat fit and `yap-no-absorption` holds the fit without the correction.
 
 # %% [markdown]
 # ## Next

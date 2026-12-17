@@ -7,7 +7,7 @@
     ],
     "id": "group-propagation",
     "image": "group-propagation.webp",
-    "image_sha256": "b012fed517f7675cfbbf13585fa8b748c4bc9ad6fa79484c2e0785006d1fde8d",
+    "image_sha256": "a009b4849fa6a6a420c85f7241717d602b7a46c12725964c2ed0f771aa07d29d",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -1521,7 +1521,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "d4ba732b583adf3824747d14986b5bd01df6fa7b2ff27db64d9f7af84cb134af",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "",

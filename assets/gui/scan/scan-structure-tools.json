@@ -8,7 +8,7 @@
     ],
     "id": "scan-structure-tools",
     "image": "scan-structure-tools.webp",
-    "image_sha256": "b01387ed192f9babc2555ba9ccaab7e5b013ac149c6d52ba3bddaf4f7ffdcc0e",
+    "image_sha256": "628e83da44c2140033c02c69b56f55d1cbcf50daed2f00acfdaac1c5d559c98c",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -1296,7 +1296,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "aafcab47cdbae3d354c535ccd24a07dc035693feaeac8140bf3854dd1017fb84",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "success",

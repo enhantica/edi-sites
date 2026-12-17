@@ -7,7 +7,7 @@
     ],
     "id": "scan-progress-controls",
     "image": "scan-progress-controls.webp",
-    "image_sha256": "10e7b9922773f1110ea2d3b780dd105a3ecfabf1b94a1d883af387e1d7d49287",
+    "image_sha256": "620db5b52f8c37b065489b59ee69a73e088e853330923cab85a679ffe325dd18",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -3255,7 +3255,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "aafcab47cdbae3d354c535ccd24a07dc035693feaeac8140bf3854dd1017fb84",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "success",

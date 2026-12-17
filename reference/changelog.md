@@ -10,6 +10,42 @@ Changes in published EasyDiffraction releases, newest first. The labels show whi
 - **:simple-python: cli-py**{ .ed-release-interface } Affects the CLI installed from the Python package
 - **:fa5-terminal: cli**{ .ed-release-interface } Affects the standalone CLI executable
 
+## [v26.20 · 17 Dec 2026](https://github.com/enhantica/edi/releases/tag/v26.20)
+
+**<span class="ed-icon" aria-hidden="true">&#61473;</span> Changed**
+
+- The web app downloads faster: its files are built for size. **:fa5-globe: web**{ .ed-release-interface }
+- Lessons 5.7, 5.8 and 5.10, which repeat another program's results, moved from the tutorials to the verification cases. **:fa5-desktop: desktop**{ .ed-release-interface } **:fa5-globe: web**{ .ed-release-interface } **:simple-python: py**{ .ed-release-interface } **:simple-python: cli-py**{ .ed-release-interface } **:fa5-terminal: cli**{ .ed-release-interface }
+
+**<span class="ed-icon" aria-hidden="true">&#61832;</span> Fixed**
+
+- On Windows, the structure view draws bonds, axes and other cylinders again. **:fa5-desktop: desktop**{ .ed-release-interface }
+- After a fit, a cell length the file writes in full is shown rounded by its uncertainty, like every other parameter. **:fa5-desktop: desktop**{ .ed-release-interface } **:fa5-globe: web**{ .ed-release-interface }
+- A field shows one help pop-up at a time. **:fa5-desktop: desktop**{ .ed-release-interface } **:fa5-globe: web**{ .ed-release-interface }
+- Saving a project keeps a linked web series linked instead of copying it. **:fa5-desktop: desktop**{ .ed-release-interface } **:fa5-globe: web**{ .ed-release-interface }
+- A web address whose file is missing gives a clear message. **:fa5-desktop: desktop**{ .ed-release-interface } **:fa5-globe: web**{ .ed-release-interface }
+- A closed magnetic search no longer blocks the next one. **:fa5-desktop: desktop**{ .ed-release-interface } **:fa5-globe: web**{ .ed-release-interface }
+- The load window refuses a DIFC of zero or less, as loading does. **:fa5-desktop: desktop**{ .ed-release-interface } **:fa5-globe: web**{ .ed-release-interface }
+- Closing a project while its scan view is shown no longer reports an error. **:fa5-desktop: desktop**{ .ed-release-interface } **:fa5-globe: web**{ .ed-release-interface }
+- The evolution chart's filter says All experiments when there are no banks. **:fa5-desktop: desktop**{ .ed-release-interface } **:fa5-globe: web**{ .ed-release-interface }
+- Stop keeps its small icon beside Auto fit. **:fa5-desktop: desktop**{ .ed-release-interface } **:fa5-globe: web**{ .ed-release-interface }
+- GSAS instrument files with non-English characters load on Windows. **:fa5-desktop: desktop**{ .ed-release-interface } **:simple-python: py**{ .ed-release-interface } **:simple-python: cli-py**{ .ed-release-interface } **:fa5-terminal: cli**{ .ed-release-interface }
+- Lesson 5.6 draws its measured versus calculated chart with EasyDiffraction's own view, so it needs no extra package. **:simple-python: py**{ .ed-release-interface }
+- From folder with Copy ticked copies every file into the project. **:fa5-desktop: desktop**{ .ed-release-interface }
+- The app no longer closes unexpectedly when a second project is opened while the first one is still loading. **:fa5-desktop: desktop**{ .ed-release-interface } **:fa5-globe: web**{ .ed-release-interface }
+- The assistant opens the Extra tab when it sets the peak cutoff. **:fa5-desktop: desktop**{ .ed-release-interface }
+- Reports and exported CIF files name the release version, and saved reports stay current after an update. **:fa5-desktop: desktop**{ .ed-release-interface } **:fa5-globe: web**{ .ed-release-interface } **:simple-python: py**{ .ed-release-interface } **:simple-python: cli-py**{ .ed-release-interface } **:fa5-terminal: cli**{ .ed-release-interface }
+- With software drawing, the sidebar tables show current values after a fit. **:fa5-desktop: desktop**{ .ed-release-interface }
+- Reflection tables keep the h k l columns in view. **:fa5-desktop: desktop**{ .ed-release-interface } **:fa5-globe: web**{ .ed-release-interface }
+- Lesson pages offer Open in Google Colab again. **:simple-python: py**{ .ed-release-interface }
+- Lessons 1.3, 2.5 and 3.1 match what the app shows, and lessons use fit and free throughout. **:fa5-desktop: desktop**{ .ed-release-interface } **:fa5-globe: web**{ .ed-release-interface } **:simple-python: py**{ .ed-release-interface } **:simple-python: cli-py**{ .ed-release-interface } **:fa5-terminal: cli**{ .ed-release-interface }
+- A project whose linked data folder was moved, renamed or deleted opens, names the folder and offers Locate folder. **:fa5-desktop: desktop**{ .ed-release-interface }
+- A project whose experiments have no measured data names them when it opens and on the Fit button, and each experiment can load its data file again. **:fa5-desktop: desktop**{ .ed-release-interface } **:fa5-globe: web**{ .ed-release-interface }
+
+<!-- edi release date 2026-12-17 -->
+
+---
+
 ## [v26.19 · 15 Dec 2026](https://github.com/enhantica/edi/releases/tag/v26.19)
 
 **<span class="ed-icon" aria-hidden="true">&#61525;</span> Added**

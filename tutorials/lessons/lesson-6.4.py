@@ -27,12 +27,9 @@
 import easydiffraction as edi
 
 # %% [markdown]
-# <a id="step-01"></a>1. Open the SENJU example. Use a source build for the Python notebook. In a checkout of the [EasyDiffraction source](https://github.com/enhantica/edi) that includes the public Parameter.shared property, run `pixi run core-build`. Start JupyterLab with `pixi run jupyter lab` from that checkout and use its Python kernel.
+# <a id="step-01"></a>1. Open the SENJU example. For Python and the command line, [install EasyDiffraction](https://easydiffraction.org/python/setup/) as usual.
 
 # %%
-if not hasattr(edi.Parameter, "shared"):
-    raise RuntimeError('Use an EasyDiffraction build with the public Parameter.shared property. See the setup instructions above.')
-
 path = edi.download_data('sc-neut-tof_taurine-senju', destination='data')
 project = edi.Project.load(path)
 print(project.experiments.names)
@@ -78,7 +75,7 @@ print('aliases:', len(project.analysis.aliases))
 print('constraints:', len(project.analysis.constraints))
 
 # %% [markdown]
-# <a id="step-06"></a>6. Run the joint fit. The fit uses 947 of the 1540 reflections above the 3σ threshold, and its reduced χ² is about 30.27. Read it from the fit summary: the `_fit_result` rows saved in `analysis.edi` count all 1540 reflections and show a reduced χ² of about 14704.8. The CLI keeps the fit-time statistics in `shared-fit.txt`.
+# <a id="step-06"></a>6. Run the joint fit. The fit uses 947 of the 1540 reflections above the 3σ threshold, and its reduced χ² is about 30.27. The `_fit_result` rows saved in `analysis.edi` hold the same values. The CLI also keeps the fit summary in `shared-fit.txt`.
 
 # %%
 result = project.analysis.fit()
@@ -190,7 +187,7 @@ print(f'Reduced χ²: {shared_fit.reduced_chi_square:.5f}; shared scale: {refere
 # - All three extinction coefficients match between the shared and manual fits in all six banks within 0.0001.
 # - The scale comparison gives reduced χ² about 44.46348 in both copies and a common scale of about 3.126.
 # - On the CLI, compare the fit-time statistics in `shared-fit.txt` and `manual-fit.txt`.
-# - Read the reduced χ² from the fit summary. The saved `_fit_result` rows count all 1540 reflections and show about 14704.8.
+# - The `_fit_result` rows saved in `analysis.edi` hold the values of the fit summary, reduced χ² 30.27 over 947 reflections.
 
 # %% [markdown]
 # ## Next

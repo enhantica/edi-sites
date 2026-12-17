@@ -29,12 +29,9 @@
 import easydiffraction as edi
 
 # %% [markdown]
-# <a id="step-01"></a>1. Open the HEiDi structure and experiment start. For Python or the command line, install EasyDiffraction with reflection admission. In the environment you will use, run `python -m pip install easydiffraction==2026.11.31 --extra-index-url https://download.easydiffraction.org/pypi/simple/`. If you already opened the notebook, restart its kernel after installing. An existing installation with reflection admission also works. The App and the command line open the HEiDi project without measured data. Python builds a new project from the structure file. The next steps load the reflections into it.
+# <a id="step-01"></a>1. Open the HEiDi structure and experiment start. For Python and the command line, [install EasyDiffraction](https://easydiffraction.org/python/setup/) as usual. The App and the command line open the HEiDi project without measured data. Python builds a new project from the structure file. The next steps load the reflections into it.
 
 # %%
-if not hasattr(edi.Project, "reflection_admission"):
-    raise RuntimeError('Install EasyDiffraction 2026.11.31 as shown above and restart the notebook kernel.')
-
 project = edi.Project(name='tb2ti2o7_heidi')
 path = edi.download_data('sc-neut-cwl_tb2ti2o7-heidi-tb2ti2o7', destination='data')
 project.structures.add_from_cif_path(path)
@@ -46,7 +43,7 @@ structure = project.structures['tb2ti2o7']
 # %%
 # The type the experiment gets when the next step loads its reflections
 experiment_type = {
-[source line withheld]
+    'sample_form': 'single crystal',
     'beam_mode': 'constant wavelength',
     'radiation_probe': 'neutron',
     'scattering_type': 'bragg',

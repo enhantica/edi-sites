@@ -58,10 +58,7 @@ The lessons in order, section by section. Each builds on the ones before it; the
 - [5.4. Compare candidates](https://easydiffraction.org/application/tutorials/lessons/5.4/)
 - [5.5. Type IV](https://easydiffraction.org/application/tutorials/lessons/5.5/)
 - [5.6. Fit a magnetic single crystal](https://easydiffraction.org/application/tutorials/lessons/5.6/)
-- [5.7. Fit by symmetry modes](https://easydiffraction.org/application/tutorials/lessons/5.7/)
-- [5.8. Fit CeB₆ with two propagation vectors](https://easydiffraction.org/application/tutorials/lessons/5.8/)
 - [5.9. Fit two arms of the Ho₂BaNiO₅ star](https://easydiffraction.org/application/tutorials/lessons/5.9/)
-- [5.10. Refine four patterns for a W-type hexaferrite](https://easydiffraction.org/application/tutorials/lessons/5.10/)
 
 ## 6. Several phases and datasets
 

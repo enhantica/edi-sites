@@ -7,7 +7,7 @@
     ],
     "id": "guide-experiment-orientation",
     "image": "guide-experiment-orientation.webp",
-    "image_sha256": "4cfdd5277a035f2fee081e34a0c8f774df2592c673c0af5d0083ca83af542a10",
+    "image_sha256": "61d7f2206c64016c2e74f1556c24cb49228b86b195a355673f36e2dd1d9ea06a",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -1583,7 +1583,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "6765efd5c10b64de40cebe1b21905b72738763da3caab215d4bdf3ca44901d5f",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "success",

@@ -12,7 +12,7 @@
 #
 # - Fit one crystal at three temperatures independently.
 # - Identify a reflection whose intensity comes from magnetic order.
-# - Compare the refined cobalt moments with published single-crystal results.
+# - Compare the fitted cobalt moments with published single-crystal results.
 
 # %% [markdown]
 # ## Starting state
@@ -139,20 +139,10 @@ if not (abs(reflections.intensity_meas[row] - 130.81) <= 0.01
 
 
 # %% [markdown]
-# <a id="step-08"></a>8. Inspect the overall agreement of measured and calculated intensities. In Meas vs calc, the horizontal axis is calculated and the vertical axis is measured. The App uses F or F², as named on the axes. The notebook and report below use F². Points near the diagonal agree. Use Pattern from step 7 to locate individual misfits by Q. In the CLI, open `cosio-report.html` and find the chart for `heidi_2k5`. In JupyterLab or VS Code, install Plotly with `python -m pip install plotly` if needed before drawing the scatter plot below.
+# <a id="step-08"></a>8. Inspect the overall agreement of measured and calculated intensities. In Meas vs calc, the horizontal axis is calculated and the vertical axis is measured. The App uses F or F², as named on the axes. The notebook and report below use F². Points near the diagonal agree. Use Pattern from step 7 to locate individual misfits by Q. In the CLI, open `cosio-report.html` and find the chart for `heidi_2k5`. The notebook draws the same chart as the report.
 
 # %%
-import plotly.graph_objects as go
-
-reflections = experiment.refln
-measured = reflections.intensity_meas
-calculated = reflections.intensity_calc
-low = min(min(measured), min(calculated))
-high = max(max(measured), max(calculated))
-figure = go.Figure(go.Scatter(x=calculated, y=measured, mode='markers', name='2.5 K reflections'))
-figure.add_scatter(x=[low, high], y=[low, high], mode='lines', name='Equal F²')
-figure.update_layout(xaxis_title='Calculated F²', yaxis_title='Measured F²')
-figure.show()
+project.display.pattern('heidi_2k5')
 
 
 # %% [markdown]
@@ -183,4 +173,4 @@ for site, values in expected.items():
 # %% [markdown]
 # ## Next
 #
-# [5.7. Fit by symmetry modes](https://easydiffraction.org/python/tutorials/lessons/5.7/)
+# [5.9. Fit two arms of the Ho₂BaNiO₅ star](https://easydiffraction.org/python/tutorials/lessons/5.9/)

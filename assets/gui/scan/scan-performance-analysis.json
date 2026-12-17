@@ -7,7 +7,7 @@
     ],
     "id": "scan-performance-analysis",
     "image": "scan-performance-analysis.webp",
-    "image_sha256": "525f115e0ae4d3d236576d64f2d51d1487a3cdac46dae1af9df1fc9b221b6f0b",
+    "image_sha256": "0855d3c38addfb30cb12982edb8baae35cee32b4945ffd5ee9b83449bb7a644a",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -1738,7 +1738,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "aafcab47cdbae3d354c535ccd24a07dc035693feaeac8140bf3854dd1017fb84",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "success",

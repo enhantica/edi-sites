@@ -18,7 +18,7 @@
 # %% [markdown]
 # ## Starting state
 #
-# The LaMnO₃ example measured on 3T2, FullProf's `lamn_str` example started at FullProf's refined values: Isotropic size and Stephens strain with S040 free.
+# The LaMnO₃ example measured on 3T2, FullProf's `lamn_str` example started at the values of FullProf's fit: Isotropic size and Stephens strain with S040 free.
 #
 # - Case `pd-neut-cwl_lamn-3t2`: `analysis/analysis.edi`, `experiments/pattern.edi`, `project.edi`, `structures/LaMnO3.edi`
 
@@ -29,7 +29,7 @@
 import easydiffraction as edi
 
 # %% [markdown]
-# <a id="step-01"></a>1. Open the LaMnO₃ example. The project is FullProf's `lamn_str` example: LaMnO₃ (Pbnm) on 3T2, started at the values FullProf refined, with 27 free parameters.
+# <a id="step-01"></a>1. Open the LaMnO₃ example. The project is FullProf's `lamn_str` example: LaMnO₃ (Pbnm) on 3T2, started at the values of FullProf's fit, with 27 free parameters.
 
 # %%
 path = edi.download_data('pd-neut-cwl_lamn-3t2', destination='data')

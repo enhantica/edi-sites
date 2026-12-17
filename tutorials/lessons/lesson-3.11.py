@@ -28,12 +28,9 @@
 import easydiffraction as edi
 
 # %% [markdown]
-# <a id="step-01"></a>1. Open the LBCO example and switch it to Le Bail. Use a source build for Python and the command line. In a checkout of the [EasyDiffraction source](https://github.com/enhantica/edi) that includes Le Bail and Pawley extraction, run `pixi run core-build`. Start JupyterLab with `pixi run jupyter lab` from that checkout and use its Python kernel. For the CLI, enter `pixi shell` there and run the commands in a new working directory. The example is a Rietveld fit: its peak intensities come from the atoms. With the calculation method `le_bail`, the fit takes each peak intensity from the measured pattern instead.
+# <a id="step-01"></a>1. Open the LBCO example and switch it to Le Bail. For Python and the command line, [install EasyDiffraction](https://easydiffraction.org/python/setup/) as usual. The example is a Rietveld fit: its peak intensities come from the atoms. With the calculation method `le_bail`, the fit takes each peak intensity from the measured pattern instead.
 
 # %%
-if not hasattr(edi.Structure, "calc_method"):
-    raise RuntimeError('Use an EasyDiffraction build with Le Bail and Pawley extraction. See the setup instructions above.')
-
 path = edi.download_data('pd-neut-cwl_lbco-hrpt', destination='data')
 project = edi.Project.load(path)
 structure = project.structures['lbco']

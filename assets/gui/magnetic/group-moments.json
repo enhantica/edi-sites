@@ -7,7 +7,7 @@
     ],
     "id": "group-moments",
     "image": "group-moments.webp",
-    "image_sha256": "a4cbd74fd4c758b9ed1c9d3f42e22d1705eb84121e33e195f4246775a2bb4731",
+    "image_sha256": "b212ebfb5d95631bcea59cddbb1cee0780bcf745c8ace68d8491ef127fc538b8",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -2351,7 +2351,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "d4ba732b583adf3824747d14986b5bd01df6fa7b2ff27db64d9f7af84cb134af",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "",

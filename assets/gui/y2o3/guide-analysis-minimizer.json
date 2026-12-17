@@ -7,7 +7,7 @@
     ],
     "id": "guide-analysis-minimizer",
     "image": "guide-analysis-minimizer.webp",
-    "image_sha256": "4840daef1edc115120f4e848e4eb5031578bc6ec179ac5a3ad00ab91289c26d2",
+    "image_sha256": "2de2d5600df1096757910ec287229ee5e63d8bdcdafec8a038902c30f8a0fb10",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -1724,7 +1724,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "6765efd5c10b64de40cebe1b21905b72738763da3caab215d4bdf3ca44901d5f",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "success",

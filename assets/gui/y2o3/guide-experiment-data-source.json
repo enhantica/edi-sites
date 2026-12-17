@@ -7,7 +7,7 @@
     ],
     "id": "guide-experiment-data-source",
     "image": "guide-experiment-data-source.webp",
-    "image_sha256": "2a37535ae7ff62cb44671a5ab343314050c23ad40fcd56ec353ea79f3a1f9040",
+    "image_sha256": "57d012bebd4f2ce07d4eb61e3034b59d16cffb0e1d446b15b8e76107b090252d",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -1533,7 +1533,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "6765efd5c10b64de40cebe1b21905b72738763da3caab215d4bdf3ca44901d5f",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "success",

@@ -7,7 +7,7 @@
     ],
     "id": "09-exclusion-0",
     "image": "09-exclusion-0.webp",
-    "image_sha256": "31c96a850d6506038b25fc0712d1a78719805bb97733bc072fd709af1c0eb121",
+    "image_sha256": "019073225553672d07f7db016593662294daba194de0f59f35defd9b1e324b10",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -1484,50 +1484,50 @@
         },
         "statusBar.fit": {
             "bounds": [
-                1394,
+                1391,
                 769,
-                72,
+                75,
                 19
             ],
             "enabled": true,
             "label": "",
             "visible_bounds": [
-                1394,
+                1391,
                 769,
-                72,
+                75,
                 19
             ]
         },
         "statusBar.fit.button": {
             "bounds": [
-                1412,
+                1409,
                 769,
-                54,
+                57,
                 19
             ],
             "enabled": true,
-            "icon": "ed:fit",
+            "icon": "ed:estimate-automatically",
             "label": "",
             "visible_bounds": [
-                1412,
+                1409,
                 769,
-                54,
+                57,
                 19
             ]
         },
         "statusBar.fit.buttons": {
             "bounds": [
-                1412,
+                1409,
                 769,
-                54,
+                57,
                 19
             ],
             "enabled": true,
             "label": "",
             "visible_bounds": [
-                1412,
+                1409,
                 769,
-                54,
+                57,
                 19
             ]
         },
@@ -1711,7 +1711,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "6765efd5c10b64de40cebe1b21905b72738763da3caab215d4bdf3ca44901d5f",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "",

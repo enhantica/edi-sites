@@ -312,7 +312,7 @@
       "project.experiments[0].peak_profile.cutoff_widths"
     ],
     "peak_profile.function": [
-[source line withheld]
+      "project.experiments[0].peak_profile.function"
     ],
     "peak_profile.mixing_eta_0": [
       "project.experiments[0].peak_profile.mixing_eta_0"

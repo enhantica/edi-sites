@@ -7,7 +7,7 @@
     ],
     "id": "group-extinction",
     "image": "group-extinction.webp",
-    "image_sha256": "bca830cc30e02137507e8bf7bc56ea054343401494204b0ee0218064cc5f3350",
+    "image_sha256": "0601bd1f43d908d0f07be38eab900fcc0c16b6cd6828ffe6687fba5c630e816d",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -1759,7 +1759,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "d5122f9a30b820ddb8e950bd218add712484af4ed386761370e29f6deabec864",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "",

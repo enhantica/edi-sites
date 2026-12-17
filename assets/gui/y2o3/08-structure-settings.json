@@ -10,7 +10,7 @@
     ],
     "id": "08-structure-settings",
     "image": "08-structure-settings.webp",
-    "image_sha256": "500f2d9b754e5baca50621bb1c5d050b91bedd836487e7845e881802cbe82e22",
+    "image_sha256": "a1469969baa358c9148fb832175f7ec014c01227ebe50c15ae4fb1819a2c059d",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -1162,7 +1162,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "6765efd5c10b64de40cebe1b21905b72738763da3caab215d4bdf3ca44901d5f",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 0,
         "fit_outcome": "",

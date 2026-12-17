@@ -6,7 +6,7 @@
 #
 # Other interfaces: [App](https://easydiffraction.org/application/tutorials/lessons/5.9/) · [Command line](https://easydiffraction.org/cli/tutorials/lessons/5.9/)
 #
-# **Before this** [5.7. Fit by symmetry modes](https://easydiffraction.org/python/tutorials/lessons/5.7/), [5.8. Fit CeB₆ with two propagation vectors](https://easydiffraction.org/python/tutorials/lessons/5.8/)
+# **Before this** [5.2. Find k](https://easydiffraction.org/python/tutorials/lessons/5.2/), [5.3. Choose a magnetic group](https://easydiffraction.org/python/tutorials/lessons/5.3/)
 #
 # ## What you will learn
 #
@@ -90,4 +90,4 @@ project.display.pattern('pattern')
 # %% [markdown]
 # ## Next
 #
-# [5.10. Refine four patterns for a W-type hexaferrite](https://easydiffraction.org/python/tutorials/lessons/5.10/)
+# [6.1. Two phases in one pattern](https://easydiffraction.org/python/tutorials/lessons/6.1/)

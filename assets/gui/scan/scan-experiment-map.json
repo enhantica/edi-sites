@@ -7,7 +7,7 @@
     ],
     "id": "scan-experiment-map",
     "image": "scan-experiment-map.webp",
-    "image_sha256": "247c9148ddfd8ae69ffd3a2883abe15de7bb3d61c3bb804668493123c8983901",
+    "image_sha256": "893d7f18d99d667ed9be7656319378c23c14b7fc4e9389074512e9f981401a9e",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -1926,7 +1926,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "aafcab47cdbae3d354c535ccd24a07dc035693feaeac8140bf3854dd1017fb84",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "success",

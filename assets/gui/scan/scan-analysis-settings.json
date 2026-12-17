@@ -8,7 +8,7 @@
     ],
     "id": "scan-analysis-settings",
     "image": "scan-analysis-settings.webp",
-    "image_sha256": "04715efa4c1f5f40a3d955c2c323346b9a57e5e404efa853aaa5f6a20b8927d4",
+    "image_sha256": "75f3d81d389f1ca61bd5a8b1db156a5a2fab97aac655f831add9e7afdbaa4877",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -1690,7 +1690,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "aafcab47cdbae3d354c535ccd24a07dc035693feaeac8140bf3854dd1017fb84",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "success",

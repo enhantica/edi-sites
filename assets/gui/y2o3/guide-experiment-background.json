@@ -8,7 +8,7 @@
     ],
     "id": "guide-experiment-background",
     "image": "guide-experiment-background.webp",
-    "image_sha256": "ff6d9a11ad576ab5476e3c2b7cec0d46ff1751852b52f0860f5c4950d9254310",
+    "image_sha256": "c8b2bfc6195bfda86d9d1b60a01ee8d3a9a36a7d2be159a560583539b939fb85",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -739,7 +739,7 @@
             "bounds": [
                 846,
                 294,
-                308.25,
+                620,
                 56
             ],
             "enabled": true,
@@ -763,7 +763,7 @@
             "visible_bounds": [
                 846,
                 294,
-                308.25,
+                620,
                 56
             ]
         },
@@ -2057,7 +2057,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "6765efd5c10b64de40cebe1b21905b72738763da3caab215d4bdf3ca44901d5f",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "success",

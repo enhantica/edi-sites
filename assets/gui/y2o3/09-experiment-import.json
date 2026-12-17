@@ -7,7 +7,7 @@
     ],
     "id": "09-experiment-import",
     "image": "09-experiment-import.webp",
-    "image_sha256": "649cbeeefb010e70dd43ab5e3bd5de60282aa09a275802dcad40ac4945bf8803",
+    "image_sha256": "6bca770a0307e4ac52d1bcab70f6e9a2b71a8ff13b551c9d27a30c267ae4747d",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -907,7 +907,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "6765efd5c10b64de40cebe1b21905b72738763da3caab215d4bdf3ca44901d5f",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 0,
         "fit_outcome": "",

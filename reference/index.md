@@ -27,7 +27,7 @@ Canonical page: https://easydiffraction.org/
 
 </div>
 
-<p class="ed-landing__release" markdown="span">EasyDiffraction [26.19](https://easydiffraction.org/changelog/) · released 15 Dec 2026</p>
+<p class="ed-landing__release" markdown="span">EasyDiffraction [26.20](https://easydiffraction.org/changelog/) · released 17 Dec 2026</p>
 
 
 </div>

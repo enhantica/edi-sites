@@ -1293,7 +1293,7 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
     | --- | --- |
     | [Pseudo-Voigt mixing intercept](https://easydiffraction.org/physics/parameters/#peak-profile-mixing-eta-0) | <code>project.experiments[0].peak_profile.mixing_eta_0</code> |
     | [Pseudo-Voigt mixing slope](https://easydiffraction.org/physics/parameters/#peak-profile-mixing-eta-1) | <code>project.experiments[0].peak_profile.mixing_eta_1</code> |
-[source line withheld]
+    | [Function](https://easydiffraction.org/physics/parameters/#peak-profile-function) | <code>project.experiments[0].peak_profile.function</code> |
     | [Peak calculation cutoff](https://easydiffraction.org/physics/parameters/#peak-profile-cutoff-widths) | <code>project.experiments[0].peak_profile.cutoff_widths</code> |
 
     **[<span class="ed-reference-icon" data-reference-category="instrument-profile" aria-hidden="true">&#63007;</span> Instrument profile](https://easydiffraction.org/physics/parameters/#instrument-profile)**

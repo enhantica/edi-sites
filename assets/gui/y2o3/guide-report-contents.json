@@ -7,7 +7,7 @@
     ],
     "id": "guide-report-contents",
     "image": "guide-report-contents.webp",
-    "image_sha256": "ce6bd062328dfa21b145e91bb8f8125c5527794dc19c21a20e4697745da5de94",
+    "image_sha256": "694637b302c036ca915b053225103c0bca01c7d420987f7ff3aa675a5529697e",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -957,7 +957,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "6765efd5c10b64de40cebe1b21905b72738763da3caab215d4bdf3ca44901d5f",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "success",

@@ -7,7 +7,7 @@
     ],
     "id": "09-background-settings",
     "image": "09-background-settings.webp",
-    "image_sha256": "f529552163f5fa32166e182a11ddd6cb401f29dfbed3908f38ff6eb8edf3f152",
+    "image_sha256": "30481bf5253cb2b5b4f4a873ab693772886d73085da85e7398df01614b166d07",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -1381,50 +1381,50 @@
         },
         "statusBar.fit": {
             "bounds": [
-                1394,
+                1391,
                 769,
-                72,
+                75,
                 19
             ],
             "enabled": true,
             "label": "",
             "visible_bounds": [
-                1394,
+                1391,
                 769,
-                72,
+                75,
                 19
             ]
         },
         "statusBar.fit.button": {
             "bounds": [
-                1412,
+                1409,
                 769,
-                54,
+                57,
                 19
             ],
             "enabled": true,
-            "icon": "ed:fit",
+            "icon": "ed:estimate-automatically",
             "label": "",
             "visible_bounds": [
-                1412,
+                1409,
                 769,
-                54,
+                57,
                 19
             ]
         },
         "statusBar.fit.buttons": {
             "bounds": [
-                1412,
+                1409,
                 769,
-                54,
+                57,
                 19
             ],
             "enabled": true,
             "label": "",
             "visible_bounds": [
-                1412,
+                1409,
                 769,
-                54,
+                57,
                 19
             ]
         },
@@ -1608,7 +1608,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "6765efd5c10b64de40cebe1b21905b72738763da3caab215d4bdf3ca44901d5f",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "",

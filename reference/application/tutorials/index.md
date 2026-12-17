@@ -69,10 +69,7 @@ A tour that opens an example leaves your own project as it was when it stops, an
 - [5.4. Compare candidates](https://easydiffraction.org/application/tutorials/lessons/5.4/): Advanced
 - [5.5. Type IV](https://easydiffraction.org/application/tutorials/lessons/5.5/): Advanced
 - [5.6. Fit a magnetic single crystal](https://easydiffraction.org/application/tutorials/lessons/5.6/): Advanced
-- [5.7. Fit by symmetry modes](https://easydiffraction.org/application/tutorials/lessons/5.7/): Advanced
-- [5.8. Fit CeB₆ with two propagation vectors](https://easydiffraction.org/application/tutorials/lessons/5.8/): Advanced
 - [5.9. Fit two arms of the Ho₂BaNiO₅ star](https://easydiffraction.org/application/tutorials/lessons/5.9/): Advanced
-- [5.10. Refine four patterns for a W-type hexaferrite](https://easydiffraction.org/application/tutorials/lessons/5.10/): Advanced
 
 ## 6. Several phases and datasets
 

@@ -36,7 +36,7 @@ from pathlib import Path
 project = edi.Project.load('lbco_hrpt_fitted')
 project.save_as('lbco_report')
 analysis = Path('lbco_report/analysis/analysis.edi').read_text(encoding='utf-8')
-[source line withheld]
+fit = dict(line.split(maxsplit=1) for line in analysis.splitlines() if line.startswith('_fit_result.'))
 assert fit['_fit_result.success'] == 'true'
 assert int(fit['_fit_result.n_free_parameters']) == 15
 assert abs(float(fit['_fit_result.reduced_chi_square']) - 1.30) < 0.02

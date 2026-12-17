@@ -7,7 +7,7 @@
     ],
     "id": "group-refln",
     "image": "group-refln.webp",
-    "image_sha256": "222eb2138b43c734ed9b47e985cefc01e026879bb92e28ee0640e8bf0a522986",
+    "image_sha256": "42001e3f1332177cbe1e52ffe94a473cecc8c7c165434be24414b3feee69fb29",
     "items": {
         "ApplicationWindow": {
             "bounds": [
@@ -1465,7 +1465,7 @@
         },
         "singleCrystal.reflections.sort.h": {
             "bounds": [
-                883.3333333333334,
+                883.3333129882812,
                 467,
                 35,
                 39
@@ -1473,7 +1473,7 @@
             "enabled": true,
             "label": "h",
             "visible_bounds": [
-                883.3333333333334,
+                883.3333129882812,
                 467,
                 35,
                 39
@@ -1529,7 +1529,7 @@
         },
         "singleCrystal.reflections.sort.k": {
             "bounds": [
-                922.3333333333334,
+                922.3333129882812,
                 467,
                 35,
                 39
@@ -1537,7 +1537,7 @@
             "enabled": true,
             "label": "k",
             "visible_bounds": [
-                922.3333333333334,
+                922.3333129882812,
                 467,
                 35,
                 39
@@ -1545,7 +1545,7 @@
         },
         "singleCrystal.reflections.sort.l": {
             "bounds": [
-                961.3333333333334,
+                961.3333129882812,
                 467,
                 35,
                 39
@@ -1553,7 +1553,7 @@
             "enabled": true,
             "label": "l",
             "visible_bounds": [
-                961.3333333333334,
+                961.3333129882812,
                 467,
                 35,
                 39
@@ -1902,7 +1902,7 @@
     "qt_version": "6.11.2",
     "schema": 1,
     "script_sha256": "d5122f9a30b820ddb8e950bd218add712484af4ed386761370e29f6deabec864",
-    "source_revision": "c485ae0c6e8ebe12c7efede1c78da70526c46085",
+    "source_revision": "95be39afc245b27f2151547071b2fa87118b4a79",
     "state": {
         "experiments": 1,
         "fit_outcome": "",
