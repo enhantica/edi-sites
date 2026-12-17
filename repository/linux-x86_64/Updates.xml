@@ -1,4 +1,3 @@
-<?xml version='1.0' encoding='UTF-8'?>
 <Updates>
  <ApplicationName>{AnyApplication}</ApplicationName>
  <ApplicationVersion>1.0.0</ApplicationVersion>
@@ -7,8 +6,8 @@
   <Name>org.easydiffraction.app</Name>
   <DisplayName>EasyDiffraction</DisplayName>
   <Description>Calculate diffraction patterns and fit a structural model to your data.</Description>
-  <Version>26.20</Version>
-  <ReleaseDate>2026-12-17</ReleaseDate>
+  <Version>26.19</Version>
+  <ReleaseDate>2026-12-15</ReleaseDate>
   <Default>true</Default>
   <ForcedInstallation>true</ForcedInstallation>
   <RequiresAdminRights>false</RequiresAdminRights>
@@ -16,10 +15,10 @@
   <SortingPriority>200</SortingPriority>
   <Script>installscript.qs</Script>
   <Dependencies>org.easydiffraction.app.maintenancetool</Dependencies>
-  <UpdateFile CompressedSize="92673317" OS="Any" UncompressedSize="372191814" />
-  <ContentSha1>756327ecae72bb87e62f5876e2d7b4269198c244</ContentSha1>
+  <UpdateFile CompressedSize="95528931" OS="Any" UncompressedSize="374854398"/>
+  <ContentSha1>9bef894ba14f8ed8f5c8ab7cf0260a643bc872c8</ContentSha1>
   <DownloadableArchives>bin.7z,lib.7z,libexec.7z,share.7z,content.7z</DownloadableArchives>
-  <SHA1>c4bfb1a7097f00598e221203b5db6be67a3b60bd</SHA1>
+  <SHA1>a6c8dcc780059398cb47f3fd47a85929fea55965</SHA1>
  </PackageUpdate>
  <PackageUpdate>
   <Name>org.easydiffraction.app.assistant</Name>
@@ -33,7 +32,7 @@
   <Replaces>org.easyscience.edi.assistant</Replaces>
   <SortingPriority>100</SortingPriority>
   <Script>assistantscript.qs</Script>
-  <UpdateFile CompressedSize="104893038" OS="Any" UncompressedSize="402776336" />
+  <UpdateFile CompressedSize="104893038" OS="Any" UncompressedSize="402776336"/>
   <ContentSha1>1c33a9e99670fad268048930621d0457a52ecbe4</ContentSha1>
   <DownloadableArchives>libexec.7z,content.7z</DownloadableArchives>
   <UserInterfaces>AssistantForm.ui,ProgressForm.ui,DoneForm.ui</UserInterfaces>
@@ -49,7 +48,7 @@
   <Default>false</Default>
   <RequiresAdminRights>false</RequiresAdminRights>
   <SortingPriority>90</SortingPriority>
-  <UpdateFile CompressedSize="124393933" OS="Any" UncompressedSize="371430668" />
+  <UpdateFile CompressedSize="124393933" OS="Any" UncompressedSize="371430668"/>
   <ContentSha1>5b6b9d233b41802d66542005511b4c2780a9bb8c</ContentSha1>
   <DownloadableArchives>libexec.7z,content.7z</DownloadableArchives>
   <SHA1>a5c8f083937a90f27c4a8b6a13524f55759cebf5</SHA1>
@@ -64,7 +63,7 @@
   <Default>false</Default>
   <RequiresAdminRights>false</RequiresAdminRights>
   <SortingPriority>80</SortingPriority>
-  <UpdateFile CompressedSize="151806951" OS="Any" UncompressedSize="233594614" />
+  <UpdateFile CompressedSize="151806951" OS="Any" UncompressedSize="233594614"/>
   <ContentSha1>eb0d7b3014544a5dfede6862031584ae847f5279</ContentSha1>
   <DownloadableArchives>libexec.7z,content.7z</DownloadableArchives>
   <SHA1>c510e646707757eef28d1d3bd2e397f7652d10f2</SHA1>
@@ -81,7 +80,7 @@
   <Replaces>org.easyscience.edi.maintenancetool</Replaces>
   <SortingPriority>150</SortingPriority>
   <Script>maintenancescript.qs</Script>
-  <UpdateFile CompressedSize="3788754" OS="Any" UncompressedSize="12398469" />
+  <UpdateFile CompressedSize="3788754" OS="Any" UncompressedSize="12398469"/>
   <ContentSha1>528d4c618a9f58246e571ef2489fc64efaaa8a3c</ContentSha1>
   <DownloadableArchives>maintenance-update.7z</DownloadableArchives>
   <SHA1>43e7d42b849bfc4f0c74362b5b6f0d23e85b8e29</SHA1>
@@ -96,7 +95,7 @@
   <Default>false</Default>
   <RequiresAdminRights>false</RequiresAdminRights>
   <SortingPriority>70</SortingPriority>
-  <UpdateFile CompressedSize="180452502" OS="Any" UncompressedSize="190971445" />
+  <UpdateFile CompressedSize="180452502" OS="Any" UncompressedSize="190971445"/>
   <ContentSha1>aee4d1f249926d67959738a5542e9bf0e531421a</ContentSha1>
   <DownloadableArchives>share.7z,content.7z</DownloadableArchives>
   <SHA1>caea141f597e47070eb232e0acb22060d9e4b038</SHA1>
