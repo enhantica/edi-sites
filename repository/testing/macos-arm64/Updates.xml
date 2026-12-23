@@ -7,18 +7,18 @@
   <Name>org.easydiffraction.app</Name>
   <DisplayName>EasyDiffraction</DisplayName>
   <Description>Calculate diffraction patterns and fit a structural model to your data.</Description>
-  <Version>26.20.1</Version>
-  <ReleaseDate>2026-12-23</ReleaseDate>
+  <Version>26.19.1</Version>
+  <ReleaseDate>2026-12-15</ReleaseDate>
   <Default>true</Default>
   <ForcedInstallation>true</ForcedInstallation>
   <RequiresAdminRights>false</RequiresAdminRights>
   <Replaces>org.easyscience.edi</Replaces>
   <SortingPriority>200</SortingPriority>
   <Script>installscript.qs</Script>
-  <UpdateFile CompressedSize="68612320" OS="Any" UncompressedSize="253621329" />
-  <ContentSha1>bb4de226cce2ff97df778c42cb35b73986b9d6bd</ContentSha1>
+  <UpdateFile CompressedSize="69898570" OS="Any" UncompressedSize="258983379" />
+  <ContentSha1>ee4a70b91b2adc21a41ea7d88ee344ea9a989b2a</ContentSha1>
   <DownloadableArchives>EasyDiffraction.app.7z,libexec.7z,content.7z</DownloadableArchives>
-  <SHA1>5e158139191498abb05dbeea9442e30587f73bd0</SHA1>
+  <SHA1>79a24efa000255f387aed2a7414a2d19b5522ceb</SHA1>
  </PackageUpdate>
  <PackageUpdate>
   <Name>org.easydiffraction.app.assistant</Name>
@@ -42,17 +42,17 @@
   <Name>org.easydiffraction.app.maintenancetool</Name>
   <DisplayName>Maintenance tool</DisplayName>
   <Description>Updates and removes EasyDiffraction.</Description>
-  <Version>26.20.1</Version>
-  <ReleaseDate>2026-12-23</ReleaseDate>
+  <Version>26.19</Version>
+  <ReleaseDate>2026-12-15</ReleaseDate>
   <Virtual>true</Virtual>
   <ForcedInstallation>true</ForcedInstallation>
   <RequiresAdminRights>false</RequiresAdminRights>
   <Replaces>org.easyscience.edi.maintenancetool</Replaces>
   <SortingPriority>150</SortingPriority>
   <Script>maintenancescript.qs</Script>
-  <UpdateFile CompressedSize="9441991" OS="Any" UncompressedSize="37955949" />
-  <ContentSha1>cac450ecf2ef9900e7b89f5171c2e5d9106662de</ContentSha1>
+  <UpdateFile CompressedSize="9445345" OS="Any" UncompressedSize="37955949" />
+  <ContentSha1>c06f8be622ab38406d52bcbd25c678607bfab704</ContentSha1>
   <DownloadableArchives>maintenance-update.7z</DownloadableArchives>
-  <SHA1>a9403321fb5f6672885da2698cf864443fe1a86a</SHA1>
+  <SHA1>934043e0a4181ee57d9a33db98808424d25e0bae</SHA1>
  </PackageUpdate>
-</Updates>
+ </Updates>
