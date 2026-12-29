@@ -1,0 +1,10 @@
+{
+ "id": "pd-xray-cwl_sucrose-11bm",
+ "name": "Sucrose [P2₁]",
+ "description": "Synchrotron X-rays · Pawley fit · Cell and space group, no atoms",
+ "radiation": "xray",
+ "technique": "powder constant wavelength",
+ "instrument": "11-BM",
+ "facility": "APS",
+ "source": "EasyDiffraction"
+}

@@ -1091,6 +1091,35 @@
    ]
   },
   {
+   "id": "pd-xray-cwl_ceo2-round-robin-broadened",
+   "kind": "structure",
+   "name": "CeO₂ [Fm-3m]",
+   "description": "Instrument from a standard · Size and surface roughness of a sample",
+   "formula": "Ce O",
+   "elements": [
+    "Ce",
+    "O"
+   ],
+   "space_group": "F m -3 m",
+   "cell": [
+    5.41,
+    5.41,
+    5.41,
+    90.0,
+    90.0,
+    90.0
+   ],
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "structures/pd-xray-cwl_ceo2-round-robin-broadened.edi",
+     "format": "edi",
+     "sha256": "4214b2e9d3834b9bd8b1789658154f39511252387717fad8bec20b1ed10c685a",
+     "bytes": 527
+    }
+   ]
+  },
+  {
    "id": "pd-xray-cwl_ceo2-round-robin_sample-broadened",
    "kind": "structure",
    "name": "CeO₂ [Fm-3m]",
@@ -1298,6 +1327,30 @@
      "format": "edi",
      "sha256": "da93219b1c93fd500017cfb6fb3629b737068b5b50b380e720f00319ceb439da",
      "bytes": 267
+    }
+   ]
+  },
+  {
+   "id": "pd-xray-cwl_sucrose-11bm-sucrose",
+   "kind": "structure",
+   "name": "Sucrose [P2₁]",
+   "description": "Synchrotron X-rays · Pawley fit · Cell and space group, no atoms",
+   "space_group": "P 1 21 1",
+   "cell": [
+    10.81,
+    8.664,
+    7.717,
+    90.0,
+    102.98,
+    90.0
+   ],
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "structures/pd-xray-cwl_sucrose-11bm-sucrose.edi",
+     "format": "edi",
+     "sha256": "1626d2ad1d606d10d5f4781da1748c3ac57664e761e1b1a6c5d60432e3e96bae",
+     "bytes": 265
     }
    ]
   },
@@ -2577,6 +2630,28 @@
      "format": "edi",
      "sha256": "7d687aabe6f5ee9062b6a31816cdcc5f7b6789c63f2ed4f4dfe0700ce99af6ad",
      "bytes": 180367
+    }
+   ]
+  },
+  {
+   "id": "pd-xray-cwl_sucrose-11bm-bm11",
+   "kind": "experiment",
+   "name": "Sucrose [P2₁]",
+   "description": "Synchrotron X-rays · Pawley fit · Cell and space group, no atoms",
+   "radiation": "xray",
+   "technique": "powder constant wavelength",
+   "instrument": "11-BM",
+   "facility": "APS",
+   "source": "EasyDiffraction",
+   "structures": [
+    "pd-xray-cwl_sucrose-11bm-sucrose"
+   ],
+   "files": [
+    {
+     "path": "experiments/pd-xray-cwl_sucrose-11bm-bm11.edi",
+     "format": "edi",
+     "sha256": "2698b90b7b4928f91dc4b9bef005a5447706cf90c8bb624f0a0dd3ad8d137675",
+     "bytes": 721160
     }
    ]
   },
@@ -5958,6 +6033,50 @@
    ]
   },
   {
+   "id": "pd-xray-cwl_ceo2-round-robin-lemans",
+   "kind": "data",
+   "name": "lemans.irf",
+   "description": "Instrument from a standard · Size and surface roughness of a sample",
+   "formula": "Ce O",
+   "elements": [
+    "Ce",
+    "O"
+   ],
+   "radiation": "xray",
+   "technique": "powder constant wavelength",
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "data/pd-xray-cwl_ceo2-round-robin-lemans.irf",
+     "format": "irf",
+     "sha256": "f3bac7b33960c67828f257a6c67a3aa0943db7b8c78341c072f6a4fc4d3a62cb",
+     "bytes": 505
+    }
+   ]
+  },
+  {
+   "id": "pd-xray-cwl_ceo2-round-robin-sample-data",
+   "kind": "data",
+   "name": "CeO₂ [Fm-3m]",
+   "description": "Instrument from a standard · Size and surface roughness of a sample",
+   "formula": "Ce O",
+   "elements": [
+    "Ce",
+    "O"
+   ],
+   "radiation": "xray",
+   "technique": "powder constant wavelength",
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "data/pd-xray-cwl_ceo2-round-robin-sample.xye",
+     "format": "xye",
+     "sha256": "4248b6cec4d68b1a1ed3c20981f891bd5b6527879908d914f710d1c5170e05e1",
+     "bytes": 366903
+    }
+   ]
+  },
+  {
    "id": "pd-xray-cwl_ceo2-round-robin-standard-data",
    "kind": "data",
    "name": "CeO₂ [Fm-3m]",
@@ -6604,6 +6723,25 @@
      "format": "xye",
      "sha256": "413ce5d1896cc504409de5667dbe3c1b27210e8dd1c631549474befd21be62bf",
      "bytes": 171979
+    }
+   ]
+  },
+  {
+   "id": "pd-xray-cwl_sucrose-11bm-bm11-data",
+   "kind": "data",
+   "name": "Sucrose [P2₁]",
+   "description": "Synchrotron X-rays · Pawley fit · Cell and space group, no atoms",
+   "radiation": "xray",
+   "technique": "powder constant wavelength",
+   "instrument": "11-BM",
+   "facility": "APS",
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "data/pd-xray-cwl_sucrose-11bm-bm11.xye",
+     "format": "xye",
+     "sha256": "bfe52118abe5a6350c85feafd9d67bd68f2fb4094f1a946d6b2acb6d93fdb9d9",
+     "bytes": 581782
     }
    ]
   },
@@ -10203,6 +10341,25 @@
      "format": "zip",
      "sha256": "659c82789293418949b63830740c2c1b01251882223343a7dce4a93f6d4894cb",
      "bytes": 45370
+    }
+   ]
+  },
+  {
+   "id": "pd-xray-cwl_sucrose-11bm",
+   "kind": "project",
+   "name": "Sucrose [P2₁]",
+   "description": "Synchrotron X-rays · Pawley fit · Cell and space group, no atoms",
+   "radiation": "xray",
+   "technique": "powder constant wavelength",
+   "instrument": "11-BM",
+   "facility": "APS",
+   "source": "EasyDiffraction",
+   "files": [
+    {
+     "path": "projects/pd-xray-cwl_sucrose-11bm.zip",
+     "format": "zip",
+     "sha256": "884907012b6dd365930dfc305a772405e695f523910eb2d95c259c21dda600b0",
+     "bytes": 284382
     }
    ]
   },
