@@ -11,7 +11,7 @@
  ],
  "formula": "Al O Y",
  "name": "YAlO₃ [Pbnm] / Al₂O₃ [R-3c]",
- "description": "2 phases at 3 K · Neutron powder data · Shared peak shape fit",
+ "description": "Two oxides at 3 K · One shared peak shape",
  "radiation": "neutron",
  "technique": "powder constant wavelength",
  "instrument": "SPODI",

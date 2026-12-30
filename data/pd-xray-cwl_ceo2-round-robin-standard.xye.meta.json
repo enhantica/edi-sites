@@ -6,7 +6,7 @@
  ],
  "formula": "Ce O",
  "name": "CeO₂ [Fm-3m]",
- "description": "Size-strain round robin · the standard",
+ "description": "Instrument from a standard · Size and surface roughness of a sample",
  "radiation": "xray",
  "technique": "powder constant wavelength",
  "source": "EasyDiffraction"

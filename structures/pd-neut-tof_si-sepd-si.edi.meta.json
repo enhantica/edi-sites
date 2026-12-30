@@ -1,6 +1,6 @@
 {
  "id": "pd-neut-tof_si-sepd-si",
  "name": "Silicon [Fd-3m]",
- "description": "Silicon standard · Neutron time-of-flight data · Peak shape fit",
+ "description": "Silicon standard · Time-of-flight peak shape",
  "source": "EasyDiffraction"
 }

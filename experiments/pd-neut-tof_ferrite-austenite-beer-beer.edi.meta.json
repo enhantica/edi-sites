@@ -9,7 +9,7 @@
  ],
  "formula": "Fe",
  "name": "Ferrite [Im-3m] / Austenite [Fm-3m]",
- "description": "Duplex steel · 2 simulated neutron banks · Joint calibration",
+ "description": "Duplex steel · 2 banks fitted together",
  "radiation": "neutron",
  "technique": "powder time-of-flight",
  "instrument": "BEER",

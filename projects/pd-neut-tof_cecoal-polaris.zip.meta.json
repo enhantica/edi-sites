@@ -7,7 +7,7 @@
  ],
  "formula": "Al Ce Co",
  "name": "CeCoAl₃ [Pmma]",
- "description": "CeCoAl₃ · Neutron time-of-flight data · Structure and background fit",
+ "description": "Cerium intermetallic · Background as a polynomial",
  "radiation": "neutron",
  "technique": "powder time-of-flight",
  "instrument": "POLARIS",

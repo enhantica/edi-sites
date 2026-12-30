@@ -10,7 +10,7 @@
  ],
  "formula": "O Pb S",
  "name": "PbSO₄ [Pnma]",
- "description": "Lead sulfate · Neutron and X-ray data · Joint structure fit",
+ "description": "Lead sulfate · Neutrons and X-rays fitted together",
  "radiation": "neutron",
  "technique": "powder constant wavelength",
  "source": "EasyDiffraction"

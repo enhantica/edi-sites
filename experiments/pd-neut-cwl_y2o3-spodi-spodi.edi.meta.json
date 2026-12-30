@@ -9,7 +9,7 @@
  ],
  "formula": "O Y",
  "name": "Y₂O₃ [Ia-3]",
- "description": "Yttrium oxide · Neutron powder data · Directional atom motion fit",
+ "description": "Yttrium oxide · Anisotropic atom displacements",
  "radiation": "neutron",
  "technique": "powder constant wavelength",
  "instrument": "SPODI",

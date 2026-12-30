@@ -7,7 +7,7 @@
  ],
  "formula": "La Mn O",
  "name": "LaMnO₃ [Pbnm]",
- "description": "Perovskite manganite · Size and strain · Stephens anisotropic strain",
+ "description": "Perovskite manganite · Crystallite size and anisotropic strain",
  "radiation": "neutron",
  "technique": "powder constant wavelength",
  "source": "EasyDiffraction"

@@ -9,7 +9,7 @@
  ],
  "formula": "Cu Ga Mn O Y",
  "name": "Y₂CuGaMn₄O₁₂ [P4₂/nm′c′]",
- "description": "Magnetic oxide · 32 temperatures × 4 banks · Joint fits",
+ "description": "Magnetic oxide · 32 temperatures, 4 banks each",
  "radiation": "neutron",
  "technique": "powder time-of-flight",
  "instrument": "WISH",

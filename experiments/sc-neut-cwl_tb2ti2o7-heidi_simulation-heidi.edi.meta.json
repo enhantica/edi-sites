@@ -10,7 +10,7 @@
  ],
  "formula": "O Tb Ti",
  "name": "Tb₂Ti₂O₇ [Fd-3m]",
- "description": "Terbium titanate crystal · No measured data · Simulated reflections",
+ "description": "Terbium titanate · Calculated reflections, no measured data",
  "radiation": "neutron",
  "technique": "single crystal constant wavelength",
  "instrument": "HEiDi",

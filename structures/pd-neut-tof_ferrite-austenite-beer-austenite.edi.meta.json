@@ -1,6 +1,6 @@
 {
  "id": "pd-neut-tof_ferrite-austenite-beer-austenite",
  "name": "Ferrite [Im-3m] / Austenite [Fm-3m]",
- "description": "Duplex steel · 2 simulated neutron banks · Joint calibration",
+ "description": "Duplex steel · 2 banks fitted together",
  "source": "EasyDiffraction"
 }

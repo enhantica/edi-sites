@@ -1,0 +1,16 @@
+{
+ "id": "pd-xray-cwl_ceo2-round-robin-sample",
+ "structures": [
+  "pd-xray-cwl_ceo2-round-robin-broadened"
+ ],
+ "elements": [
+  "Ce",
+  "O"
+ ],
+ "formula": "Ce O",
+ "name": "CeO₂ [Fm-3m]",
+ "description": "Instrument from a standard · Size and surface roughness of a sample",
+ "radiation": "xray",
+ "technique": "powder constant wavelength",
+ "source": "EasyDiffraction"
+}

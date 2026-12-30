@@ -9,7 +9,7 @@
  ],
  "formula": "Ni O",
  "name": "NiO [C_c2/c]",
- "description": "Magnetic nickel oxide · Simulated neutron data · Magnetic moment fit",
+ "description": "Nickel oxide · Antiferromagnetic order",
  "radiation": "neutron",
  "technique": "powder constant wavelength",
  "instrument": "D20",

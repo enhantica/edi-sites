@@ -1,6 +1,6 @@
 {
  "id": "pd-xray-cwl_ceo2-round-robin-annealed",
  "name": "CeO₂ [Fm-3m]",
- "description": "Size-strain round robin · the standard",
+ "description": "Instrument from a standard · Size and surface roughness of a sample",
  "source": "EasyDiffraction"
 }

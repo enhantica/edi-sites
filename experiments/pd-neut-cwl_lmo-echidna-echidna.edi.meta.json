@@ -10,7 +10,7 @@
  ],
  "formula": "Li Ni O",
  "name": "LiNiO₂ [R-3m]",
- "description": "Layered lithium nickel oxide · Neutron data · Li/Ni site mixing fit",
+ "description": "Layered lithium nickel oxide · Li and Ni partly swap sites",
  "radiation": "neutron",
  "technique": "powder constant wavelength",
  "instrument": "ECHIDNA",
