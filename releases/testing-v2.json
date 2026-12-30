@@ -231,6 +231,18 @@
             ]
           },
           {
+            "title": "Known limit: on Windows, each start may say that the last session ended unexpectedly. Saved projects are safe. On Windows and on a Mac, copy unsent assistant text before you close the app.",
+            "interfaces": [
+              "desktop"
+            ]
+          },
+          {
+            "title": "Known limit: Save project as needs a new name, even after Replace. To update the open project, use Save.",
+            "interfaces": [
+              "desktop"
+            ]
+          },
+          {
             "title": "Known limit: Aliases open slowly in large projects.",
             "interfaces": [
               "desktop"
