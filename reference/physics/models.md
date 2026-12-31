@@ -23,17 +23,17 @@ Use the exact model identifier to select its explanation. Planned and proposed c
 
 | Type or model | Scope | Explanation |
 | --- | --- | --- |
-| `tof_jorgensen` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> neutron powder | [Physics](https://easydiffraction.org/physics/profiles/tof/#eq-jorgensen) |
-| `tof_jorgensen_von_dreele` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> neutron powder | [Physics](https://easydiffraction.org/physics/profiles/tof/#eq-jorgensen-von-dreele) |
-| `tof_pseudo_voigt` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> neutron powder | [Physics](https://easydiffraction.org/physics/profiles/tof/#tof_pseudo_voigt) |
-| `tof_ikeda_carpenter` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> neutron powder | [Physics](https://easydiffraction.org/physics/profiles/tof/#ikeda-carpenter) |
+| `tof_jorgensen` | <a class="ed-tag ed-tag--type ed-tag--outlined" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> neutron powder | [Physics](https://easydiffraction.org/physics/profiles/tof/#eq-jorgensen) |
+| `tof_jorgensen_von_dreele` | <a class="ed-tag ed-tag--type ed-tag--outlined" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> neutron powder | [Physics](https://easydiffraction.org/physics/profiles/tof/#eq-jorgensen-von-dreele) |
+| `tof_pseudo_voigt` | <a class="ed-tag ed-tag--type ed-tag--outlined" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> neutron powder | [Physics](https://easydiffraction.org/physics/profiles/tof/#tof_pseudo_voigt) |
+| `tof_ikeda_carpenter` | <a class="ed-tag ed-tag--type ed-tag--outlined" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> neutron powder | [Physics](https://easydiffraction.org/physics/profiles/tof/#ikeda-carpenter) |
 
 ## <span class="ed-reference-icon" data-reference-category="absorption" aria-hidden="true">&#61507;</span> Absorption {#absorption}
 
 | Type | Scope | Explanation |
 | --- | --- | --- |
-| `none` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a>/<a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> | [Physics](https://easydiffraction.org/physics/corrections/absorption/#absorption-types) |
-| `cylinder-hewat` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a>; <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> input spelling cylinder | [Physics](https://easydiffraction.org/physics/corrections/absorption/#eq-hewat) |
+| `none` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a>/<a class="ed-tag ed-tag--type ed-tag--outlined" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> | [Physics](https://easydiffraction.org/physics/corrections/absorption/#absorption-types) |
+| `cylinder-hewat` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a>; <a class="ed-tag ed-tag--type ed-tag--outlined" data-ed-tag="beamMode" data-ed-token="time-of-flight" href="../user-guide/glossary/#time-of-flight" title="Time of flight">tof</a> input spelling cylinder | [Physics](https://easydiffraction.org/physics/corrections/absorption/#eq-hewat) |
 | `cylinder-lobanov` | <a class="ed-tag ed-tag--type" data-ed-tag="beamMode" data-ed-token="constant wavelength" href="../user-guide/glossary/#constant-wavelength" title="Constant wavelength">cwl</a> | [Physics](https://easydiffraction.org/physics/corrections/absorption/#eq-lobanov) |
 
 ## <span class="ed-reference-icon" data-reference-category="extinction" aria-hidden="true">&#62373;</span> Extinction {#extinction}
@@ -129,10 +129,9 @@ The current [nuclear neutron](https://easydiffraction.org/physics/diffraction/#e
 
 | Type | Scope | Explanation |
 | --- | --- | --- |
-| `auto` | least-squares; selected strategies have bound restrictions | [Physics](https://easydiffraction.org/physics/minimization/#eq-lm) |
-| `ladder` | least-squares; selected strategies have bound restrictions | [Physics](https://easydiffraction.org/physics/minimization/#eq-lm) |
 | `fast_descent` | least-squares; selected strategies have bound restrictions | [Physics](https://easydiffraction.org/physics/minimization/#eq-lm) |
-| `fast_descent_and_ladder` | least-squares; selected strategies have bound restrictions | [Physics](https://easydiffraction.org/physics/minimization/#eq-lm) |
+| `ladder` | least-squares; selected strategies have bound restrictions | [Physics](https://easydiffraction.org/physics/minimization/#eq-lm) |
+| `combined` | least-squares; selected strategies have bound restrictions | [Physics](https://easydiffraction.org/physics/minimization/#eq-lm) |
 
 ## <span class="ed-reference-icon" data-reference-category="preferred-orientation" aria-hidden="true">&#61774;</span> Preferred orientation {#preferred-orientation}
 

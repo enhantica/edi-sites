@@ -394,50 +394,50 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
 
     | Parameter or field | Python name |
     | --- | --- |
-    | [Symmetry operation](https://easydiffraction.org/physics/parameters/#space-group-symop-operation-xyz) | — |
+    | [Symmetry operation](https://easydiffraction.org/physics/parameters/#space-group-symop-operation-xyz) | <code>project.structures[0].space_group_symop.operation_xyz</code> |
 
     **[<span class="ed-reference-icon" data-reference-category="expanded-atom-site" aria-hidden="true">&#62113;</span> Atom in the cell](https://easydiffraction.org/physics/parameters/#expanded-atom-site)**
 
     | Parameter or field | Python name |
     | --- | --- |
-    | [Source atom site](https://easydiffraction.org/physics/parameters/#expanded-atom-site-atom-site-id) | — |
-    | [Generating symmetry operation](https://easydiffraction.org/physics/parameters/#expanded-atom-site-site-symmetry) | — |
-    | [Fractional x-coordinate](https://easydiffraction.org/physics/parameters/#expanded-atom-site-fract-x) | — |
-    | [Fractional y-coordinate](https://easydiffraction.org/physics/parameters/#expanded-atom-site-fract-y) | — |
-    | [Fractional z-coordinate](https://easydiffraction.org/physics/parameters/#expanded-atom-site-fract-z) | — |
-    | [Cartesian x-coordinate](https://easydiffraction.org/physics/parameters/#expanded-atom-site-cartn-x) | — |
-    | [Cartesian y-coordinate](https://easydiffraction.org/physics/parameters/#expanded-atom-site-cartn-y) | — |
-    | [Cartesian z-coordinate](https://easydiffraction.org/physics/parameters/#expanded-atom-site-cartn-z) | — |
-    | [Occupancy](https://easydiffraction.org/physics/parameters/#expanded-atom-site-occupancy) | — |
-    | [Isotropic displacement U](https://easydiffraction.org/physics/parameters/#expanded-atom-site-u-iso) | — |
-    | [Coincident-atom cluster](https://easydiffraction.org/physics/parameters/#expanded-atom-site-cluster-id) | — |
+    | [Source atom site](https://easydiffraction.org/physics/parameters/#expanded-atom-site-atom-site-id) | <code>project.structures[0].expanded_atom_sites.atom_site_id</code> |
+    | [Generating symmetry operation](https://easydiffraction.org/physics/parameters/#expanded-atom-site-site-symmetry) | <code>project.structures[0].expanded_atom_sites.site_symmetry</code> |
+    | [Fractional x-coordinate](https://easydiffraction.org/physics/parameters/#expanded-atom-site-fract-x) | <code>project.structures[0].expanded_atom_sites.fract_x</code> |
+    | [Fractional y-coordinate](https://easydiffraction.org/physics/parameters/#expanded-atom-site-fract-y) | <code>project.structures[0].expanded_atom_sites.fract_y</code> |
+    | [Fractional z-coordinate](https://easydiffraction.org/physics/parameters/#expanded-atom-site-fract-z) | <code>project.structures[0].expanded_atom_sites.fract_z</code> |
+    | [Cartesian x-coordinate](https://easydiffraction.org/physics/parameters/#expanded-atom-site-cartn-x) | <code>project.structures[0].expanded_atom_sites.cartn_x</code> |
+    | [Cartesian y-coordinate](https://easydiffraction.org/physics/parameters/#expanded-atom-site-cartn-y) | <code>project.structures[0].expanded_atom_sites.cartn_y</code> |
+    | [Cartesian z-coordinate](https://easydiffraction.org/physics/parameters/#expanded-atom-site-cartn-z) | <code>project.structures[0].expanded_atom_sites.cartn_z</code> |
+    | [Occupancy](https://easydiffraction.org/physics/parameters/#expanded-atom-site-occupancy) | <code>project.structures[0].expanded_atom_sites.occupancy</code> |
+    | [Isotropic displacement U](https://easydiffraction.org/physics/parameters/#expanded-atom-site-u-iso) | <code>project.structures[0].expanded_atom_sites.u_iso</code> |
+    | [Coincident-atom cluster](https://easydiffraction.org/physics/parameters/#expanded-atom-site-cluster-id) | <code>project.structures[0].expanded_atom_sites.cluster_id</code> |
 
     **[<span class="ed-reference-icon" data-reference-category="geom-bond" aria-hidden="true">&#63396;</span> Bond](https://easydiffraction.org/physics/parameters/#geom-bond)**
 
     | Parameter or field | Python name |
     | --- | --- |
-    | [Atom 1](https://easydiffraction.org/physics/parameters/#geom-bond-expanded-atom-site-id-1) | — |
-    | [Atom 2](https://easydiffraction.org/physics/parameters/#geom-bond-expanded-atom-site-id-2) | — |
-    | [Site 1](https://easydiffraction.org/physics/parameters/#geom-bond-atom-site-label-1) | — |
-    | [Site 2](https://easydiffraction.org/physics/parameters/#geom-bond-atom-site-label-2) | — |
-    | [Symmetry 1](https://easydiffraction.org/physics/parameters/#geom-bond-site-symmetry-1) | — |
-    | [Symmetry 2](https://easydiffraction.org/physics/parameters/#geom-bond-site-symmetry-2) | — |
-    | [Distance](https://easydiffraction.org/physics/parameters/#geom-bond-distance) | — |
+    | [Atom 1](https://easydiffraction.org/physics/parameters/#geom-bond-expanded-atom-site-id-1) | <code>project.structures[0].geom_bond.expanded_atom_site_id_1</code> |
+    | [Atom 2](https://easydiffraction.org/physics/parameters/#geom-bond-expanded-atom-site-id-2) | <code>project.structures[0].geom_bond.expanded_atom_site_id_2</code> |
+    | [Site 1](https://easydiffraction.org/physics/parameters/#geom-bond-atom-site-label-1) | <code>project.structures[0].geom_bond.atom_site_label_1</code> |
+    | [Site 2](https://easydiffraction.org/physics/parameters/#geom-bond-atom-site-label-2) | <code>project.structures[0].geom_bond.atom_site_label_2</code> |
+    | [Symmetry 1](https://easydiffraction.org/physics/parameters/#geom-bond-site-symmetry-1) | <code>project.structures[0].geom_bond.site_symmetry_1</code> |
+    | [Symmetry 2](https://easydiffraction.org/physics/parameters/#geom-bond-site-symmetry-2) | <code>project.structures[0].geom_bond.site_symmetry_2</code> |
+    | [Distance](https://easydiffraction.org/physics/parameters/#geom-bond-distance) | <code>project.structures[0].geom_bond.distance</code> |
 
     **[<span class="ed-reference-icon" data-reference-category="atom-sites-cartn-transform" aria-hidden="true">&#62923;</span> Cartesian frame](https://easydiffraction.org/physics/parameters/#atom-sites-cartn-transform)**
 
     | Parameter or field | Python name |
     | --- | --- |
-    | [Coordinate-transform element 11](https://easydiffraction.org/physics/parameters/#atom-sites-cartn-transform-mat-11) | — |
-    | [Coordinate-transform element 12](https://easydiffraction.org/physics/parameters/#atom-sites-cartn-transform-mat-12) | — |
-    | [Coordinate-transform element 13](https://easydiffraction.org/physics/parameters/#atom-sites-cartn-transform-mat-13) | — |
-    | [Coordinate-transform element 21](https://easydiffraction.org/physics/parameters/#atom-sites-cartn-transform-mat-21) | — |
-    | [Coordinate-transform element 22](https://easydiffraction.org/physics/parameters/#atom-sites-cartn-transform-mat-22) | — |
-    | [Coordinate-transform element 23](https://easydiffraction.org/physics/parameters/#atom-sites-cartn-transform-mat-23) | — |
-    | [Coordinate-transform element 31](https://easydiffraction.org/physics/parameters/#atom-sites-cartn-transform-mat-31) | — |
-    | [Coordinate-transform element 32](https://easydiffraction.org/physics/parameters/#atom-sites-cartn-transform-mat-32) | — |
-    | [Coordinate-transform element 33](https://easydiffraction.org/physics/parameters/#atom-sites-cartn-transform-mat-33) | — |
-    | [Axes](https://easydiffraction.org/physics/parameters/#atom-sites-cartn-transform-axes) | — |
+    | [Coordinate-transform element 11](https://easydiffraction.org/physics/parameters/#atom-sites-cartn-transform-mat-11) | <code>project.structures[0].atom_sites_cartn_transform.mat_11</code> |
+    | [Coordinate-transform element 12](https://easydiffraction.org/physics/parameters/#atom-sites-cartn-transform-mat-12) | <code>project.structures[0].atom_sites_cartn_transform.mat_12</code> |
+    | [Coordinate-transform element 13](https://easydiffraction.org/physics/parameters/#atom-sites-cartn-transform-mat-13) | <code>project.structures[0].atom_sites_cartn_transform.mat_13</code> |
+    | [Coordinate-transform element 21](https://easydiffraction.org/physics/parameters/#atom-sites-cartn-transform-mat-21) | <code>project.structures[0].atom_sites_cartn_transform.mat_21</code> |
+    | [Coordinate-transform element 22](https://easydiffraction.org/physics/parameters/#atom-sites-cartn-transform-mat-22) | <code>project.structures[0].atom_sites_cartn_transform.mat_22</code> |
+    | [Coordinate-transform element 23](https://easydiffraction.org/physics/parameters/#atom-sites-cartn-transform-mat-23) | <code>project.structures[0].atom_sites_cartn_transform.mat_23</code> |
+    | [Coordinate-transform element 31](https://easydiffraction.org/physics/parameters/#atom-sites-cartn-transform-mat-31) | <code>project.structures[0].atom_sites_cartn_transform.mat_31</code> |
+    | [Coordinate-transform element 32](https://easydiffraction.org/physics/parameters/#atom-sites-cartn-transform-mat-32) | <code>project.structures[0].atom_sites_cartn_transform.mat_32</code> |
+    | [Coordinate-transform element 33](https://easydiffraction.org/physics/parameters/#atom-sites-cartn-transform-mat-33) | <code>project.structures[0].atom_sites_cartn_transform.mat_33</code> |
+    | [Axes](https://easydiffraction.org/physics/parameters/#atom-sites-cartn-transform-axes) | <code>project.structures[0].atom_sites_cartn_transform.axes</code> |
 
 === "CIF"
 
@@ -1214,12 +1214,12 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
 
     | Parameter or field | Python name |
     | --- | --- |
-    | [Min](https://easydiffraction.org/physics/parameters/#data-range-two-theta-min) | — |
-    | [Max](https://easydiffraction.org/physics/parameters/#data-range-two-theta-max) | — |
+    | [Min](https://easydiffraction.org/physics/parameters/#data-range-two-theta-min) | <code>project.experiments[0].data_range.two_theta_min</code> |
+    | [Max](https://easydiffraction.org/physics/parameters/#data-range-two-theta-max) | <code>project.experiments[0].data_range.two_theta_max</code> |
     | [Step](https://easydiffraction.org/physics/parameters/#data-range-two-theta-step) | — |
     | [Scattering angle](https://easydiffraction.org/physics/parameters/#data-range-two-theta) | — |
-    | [Min](https://easydiffraction.org/physics/parameters/#data-range-time-of-flight-min) | — |
-    | [Max](https://easydiffraction.org/physics/parameters/#data-range-time-of-flight-max) | — |
+    | [Min](https://easydiffraction.org/physics/parameters/#data-range-time-of-flight-min) | <code>project.experiments[0].data_range.time_of_flight_min</code> |
+    | [Max](https://easydiffraction.org/physics/parameters/#data-range-time-of-flight-max) | <code>project.experiments[0].data_range.time_of_flight_max</code> |
     | [Step](https://easydiffraction.org/physics/parameters/#data-range-time-of-flight-step) | — |
     | [Time of flight](https://easydiffraction.org/physics/parameters/#data-range-time-of-flight) | — |
 
@@ -1255,15 +1255,15 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
 
     | Parameter or field | Python name |
     | --- | --- |
-    | [Estimation mode](https://easydiffraction.org/physics/parameters/#background-estimate-mode) | — |
-    | [Method](https://easydiffraction.org/physics/parameters/#background-estimate-method) | — |
-    | [Peak width](https://easydiffraction.org/physics/parameters/#background-estimate-width) | — |
-    | [Smoothness](https://easydiffraction.org/physics/parameters/#background-estimate-smoothness) | — |
-    | [Number of background anchors](https://easydiffraction.org/physics/parameters/#background-estimate-n-points) | — |
-    | [Background thinning tolerance](https://easydiffraction.org/physics/parameters/#background-estimate-tolerance) | — |
-    | [Anchors within peaks](https://easydiffraction.org/physics/parameters/#background-estimate-in-peaks) | — |
-    | [Calculated-peak treatment](https://easydiffraction.org/physics/parameters/#background-estimate-use-model) | — |
-    | [Max terms](https://easydiffraction.org/physics/parameters/#background-estimate-max-terms) | — |
+    | [Estimation mode](https://easydiffraction.org/physics/parameters/#background-estimate-mode) | <code>project.experiments[0].background_estimate.mode</code> |
+    | [Method](https://easydiffraction.org/physics/parameters/#background-estimate-method) | <code>project.experiments[0].background_estimate.method</code> |
+    | [Peak width](https://easydiffraction.org/physics/parameters/#background-estimate-width) | <code>project.experiments[0].background_estimate.width</code> |
+    | [Smoothness](https://easydiffraction.org/physics/parameters/#background-estimate-smoothness) | <code>project.experiments[0].background_estimate.smoothness</code> |
+    | [Number of background anchors](https://easydiffraction.org/physics/parameters/#background-estimate-n-points) | <code>project.experiments[0].background_estimate.n_points</code> |
+    | [Background thinning tolerance](https://easydiffraction.org/physics/parameters/#background-estimate-tolerance) | <code>project.experiments[0].background_estimate.tolerance</code> |
+    | [Anchors within peaks](https://easydiffraction.org/physics/parameters/#background-estimate-in-peaks) | <code>project.experiments[0].background_estimate.in_peaks</code> |
+    | [Calculated-peak treatment](https://easydiffraction.org/physics/parameters/#background-estimate-use-model) | <code>project.experiments[0].background_estimate.use_model</code> |
+    | [Max terms](https://easydiffraction.org/physics/parameters/#background-estimate-max-terms) | <code>project.experiments[0].background_estimate.max_terms</code> |
     | [Inputs digest](https://easydiffraction.org/physics/parameters/#background-estimate-inputs-digest) | — |
     | [Points digest](https://easydiffraction.org/physics/parameters/#background-estimate-points-digest) | — |
 
@@ -1315,7 +1315,7 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
     | [Gaussian broadening W](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-gauss-w) | <code>project.experiments[0].instrument_profile.broad_gauss_w</code> |
     | [Lorentzian broadening X](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-x) | <code>project.experiments[0].instrument_profile.broad_lorentz_x</code> |
     | [Lorentzian broadening Y](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-y) | <code>project.experiments[0].instrument_profile.broad_lorentz_y</code> |
-    | [Lorentzian broadening Z](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-z) | — |
+    | [Lorentzian broadening Z](https://easydiffraction.org/physics/parameters/#instrument-profile-broad-lorentz-z) | <code>project.experiments[0].instrument_profile.broad_lorentz_z</code> |
     | [FCJ asymmetry S/L](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-fcj-sl) | <code>project.experiments[0].instrument_profile.asym_fcj_sl</code> |
     | [FCJ asymmetry D/L](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-fcj-dl) | <code>project.experiments[0].instrument_profile.asym_fcj_dl</code> |
     | [Bérar-Baldinozzi asymmetry A₀](https://easydiffraction.org/physics/parameters/#instrument-profile-asym-bb-a0) | <code>project.experiments[0].instrument_profile.asym_bb_a0</code> |
@@ -1331,20 +1331,20 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
 
     | Parameter or field | Python name |
     | --- | --- |
-    | [Ξ size](https://easydiffraction.org/physics/parameters/#microstructure-size-mixing) | — |
-    | [Ξ strain](https://easydiffraction.org/physics/parameters/#microstructure-strain-mixing) | — |
-    | [Size G](https://easydiffraction.org/physics/parameters/#microstructure-size-gauss) | — |
-    | [Strain G](https://easydiffraction.org/physics/parameters/#microstructure-strain-gauss) | — |
-    | [Size L](https://easydiffraction.org/physics/parameters/#microstructure-size-lorentz) | — |
-    | [Strain L](https://easydiffraction.org/physics/parameters/#microstructure-strain-lorentz) | — |
-    | [Structure](https://easydiffraction.org/physics/parameters/#microstructure-structure-id) | — |
-    | [Size model](https://easydiffraction.org/physics/parameters/#microstructure-size-model) | — |
-    | [Ellipsoid form](https://easydiffraction.org/physics/parameters/#microstructure-size-ellipsoid-form) | — |
-    | [Axial form](https://easydiffraction.org/physics/parameters/#microstructure-size-axial-form) | — |
-    | [Strain model](https://easydiffraction.org/physics/parameters/#microstructure-strain-model) | — |
-    | [H](https://easydiffraction.org/physics/parameters/#microstructure-size-index-h) | — |
-    | [K](https://easydiffraction.org/physics/parameters/#microstructure-size-index-k) | — |
-    | [L](https://easydiffraction.org/physics/parameters/#microstructure-size-index-l) | — |
+    | [Ξ size](https://easydiffraction.org/physics/parameters/#microstructure-size-mixing) | <code>project.experiments[0].microstructure[0].size_mixing</code> |
+    | [Ξ strain](https://easydiffraction.org/physics/parameters/#microstructure-strain-mixing) | <code>project.experiments[0].microstructure[0].strain_mixing</code> |
+    | [Size G](https://easydiffraction.org/physics/parameters/#microstructure-size-gauss) | <code>project.experiments[0].microstructure[0].size_gauss</code> |
+    | [Strain G](https://easydiffraction.org/physics/parameters/#microstructure-strain-gauss) | <code>project.experiments[0].microstructure[0].strain_gauss</code> |
+    | [Size L](https://easydiffraction.org/physics/parameters/#microstructure-size-lorentz) | <code>project.experiments[0].microstructure[0].size_lorentz</code> |
+    | [Strain L](https://easydiffraction.org/physics/parameters/#microstructure-strain-lorentz) | <code>project.experiments[0].microstructure[0].strain_lorentz</code> |
+    | [Structure](https://easydiffraction.org/physics/parameters/#microstructure-structure-id) | <code>project.experiments[0].microstructure[0].structure_id</code> |
+    | [Size model](https://easydiffraction.org/physics/parameters/#microstructure-size-model) | <code>project.experiments[0].microstructure[0].size_model</code> |
+    | [Ellipsoid form](https://easydiffraction.org/physics/parameters/#microstructure-size-ellipsoid-form) | <code>project.experiments[0].microstructure[0].size_ellipsoid_form</code> |
+    | [Axial form](https://easydiffraction.org/physics/parameters/#microstructure-size-axial-form) | <code>project.experiments[0].microstructure[0].size_axial_form</code> |
+    | [Strain model](https://easydiffraction.org/physics/parameters/#microstructure-strain-model) | <code>project.experiments[0].microstructure[0].strain_model</code> |
+    | [H](https://easydiffraction.org/physics/parameters/#microstructure-size-index-h) | <code>project.experiments[0].microstructure[0].size_index_h</code> |
+    | [K](https://easydiffraction.org/physics/parameters/#microstructure-size-index-k) | <code>project.experiments[0].microstructure[0].size_index_k</code> |
+    | [L](https://easydiffraction.org/physics/parameters/#microstructure-size-index-l) | <code>project.experiments[0].microstructure[0].size_index_l</code> |
 
     **[<span class="ed-reference-icon" data-reference-category="microstructure-size-coefficient" aria-hidden="true">&#63007;</span> Size coefficient](https://easydiffraction.org/physics/parameters/#microstructure-size-coefficient)**
 
@@ -1358,9 +1358,9 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
 
     | Parameter or field | Python name |
     | --- | --- |
-    | [Value](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient-value) | — |
-    | [Structure](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient-structure-id) | — |
-    | [Basis label](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient-basis-label) | — |
+    | [Value](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient-value) | <code>project.experiments[0].microstructure_strain_coefficients[0].value</code> |
+    | [Structure](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient-structure-id) | <code>project.experiments[0].microstructure_strain_coefficients[0].structure_id</code> |
+    | [Basis label](https://easydiffraction.org/physics/parameters/#microstructure-strain-coefficient-basis-label) | <code>project.experiments[0].microstructure_strain_coefficients[0].basis_label</code> |
 
     **[<span class="ed-reference-icon" data-reference-category="microstructure-shape" aria-hidden="true">&#63007;</span> Crystallite shape](https://easydiffraction.org/physics/parameters/#microstructure-shape)**
 
@@ -1397,18 +1397,18 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
 
     | Parameter or field | Python name |
     | --- | --- |
-    | [Domain radius](https://easydiffraction.org/physics/parameters/#extinction-domain-radius) | — |
-    | [Mosaic spread](https://easydiffraction.org/physics/parameters/#extinction-mosaic-spread) | — |
-    | [Crystal radius](https://easydiffraction.org/physics/parameters/#extinction-crystal-radius) | — |
-    | [Extinction coefficient](https://easydiffraction.org/physics/parameters/#extinction-coefficient) | — |
-    | [X11](https://easydiffraction.org/physics/parameters/#extinction-coefficient-11) | — |
-    | [X22](https://easydiffraction.org/physics/parameters/#extinction-coefficient-22) | — |
-    | [X33](https://easydiffraction.org/physics/parameters/#extinction-coefficient-33) | — |
-    | [X12](https://easydiffraction.org/physics/parameters/#extinction-coefficient-12) | — |
-    | [X13](https://easydiffraction.org/physics/parameters/#extinction-coefficient-13) | — |
-    | [X23](https://easydiffraction.org/physics/parameters/#extinction-coefficient-23) | — |
-    | [Type](https://easydiffraction.org/physics/parameters/#extinction-type) | — |
-    | [Mosaic distribution](https://easydiffraction.org/physics/parameters/#extinction-mosaic-distribution) | — |
+    | [Domain radius](https://easydiffraction.org/physics/parameters/#extinction-domain-radius) | <code>project.experiments[0].extinction.domain_radius</code> |
+    | [Mosaic spread](https://easydiffraction.org/physics/parameters/#extinction-mosaic-spread) | <code>project.experiments[0].extinction.mosaic_spread</code> |
+    | [Crystal radius](https://easydiffraction.org/physics/parameters/#extinction-crystal-radius) | <code>project.experiments[0].extinction.crystal_radius</code> |
+    | [Extinction coefficient](https://easydiffraction.org/physics/parameters/#extinction-coefficient) | <code>project.experiments[0].extinction.coefficient</code> |
+    | [X11](https://easydiffraction.org/physics/parameters/#extinction-coefficient-11) | <code>project.experiments[0].extinction.coefficient_11</code> |
+    | [X22](https://easydiffraction.org/physics/parameters/#extinction-coefficient-22) | <code>project.experiments[0].extinction.coefficient_22</code> |
+    | [X33](https://easydiffraction.org/physics/parameters/#extinction-coefficient-33) | <code>project.experiments[0].extinction.coefficient_33</code> |
+    | [X12](https://easydiffraction.org/physics/parameters/#extinction-coefficient-12) | <code>project.experiments[0].extinction.coefficient_12</code> |
+    | [X13](https://easydiffraction.org/physics/parameters/#extinction-coefficient-13) | <code>project.experiments[0].extinction.coefficient_13</code> |
+    | [X23](https://easydiffraction.org/physics/parameters/#extinction-coefficient-23) | <code>project.experiments[0].extinction.coefficient_23</code> |
+    | [Type](https://easydiffraction.org/physics/parameters/#extinction-type) | <code>project.experiments[0].extinction.type</code> |
+    | [Mosaic distribution](https://easydiffraction.org/physics/parameters/#extinction-mosaic-distribution) | <code>project.experiments[0].extinction.mosaic_distribution</code> |
 
     **[<span class="ed-reference-icon" data-reference-category="linked-structure" aria-hidden="true">&#62973;</span> Linked structure](https://easydiffraction.org/physics/parameters/#linked-structure)**
 
@@ -1417,7 +1417,7 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
     | [Scale](https://easydiffraction.org/physics/parameters/#linked-structure-scale) | <code>project.experiments[0].linked_structures[0].scale</code> |
     | [Structure](https://easydiffraction.org/physics/parameters/#linked-structure-structure-id) | <code>project.experiments[0].linked_structures[0].structure_id</code> |
     | [Enabled](https://easydiffraction.org/physics/parameters/#linked-structure-enabled) | <code>project.experiments[0].linked_structures[0].enabled</code> |
-    | [Phase mass fraction](https://easydiffraction.org/physics/parameters/#linked-structure-weight-fraction) | — |
+    | [Phase mass fraction](https://easydiffraction.org/physics/parameters/#linked-structure-weight-fraction) | <code>project.experiments[0].linked_structures[0].weight_fraction</code> |
     | [Mode](https://easydiffraction.org/physics/parameters/#linked-structure-magnetic-d-min-mode) | <code>project.experiments[0].linked_structures[0].magnetic_d_min_mode</code> |
     | [Min d](https://easydiffraction.org/physics/parameters/#linked-structure-magnetic-d-min) | <code>project.experiments[0].linked_structures[0].magnetic_d_min</code> |
 
@@ -1433,12 +1433,12 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
 
     | Parameter or field | Python name |
     | --- | --- |
-    | [March-Dollase coefficient](https://easydiffraction.org/physics/parameters/#preferred-orientation-march-r) | — |
-    | [Randomly oriented fraction](https://easydiffraction.org/physics/parameters/#preferred-orientation-march-random-fract) | — |
-    | [Structure](https://easydiffraction.org/physics/parameters/#preferred-orientation-structure-id) | — |
-    | [Miller index h](https://easydiffraction.org/physics/parameters/#preferred-orientation-index-h) | — |
-    | [Miller index k](https://easydiffraction.org/physics/parameters/#preferred-orientation-index-k) | — |
-    | [Miller index l](https://easydiffraction.org/physics/parameters/#preferred-orientation-index-l) | — |
+    | [March-Dollase coefficient](https://easydiffraction.org/physics/parameters/#preferred-orientation-march-r) | <code>project.experiments[0].preferred_orientation[0].march_r</code> |
+    | [Randomly oriented fraction](https://easydiffraction.org/physics/parameters/#preferred-orientation-march-random-fract) | <code>project.experiments[0].preferred_orientation[0].march_random_fract</code> |
+    | [Structure](https://easydiffraction.org/physics/parameters/#preferred-orientation-structure-id) | <code>project.experiments[0].preferred_orientation[0].structure_id</code> |
+    | [Miller index h](https://easydiffraction.org/physics/parameters/#preferred-orientation-index-h) | <code>project.experiments[0].preferred_orientation[0].index_h</code> |
+    | [Miller index k](https://easydiffraction.org/physics/parameters/#preferred-orientation-index-k) | <code>project.experiments[0].preferred_orientation[0].index_k</code> |
+    | [Miller index l](https://easydiffraction.org/physics/parameters/#preferred-orientation-index-l) | <code>project.experiments[0].preferred_orientation[0].index_l</code> |
 
     **[<span class="ed-reference-icon" data-reference-category="reflns" aria-hidden="true">&#61616;</span> Observed reflections](https://easydiffraction.org/physics/parameters/#reflns)**
 
@@ -1452,9 +1452,9 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
 
     | Parameter or field | Python name |
     | --- | --- |
-    | [X-ray form factors](https://easydiffraction.org/physics/parameters/#scattering-source-xray-form-factor) | — |
-    | [X-ray dispersion](https://easydiffraction.org/physics/parameters/#scattering-source-xray-dispersion) | — |
-    | [Neutron scattering lengths](https://easydiffraction.org/physics/parameters/#scattering-source-neutron-scattering-length) | — |
+    | [X-ray form factors](https://easydiffraction.org/physics/parameters/#scattering-source-xray-form-factor) | <code>project.experiments[0].xray_form_factor</code> |
+    | [X-ray dispersion](https://easydiffraction.org/physics/parameters/#scattering-source-xray-dispersion) | <code>project.experiments[0].xray_dispersion</code> |
+    | [Neutron scattering lengths](https://easydiffraction.org/physics/parameters/#scattering-source-neutron-scattering-length) | <code>project.experiments[0].neutron_scattering_length</code> |
 
     **[<span class="ed-reference-icon" data-reference-category="data-source" aria-hidden="true">&#62831;</span> Data source](https://easydiffraction.org/physics/parameters/#data-source)**
 
@@ -1466,14 +1466,14 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
 
     | Parameter or field | Python name |
     | --- | --- |
-    | [Scattering angle](https://easydiffraction.org/physics/parameters/#data-two-theta) | — |
-    | [Time of flight](https://easydiffraction.org/physics/parameters/#data-time-of-flight) | — |
-    | [Measured intensity](https://easydiffraction.org/physics/parameters/#data-intensity-meas) | — |
-    | [Measured intensity uncertainty](https://easydiffraction.org/physics/parameters/#data-intensity-meas-su) | — |
-    | [Interplanar spacing](https://easydiffraction.org/physics/parameters/#data-d-spacing) | — |
-    | [Calculated intensity](https://easydiffraction.org/physics/parameters/#data-intensity-calc) | — |
-    | [Background intensity](https://easydiffraction.org/physics/parameters/#data-intensity-bkg) | — |
-    | [Calculation status](https://easydiffraction.org/physics/parameters/#data-calc-status) | — |
+    | [Scattering angle](https://easydiffraction.org/physics/parameters/#data-two-theta) | <code>project.experiments[0].data.two_theta</code> |
+    | [Time of flight](https://easydiffraction.org/physics/parameters/#data-time-of-flight) | <code>project.experiments[0].data.time_of_flight</code> |
+    | [Measured intensity](https://easydiffraction.org/physics/parameters/#data-intensity-meas) | <code>project.experiments[0].data.intensity_meas</code> |
+    | [Measured intensity uncertainty](https://easydiffraction.org/physics/parameters/#data-intensity-meas-su) | <code>project.experiments[0].data.intensity_meas_su</code> |
+    | [Interplanar spacing](https://easydiffraction.org/physics/parameters/#data-d-spacing) | <code>project.experiments[0].data.d_spacing</code> |
+    | [Calculated intensity](https://easydiffraction.org/physics/parameters/#data-intensity-calc) | <code>project.experiments[0].data.intensity_calc</code> |
+    | [Background intensity](https://easydiffraction.org/physics/parameters/#data-intensity-bkg) | <code>project.experiments[0].data.intensity_bkg</code> |
+    | [Calculation status](https://easydiffraction.org/physics/parameters/#data-calc-status) | <code>project.experiments[0].data.calc_status</code> |
 
     **[<span class="ed-reference-icon" data-reference-category="data-calc" aria-hidden="true">&#61950;</span> Calculated point](https://easydiffraction.org/physics/parameters/#data-calc)**
 
@@ -1497,21 +1497,21 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
 
     | Parameter or field | Python name |
     | --- | --- |
-    | [Structure](https://easydiffraction.org/physics/parameters/#refln-structure-id) | — |
-    | [Interplanar spacing](https://easydiffraction.org/physics/parameters/#refln-d-spacing) | — |
-    | [Sin θ/λ](https://easydiffraction.org/physics/parameters/#refln-sin-theta-over-lambda) | — |
-    | [Miller index h](https://easydiffraction.org/physics/parameters/#refln-index-h) | — |
-    | [Miller index k](https://easydiffraction.org/physics/parameters/#refln-index-k) | — |
-    | [Miller index l](https://easydiffraction.org/physics/parameters/#refln-index-l) | — |
-    | [F calc](https://easydiffraction.org/physics/parameters/#refln-f-calc) | — |
+    | [Structure](https://easydiffraction.org/physics/parameters/#refln-structure-id) | <code>project.experiments[0].refln.structure_id</code> |
+    | [Interplanar spacing](https://easydiffraction.org/physics/parameters/#refln-d-spacing) | <code>project.experiments[0].refln.d_spacing</code> |
+    | [Sin θ/λ](https://easydiffraction.org/physics/parameters/#refln-sin-theta-over-lambda) | <code>project.experiments[0].refln.sin_theta_over_lambda</code> |
+    | [Miller index h](https://easydiffraction.org/physics/parameters/#refln-index-h) | <code>project.experiments[0].refln.index_h</code> |
+    | [Miller index k](https://easydiffraction.org/physics/parameters/#refln-index-k) | <code>project.experiments[0].refln.index_k</code> |
+    | [Miller index l](https://easydiffraction.org/physics/parameters/#refln-index-l) | <code>project.experiments[0].refln.index_l</code> |
+    | [F calc](https://easydiffraction.org/physics/parameters/#refln-f-calc) | <code>project.experiments[0].refln.f_calc</code> |
     | [F meas](https://easydiffraction.org/physics/parameters/#refln-f-meas) | — |
-    | [F² calc](https://easydiffraction.org/physics/parameters/#refln-f-squared-calc) | — |
-    | [Measured intensity](https://easydiffraction.org/physics/parameters/#refln-intensity-meas) | — |
-    | [Measured intensity uncertainty](https://easydiffraction.org/physics/parameters/#refln-intensity-meas-su) | — |
-    | [Calculated intensity](https://easydiffraction.org/physics/parameters/#refln-intensity-calc) | — |
+    | [F² calc](https://easydiffraction.org/physics/parameters/#refln-f-squared-calc) | <code>project.experiments[0].refln.f_squared_calc</code> |
+    | [Measured intensity](https://easydiffraction.org/physics/parameters/#refln-intensity-meas) | <code>project.experiments[0].refln.intensity_meas</code> |
+    | [Measured intensity uncertainty](https://easydiffraction.org/physics/parameters/#refln-intensity-meas-su) | <code>project.experiments[0].refln.intensity_meas_su</code> |
+    | [Calculated intensity](https://easydiffraction.org/physics/parameters/#refln-intensity-calc) | <code>project.experiments[0].refln.intensity_calc</code> |
     | [Λ](https://easydiffraction.org/physics/parameters/#refln-wavelength) | — |
-    | [Scattering angle](https://easydiffraction.org/physics/parameters/#refln-two-theta) | — |
-    | [Time of flight](https://easydiffraction.org/physics/parameters/#refln-time-of-flight) | — |
+    | [Scattering angle](https://easydiffraction.org/physics/parameters/#refln-two-theta) | <code>project.experiments[0].refln.two_theta</code> |
+    | [Time of flight](https://easydiffraction.org/physics/parameters/#refln-time-of-flight) | <code>project.experiments[0].refln.time_of_flight</code> |
 
 === "CIF"
 
@@ -2250,11 +2250,11 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
 
     | Parameter or field | Python name |
     | --- | --- |
-    | [HTML](https://easydiffraction.org/physics/parameters/#report-html) | — |
-    | [PDF](https://easydiffraction.org/physics/parameters/#report-pdf) | — |
-    | [CIF](https://easydiffraction.org/physics/parameters/#report-cif) | — |
-    | [Embed chart libraries](https://easydiffraction.org/physics/parameters/#report-html-offline) | — |
-    | [Excluded](https://easydiffraction.org/physics/parameters/#report-excluded) | — |
+    | [HTML](https://easydiffraction.org/physics/parameters/#report-html) | <code>project.report.html</code> |
+    | [PDF](https://easydiffraction.org/physics/parameters/#report-pdf) | <code>project.report.pdf</code> |
+    | [CIF](https://easydiffraction.org/physics/parameters/#report-cif) | <code>project.report.cif</code> |
+    | [Embed chart libraries](https://easydiffraction.org/physics/parameters/#report-html-offline) | <code>project.report.html_offline</code> |
+    | [Excluded](https://easydiffraction.org/physics/parameters/#report-excluded) | <code>project.report.excluded</code> |
 
     **[<span class="ed-reference-icon" data-reference-category="correlation-chart" aria-hidden="true">&#61450;</span> Correlation chart](https://easydiffraction.org/physics/parameters/#correlation-chart)**
 
@@ -2299,16 +2299,16 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
 
     | Parameter or field | Python name |
     | --- | --- |
-    | [Alias](https://easydiffraction.org/physics/parameters/#alias-id) | — |
-    | [Parameter](https://easydiffraction.org/physics/parameters/#alias-parameter-unique-name) | — |
+    | [Alias](https://easydiffraction.org/physics/parameters/#alias-id) | <code>project.analysis.aliases[0].id</code> |
+    | [Parameter](https://easydiffraction.org/physics/parameters/#alias-parameter-unique-name) | <code>project.analysis.aliases[0].parameter_unique_name</code> |
 
     **[<span class="ed-reference-icon" data-reference-category="constraint" aria-hidden="true">&#62764;</span> Constraint](https://easydiffraction.org/physics/parameters/#constraint)**
 
     | Parameter or field | Python name |
     | --- | --- |
-    | [Id](https://easydiffraction.org/physics/parameters/#constraint-id) | — |
-    | [Expression](https://easydiffraction.org/physics/parameters/#constraint-expression) | — |
-    | [Enabled](https://easydiffraction.org/physics/parameters/#constraint-enabled) | — |
+    | [Id](https://easydiffraction.org/physics/parameters/#constraint-id) | <code>project.analysis.constraints[0].id</code> |
+    | [Expression](https://easydiffraction.org/physics/parameters/#constraint-expression) | <code>project.analysis.constraints[0].expression</code> |
+    | [Enabled](https://easydiffraction.org/physics/parameters/#constraint-enabled) | <code>project.analysis.constraints[0].enabled</code> |
 
     **[<span class="ed-reference-icon" data-reference-category="joint-fit" aria-hidden="true">&#61633;</span> Joint-fit weights](https://easydiffraction.org/physics/parameters/#joint-fit)**
 
@@ -2320,9 +2320,9 @@ Compare names used in the app, saved Edi projects, Python and CIF. Select a para
 
     | Parameter or field | Python name |
     | --- | --- |
-    | [Data directory](https://easydiffraction.org/physics/parameters/#sequential-fit-data-dir) | — |
-    | [Files](https://easydiffraction.org/physics/parameters/#sequential-fit-file-pattern) | — |
-    | [Reverse](https://easydiffraction.org/physics/parameters/#sequential-fit-reverse) | — |
+    | [Data directory](https://easydiffraction.org/physics/parameters/#sequential-fit-data-dir) | <code>project.analysis.sequential_fit.data_dir</code> |
+    | [Files](https://easydiffraction.org/physics/parameters/#sequential-fit-file-pattern) | <code>project.analysis.sequential_fit.file_pattern</code> |
+    | [Reverse](https://easydiffraction.org/physics/parameters/#sequential-fit-reverse) | <code>project.analysis.sequential_fit.reverse</code> |
     | [Template](https://easydiffraction.org/physics/parameters/#sequential-fit-template-file) | — |
 
     **[<span class="ed-reference-icon" data-reference-category="sequential-fit-extract" aria-hidden="true">&#61616;</span> Scan extraction rule](https://easydiffraction.org/physics/parameters/#sequential-fit-extract)**

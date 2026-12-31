@@ -17,7 +17,7 @@
 # %% [markdown]
 # ## Starting state
 #
-# The catalogue case is NiO in the Type IV group C_c 2/c with a simulated D20 pattern. Its scale, Ni moment and Gaussian width W start away from the values the pattern was calculated from, and only those four values are free.
+# The catalogue case is NiO in the Type IV group C_c 2/c with a simulated D20 pattern. Its scale, Ni moment and Gaussian width W start away from the values the pattern was calculated from, and only those three are free. A constraint holds the direction of the moment, because the powder pattern hardly tells it.
 #
 # - Case `pd-neut-cwl_nio-d20_synthetic`: `analysis/analysis.edi`, `experiments/d20.edi`, `project.edi`, `structures/nio.edi`
 
@@ -67,7 +67,7 @@ position = site.fract_x.value, site.fract_y.value, site.fract_z.value
 print(site.id, 'on Wyckoff position', site.wyckoff_letter, 'at', position)
 
 # %% [markdown]
-# <a id="step-05"></a>5. Inspect its tied moment components. The symmetry form, My,My,Mz in the file and Mx,Mx,Mz in the App, means Mx always equals My, so only My and Mz are fitted. The moment starts at (0.5, 0.5, −1.0) μB.
+# <a id="step-05"></a>5. Inspect its tied moment components. The symmetry form, My,My,Mz in the file and Mx,Mx,Mz in the App, means Mx always equals My, and the constraint moment_z = -2 * moment_y holds the direction, so only My is fitted. The moment starts at (0.5, 0.5, −1.0) μB.
 
 # %%
 moment = structure.atom_site_moment['Ni']
@@ -76,7 +76,7 @@ for value in (moment.crystalaxis_x, moment.crystalaxis_y, moment.crystalaxis_z):
     print(value, 'tied by symmetry' if value.symmetry_constrained else 'free to fit')
 
 # %% [markdown]
-# <a id="step-06"></a>6. Run the prepared fit. The fit converges after 8 iterations at reduced χ² 1.05 and Rwp 5.04 %. Compare the fitted scale 0.0999(3) and W 0.4093(7) degrees squared with the simulation’s 0.1000 and 0.4100. The fitted moment is (0.73(12), 0.73(12), −1.59(6)) μB, compared with (0.78, 0.78, −1.56) μB in the simulation. Mx follows My. Parentheses give the standard uncertainty in the last digits.
+# <a id="step-06"></a>6. Run the prepared fit. The fit converges after 5 iterations at reduced χ² 1.05 and Rwp 5.04 %. Compare the fitted scale 0.0998(3) and W 0.4093(7) degrees squared with the simulation’s 0.1000 and 0.4100. The fitted moment is (0.777(6), 0.777(6), −1.554(12)) μB, compared with (0.78, 0.78, −1.56) μB in the simulation. Mx and Mz follow My. Parentheses give the standard uncertainty in the last digits.
 
 # %%
 project.analysis.fit()
@@ -87,7 +87,7 @@ print('Moment (μB):', moment.crystalaxis_x, moment.crystalaxis_y, moment.crysta
 project.display.fit.results()
 
 # %% [markdown]
-# <a id="step-07"></a>7. Save the result. The saved file holds My rounded to its s.u., 0.73(12), and Mx, which follows it, as 0.73.
+# <a id="step-07"></a>7. Save the result. The saved file holds My rounded to its s.u., 0.7770(56), and Mx, which follows it, as 0.7770.
 
 # %%
 project.save_as('nio_type_iv')
@@ -100,7 +100,7 @@ reopened = edi.Project.load('nio_type_iv')
 saved = reopened.structures['nio']
 
 # %% [markdown]
-# <a id="step-09"></a>9. Verify that the group, the cell setting and the tied moment survive. The reopened project keeps C_c 2/c, BNS 15.90, the transform 2a,2b,2c;0,0,0, the 32 centring vectors and the 8.35 Å cell. Its Ni moment still reads My,My,Mz, with Mx equal to My: 0.73 μB.
+# <a id="step-09"></a>9. Verify that the group, the cell setting and the tied moment survive. The reopened project keeps C_c 2/c, BNS 15.90, the transform 2a,2b,2c;0,0,0, the 32 centring vectors and the 8.35 Å cell. Its Ni moment still reads My,My,Mz, with Mx equal to My: 0.777 μB.
 
 # %%
 print('space_group_magn',
@@ -119,7 +119,7 @@ print('Mx equals My:', moment.crystalaxis_x.value == moment.crystalaxis_y.value)
 # %% [markdown]
 # ## Result
 #
-# - The fit ends with reduced χ² 1.05 and Rwp 5.04 % after 8 iterations, with 4 free parameters: scale 0.0999(3), W 0.4093(7), Ni moment (0.73(12), 0.73(12), −1.59(6)) μB, about 1.9 μB in size.
+# - The fit ends with reduced χ² 1.05 and Rwp 5.04 % after 5 iterations, with 3 free parameters: scale 0.0998(3), W 0.4093(7), Ni moment (0.777(6), 0.777(6), −1.554(12)) μB, about 1.9 μB in size.
 # - The pattern was calculated with scale 0.1, W 0.41 and the moment (0.78, 0.78, −1.56) μB, 1.91 μB in size: every fitted value is within one standard uncertainty of it.
 # - After the reopen, the magnetic group C_c 2/c (BNS 15.90), the parent group Fm-3m, the transform 2a,2b,2c;0,0,0, the 32 centring vectors, the 8.35 Å cell and the tie Mx = My are unchanged.
 # - Whole numbers, such as numbers of parameters, points and rows, match exactly. Fitted values and fit statistics match within 1 in the last digit shown.

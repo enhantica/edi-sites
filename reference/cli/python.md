@@ -38,4 +38,4 @@ Pass a saved project directly:
     python -m edi fit path/to/project --output fitted-project
     ```
 
-The Python package's command line also provides `calc`, `export`, `undo`, `collection`, `report` and the [data and tutorial downloads](https://easydiffraction.org/cli/data/), plus live fit progress. Use [Run a fit](https://easydiffraction.org/cli/fit/) for the options, or [Run an example](https://easydiffraction.org/cli/tutorials/) to try a complete case.
+Both command lines have the [data and tutorial downloads](https://easydiffraction.org/cli/data/). The Python package's also provides `calc`, `report`, `undo`, `magnetic`, `collection` and project archives, plus live fit progress. Use [Run a fit](https://easydiffraction.org/cli/fit/) for the options, or [Run an example](https://easydiffraction.org/cli/tutorials/) to try a complete case.

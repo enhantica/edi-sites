@@ -14,6 +14,11 @@ This reference explains the models and numerical conventions used to calculate a
 - [Parameter explanations](https://easydiffraction.org/physics/parameters/) link each scientific parameter to its equation, units and model.
 - [Conventions](https://easydiffraction.org/physics/conventions/) fix the notation used throughout this reference.
 
+## See how the calculations compare
+
+[Verification](https://easydiffraction.org/physics/verification/) calculates patterns with EasyDiffraction and compares them with those of
+FullProf, or of a published study, for the same model. Each page checks a group of features together.
+
 ## Ask an AI assistant about the physics
 
 The application's [built-in assistant](https://easydiffraction.org/user-guide/ai-assistant/) and your own assistant can both read this

@@ -114,7 +114,7 @@ assert abs(la.uncertainty - 0.028) < 0.005
 # ## Result
 #
 # - Before the tie: 16 free parameters, reduced χ² 1.30, La/Ba correlation rounding to −1.00 and both B iso uncertainties above 10 Å². Read the unrounded values in the fit before inspecting the rounded project file.
-# - After the tie: 15 free parameters, reduced χ² 1.30, no La/Ba correlation, La B iso 0.515 ± 0.028 Å². The saved files give `La La 0 0 0 a 1 0.5 0.515(28) Biso`, `Ba Ba 0 0 0 a 1 0.5 0.515 Biso`, `_fit_result.reduced_chi_square 1.29685` and `_fit_result.n_free_parameters 15`. Ba follows La and inherits its s.u. when the project is reopened.
+# - After the tie: 15 free parameters, reduced χ² 1.30, no La/Ba correlation, La B iso 0.515 ± 0.028 Å². The saved files give `La La 0 0 0 a 1 0.5 0.515(28) Biso`, `Ba Ba 0 0 0 a 1 0.5 0.515(28) Biso`, `_fit_result.reduced_chi_square 1.29685` and `_fit_result.n_free_parameters 15`. Ba follows La, so it has the same value and s.u.
 # - A rerun on another computer can differ by 1 in the last digit shown. Numbers of parameters, points and rows match exactly.
 
 # %% [markdown]

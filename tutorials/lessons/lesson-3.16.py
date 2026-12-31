@@ -104,7 +104,7 @@ shape.length_2.free = True
 shape.length_3.free = True
 
 # %% [markdown]
-# <a id="step-08"></a>8. Fit the crystallite shape. The fit ends at reduced χ² 2.34 and Rwp 6.07 %. The crystallite is about 155(14), 80(3) and 122(7) nm along a, b and c, shortest along b, and S040 falls to about 0 with an s.u. near 300. A crystallite short along b widens the 0k0 peaks as the strain along b did, and these data cannot tell the two apart: fix one of them, or keep the model with the lower reduced χ², and say which when you report the sizes.
+# <a id="step-08"></a>8. Fit the crystallite shape. The fit ends at reduced χ² 2.34 and Rwp 6.07 %. The crystallite is about 155(13), 80(3) and 122(7) nm along a, b and c, shortest along b, and S040 falls to about 0. A crystallite short along b widens the 0k0 peaks as the strain along b did, and these data cannot tell the two apart: fix one of them, or keep the model with the lower reduced χ², and say which when you report the sizes.
 
 # %%
 result = project.analysis.fit()
@@ -135,7 +135,7 @@ for name, (value, uncertainty) in experiment.crystallite('LaMnO3').items():
 #
 # - Isotropic size and strain: **Success**, reduced χ² 2.54, Rwp 6.33 %, Lorentzian strain -0.0188(94)°.
 # - Stephens strain: **Success**, reduced χ² 2.48, Rwp 6.25 %, S040 1630(210).
-# - Ellipsoid shape: **Success**, reduced χ² 2.34, Rwp 6.07 %, lengths 155(14), 79.7(33) and 121.9(74) nm along a, b and c; S040 about 0 with an s.u. near 300.
+# - Ellipsoid shape: **Success**, reduced χ² 2.34, Rwp 6.07 %, lengths 155(13), 79.7(28) and 122.0(73) nm along a, b and c; S040 about 0.
 # - A rerun on another computer can differ by 1 in the last digit shown. Numbers of parameters, points and rows match exactly.
 
 # %% [markdown]

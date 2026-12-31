@@ -11,7 +11,7 @@
     {
      "path": "lessons/lesson-1.1.ipynb",
      "format": "ipynb",
-     "sha256": "e95cbe1118ca556c8f4fac7fbabc51ab2bd335808e1779c25848730db68598d6",
+     "sha256": "db3cfaf88c5808bf7b0e02328730a18e96e2b178594226e7451f43d4a4d53c8b",
      "bytes": 9786
     },
     {
@@ -32,7 +32,7 @@
     {
      "path": "lessons/lesson-1.2.ipynb",
      "format": "ipynb",
-     "sha256": "1a9f6bcec6dea04795a0a5b5522c8b5db27fad556975c99da521802d503683a9",
+     "sha256": "ec56433eb1076d4d9f9b610da528bd89037a1103478ddd746755a307953d5e5f",
      "bytes": 8818
     },
     {
@@ -53,7 +53,7 @@
     {
      "path": "lessons/lesson-1.3.ipynb",
      "format": "ipynb",
-     "sha256": "0a650966cb9b1b7c64864d9e9a36595cbaede196dbd9afc180e68275362fe37c",
+     "sha256": "8533b4caf43135a757e0f1aa8eacd6fdb8e44bca573157fd0aabbd099e76b753",
      "bytes": 10845
     },
     {
@@ -74,7 +74,7 @@
     {
      "path": "lessons/lesson-2.1.ipynb",
      "format": "ipynb",
-     "sha256": "27e9ae90afb8e21bae87fad269fc595f1c54ee4c150dee3e91747435ead9bc9d",
+     "sha256": "aad1560a3b158fa376dc6c7e07a9b975b7d9107293a30775380179f8e8159fce",
      "bytes": 10853
     },
     {
@@ -95,7 +95,7 @@
     {
      "path": "lessons/lesson-2.2.ipynb",
      "format": "ipynb",
-     "sha256": "1c5c376db5ef7650566ee24beaf40ee6bcb1ca6b370dbd5cc064f33f311ce478",
+     "sha256": "642e5b188e9bf611ba310f3062651e9fb939280cfba69f993e731991ea09778f",
      "bytes": 9086
     },
     {
@@ -116,7 +116,7 @@
     {
      "path": "lessons/lesson-2.3.ipynb",
      "format": "ipynb",
-     "sha256": "a5933a271dff5bc22c3f0fd998fd562dd44156d21bfef5c20e191461db8e1312",
+     "sha256": "8a5a25bccfaf252a5163f91a1c263ba62b46ae4ea814779c8fadcd2e52272c0a",
      "bytes": 10800
     },
     {
@@ -137,14 +137,14 @@
     {
      "path": "lessons/lesson-2.4.ipynb",
      "format": "ipynb",
-     "sha256": "7b7e213f059aff044500969ded89b6e3085bffb3f6bd1a3567673a80f24cd444",
-     "bytes": 10091
+     "sha256": "877e806a7edaaff4d1499e0250ac902b14332ad6fd76524d0beed82276448a90",
+     "bytes": 10087
     },
     {
      "path": "lessons/lesson-2.4.py",
      "format": "py",
-     "sha256": "49eb295bd60116b124a9148a3b328fb9514aea5118e7a839a6320b82b340dbde",
-     "bytes": 4996
+     "sha256": "5f4ac99121bfafd0bdbe59044b821cf97230c9b2d36102714d9451a9ff9573cb",
+     "bytes": 4992
     }
    ]
   },
@@ -158,7 +158,7 @@
     {
      "path": "lessons/lesson-2.5.ipynb",
      "format": "ipynb",
-     "sha256": "f463efb9fe5eb60001c8a11eb7a34e392b810a8462bfd8299f801b39edf034ce",
+     "sha256": "c7d4fd51d1de14beec608434cda342818b616227601ddc2b786538c9708b2cde",
      "bytes": 11723
     },
     {
@@ -179,7 +179,7 @@
     {
      "path": "lessons/lesson-3.1.ipynb",
      "format": "ipynb",
-     "sha256": "41abf22fcb1c8b24ad1a245ee316e95467c2f5fccdd498e9160d13d2d0a755f3",
+     "sha256": "3e4fa441bb6f94319b98241d424d1362a62d93b847375aa06af8f9dc7b8330d2",
      "bytes": 10808
     },
     {
@@ -200,7 +200,7 @@
     {
      "path": "lessons/lesson-3.2.ipynb",
      "format": "ipynb",
-     "sha256": "26c4b26cb8ea5d3c7922fdb15170f58d8e1b1a7072beab6f09c6c7ec58fc381e",
+     "sha256": "92bd2bead453634d464c98f91d819e1e2482c8def8e710d1681897109ece52ab",
      "bytes": 13767
     },
     {
@@ -221,7 +221,7 @@
     {
      "path": "lessons/lesson-3.3.ipynb",
      "format": "ipynb",
-     "sha256": "4e83019423897ae6084aa615819df5c7ec8bd31424c5c0024e65346849559c02",
+     "sha256": "d7d1c595b0759281d78ec4c85b68eeb4a42e251a4bde50bd705a6c65e9718c8f",
      "bytes": 12760
     },
     {
@@ -242,7 +242,7 @@
     {
      "path": "lessons/lesson-3.4.ipynb",
      "format": "ipynb",
-     "sha256": "e8cd6448c88a65d55a6c74d2dde5f10f2f252fcf2c5148a6e8b98e2261815675",
+     "sha256": "3c21494f798461679e5cf6ba56f65d52e6faa5aadc3b3a6dda0d49091bf7d33e",
      "bytes": 14209
     },
     {
@@ -263,14 +263,14 @@
     {
      "path": "lessons/lesson-3.5.ipynb",
      "format": "ipynb",
-     "sha256": "782f62b581091ac8543eca53bf04c062dedf5bf2266f14f4588c51470731acc2",
-     "bytes": 11956
+     "sha256": "d011dab94306c9f9415a80bd7ccffe3c52021f5c11853ddf15dadbcbb9d708dc",
+     "bytes": 11943
     },
     {
      "path": "lessons/lesson-3.5.py",
      "format": "py",
-     "sha256": "3950e2ae56324923bf39dcfd2f8e9bdab7250240f8453d9397749fd0bb613858",
-     "bytes": 6727
+     "sha256": "7b6eaebbd78fc890527f64e13ebecd24c96c6af14b05a9ef72b6e355506fd09b",
+     "bytes": 6714
     }
    ]
   },
@@ -284,7 +284,7 @@
     {
      "path": "lessons/lesson-3.6.ipynb",
      "format": "ipynb",
-     "sha256": "d77772075bb51a5540b34e8ffbc0858f315dab9f9d379ebc7f2110c3e0ccf677",
+     "sha256": "b3a6e89cbb618c88e64771c347813552c97d53065f3580e1ce03444cc6c2554e",
      "bytes": 11249
     },
     {
@@ -305,7 +305,7 @@
     {
      "path": "lessons/lesson-3.7.ipynb",
      "format": "ipynb",
-     "sha256": "253ef112355864df760afad830a83fa0853ceedd10e634b8a2914873b3056edc",
+     "sha256": "b150310e560f23c1752aed0237aac4b6bfbecb28f078756ae3729dc46fd164f1",
      "bytes": 15667
     },
     {
@@ -326,7 +326,7 @@
     {
      "path": "lessons/lesson-3.8.ipynb",
      "format": "ipynb",
-     "sha256": "7378381686f26eaa6d265e04930406aa6d8d96d98a51a8f6382d816416cdc2e8",
+     "sha256": "cec1d1715f97e997ea8de74b6338fb426b0dc91bbc0ae5c4366a8cfb784d1428",
      "bytes": 9511
     },
     {
@@ -347,7 +347,7 @@
     {
      "path": "lessons/lesson-3.9.ipynb",
      "format": "ipynb",
-     "sha256": "32ddb1514e3e699e43a7eb423b59d2b0fe409b41a6f524fc806bf35715f79b7b",
+     "sha256": "a03fc6a58422eb879ebfd6238202a5909936a02d301956d8de47942e4d3aec5a",
      "bytes": 8833
     },
     {
@@ -368,14 +368,14 @@
     {
      "path": "lessons/lesson-3.10.ipynb",
      "format": "ipynb",
-     "sha256": "035f3a1d2816f44579d077da3c5755f9e632096411c3f396fff6ac59ecc58416",
-     "bytes": 10915
+     "sha256": "c452fe86c8b2ad5705a5f6f1657bb4a4fc5b92f8ef749f5b303e9b9896d719f8",
+     "bytes": 11095
     },
     {
      "path": "lessons/lesson-3.10.py",
      "format": "py",
-     "sha256": "fead03395a34c4aa04cdc681dca36234f00cba9ec582a8e9efce6a285cf20f27",
-     "bytes": 5992
+     "sha256": "e86ce2b6ef817418b0fbec4fb5736f2a42fafc260af494b585fa21292b77f683",
+     "bytes": 6154
     }
    ]
   },
@@ -389,14 +389,14 @@
     {
      "path": "lessons/lesson-3.11.ipynb",
      "format": "ipynb",
-     "sha256": "a4cec3f5a54ad4c304b96c3e43ab6197d678f9e55e26c1a7d795dbe8dd8d99ee",
-     "bytes": 12531
+     "sha256": "8407adbed087957f12e75ece66d44046f9797acc52f30c81d37f2efcb023cb7b",
+     "bytes": 12820
     },
     {
      "path": "lessons/lesson-3.11.py",
      "format": "py",
-     "sha256": "52d9c48d0b4e0eceba93b81d3fb6ba4867534efda3c6cc01b916a13cb3797b0d",
-     "bytes": 7293
+     "sha256": "291f5d9a550a87fd8c4c68f77c5942b4fbaa6915936fb690f9c65bea1402d52b",
+     "bytes": 7564
     }
    ]
   },
@@ -410,7 +410,7 @@
     {
      "path": "lessons/lesson-3.13.ipynb",
      "format": "ipynb",
-     "sha256": "29da2867ac64f3e21e086a1cf21b965ef2c7066eafb32ad11e374d43c729ca57",
+     "sha256": "e259c1881a3ef764d4da193b8939024abcfffbd856a8adeca23402300aead86d",
      "bytes": 6249
     },
     {
@@ -431,7 +431,7 @@
     {
      "path": "lessons/lesson-3.14.ipynb",
      "format": "ipynb",
-     "sha256": "09283441be0c1642b939d5533c367cd4e1fd39d895125af1ade1c1488afafe33",
+     "sha256": "32593d2aa6a851944adae774697c5721f4a2d9dfd197796f3199e9ca0e0fe512",
      "bytes": 8394
     },
     {
@@ -452,14 +452,14 @@
     {
      "path": "lessons/lesson-3.15.ipynb",
      "format": "ipynb",
-     "sha256": "9ff603a733b325f47adb5c2d27612d980086817aeb408bc176f92e724a4a3791",
-     "bytes": 7602
+     "sha256": "868cd8b520d33dc399bafc923489bf561370b1cd7523c6d351afc509cbdd3aec",
+     "bytes": 7831
     },
     {
      "path": "lessons/lesson-3.15.py",
      "format": "py",
-     "sha256": "e93f920d65a38fb15593afc9d7852d923e6c050e8f90e625acdd36c21e56fdac",
-     "bytes": 3494
+     "sha256": "68af0b64e43ff6496fded553fd72ce13ebd4a44497fa04e574b499df06677f81",
+     "bytes": 3705
     }
    ]
   },
@@ -473,14 +473,14 @@
     {
      "path": "lessons/lesson-3.16.ipynb",
      "format": "ipynb",
-     "sha256": "a18f00b1f09cf03d2c4c3a80a7f9718e0b2eda682ea3f51689ae8bcc3de24332",
-     "bytes": 12559
+     "sha256": "c1562e81e9d4924404215863e00b9b8665b67da4e6d6eb65664aeb7fe0e2cef4",
+     "bytes": 12515
     },
     {
      "path": "lessons/lesson-3.16.py",
      "format": "py",
-     "sha256": "ff8a77c11e6e02400e2443ad61db403dfd6e26efa8ebc07548c10f7d727b40b3",
-     "bytes": 7025
+     "sha256": "797b7db5aa54f88cc205999fe0f63abef7e7ea6198cb799f2f031f4668febaab",
+     "bytes": 6981
     }
    ]
   },
@@ -494,14 +494,14 @@
     {
      "path": "lessons/lesson-3.17.ipynb",
      "format": "ipynb",
-     "sha256": "fe8a53ea0caeade566787bd41ede95741aac2af9df31e129e1ce77a3b136f796",
-     "bytes": 9739
+     "sha256": "6ea496291c341e7209c2da1edd9cbb49ef7c6137c49def39439d43ebdfb751ec",
+     "bytes": 9686
     },
     {
      "path": "lessons/lesson-3.17.py",
      "format": "py",
-     "sha256": "9fc78bfd97db3719eb110d6d36e86558dacc872b282a8d2adadc8d4022856c3e",
-     "bytes": 5262
+     "sha256": "efcd0d135b41464fb6e0a76c6749ba1a8c899a699070420a890f1eeb16742362",
+     "bytes": 5209
     }
    ]
   },
@@ -515,7 +515,7 @@
     {
      "path": "lessons/lesson-4.1.ipynb",
      "format": "ipynb",
-     "sha256": "d0788932a7d0b4f39a0c1ad4c6358a2f484dc6c999c8f0c929fcb6f17afb2bbf",
+     "sha256": "fa4909777899d4b7dd77b8fe2b27f0f00b8cfed4aae0066e2e4b440c6d0b29fb",
      "bytes": 12085
     },
     {
@@ -536,7 +536,7 @@
     {
      "path": "lessons/lesson-4.2.ipynb",
      "format": "ipynb",
-     "sha256": "5c90778ea001f2e139ddb16b982df4ad65da656c7b02c5aba6c77f8a9898ffcd",
+     "sha256": "17dc8c462f43066ce3e07f37ce4c83b34c0c29bd763728338ccb083e7e7918fa",
      "bytes": 12764
     },
     {
@@ -557,7 +557,7 @@
     {
      "path": "lessons/lesson-4.3.ipynb",
      "format": "ipynb",
-     "sha256": "b6a9c880c7f2996ab80e0d8a1e0e4956d51339dc893cfe4e506e46130757494f",
+     "sha256": "67c6bc32d7786ce9ce674363cb9c06f4fa51c71d3ef3d69e8ffc86b6c1475be0",
      "bytes": 10891
     },
     {
@@ -578,7 +578,7 @@
     {
      "path": "lessons/lesson-5.1.ipynb",
      "format": "ipynb",
-     "sha256": "57dab268c94eef8099b07b2501bbdbb87a3e6b67c588b521b43e76653a2b57e4",
+     "sha256": "4bcd066aa452dcb6034ce8d41600e5f15c5026ebf89b07f33256c52c3bfe4358",
      "bytes": 10078
     },
     {
@@ -599,7 +599,7 @@
     {
      "path": "lessons/lesson-5.2.ipynb",
      "format": "ipynb",
-     "sha256": "707860670649d2ab371df71e13f00bd1d9e4a14822f6dd300900cf2cb943f7a7",
+     "sha256": "d0b679a0e6945c5423915b5247abe185ddff46c57850656942a131414a45b0bd",
      "bytes": 11725
     },
     {
@@ -620,7 +620,7 @@
     {
      "path": "lessons/lesson-5.3.ipynb",
      "format": "ipynb",
-     "sha256": "0dc3e62cd412b1be1a1f63463faf624fcfcb2ca5b13a3c9debd563782cfefaff",
+     "sha256": "653e326c5d7c508da701bb1a40d3e150f0a839742c78a184ee59be6fda676904",
      "bytes": 11057
     },
     {
@@ -641,14 +641,14 @@
     {
      "path": "lessons/lesson-5.4.ipynb",
      "format": "ipynb",
-     "sha256": "de6b11fb1b7216b50547ec09cb5bb2710e14948a07df3169d67b04be4b6c1842",
-     "bytes": 13878
+     "sha256": "8f28f52588cfa29cbdadcd7ea63c201f40c87ec9ff7c61987b49a8e8cee1ab73",
+     "bytes": 13872
     },
     {
      "path": "lessons/lesson-5.4.py",
      "format": "py",
-     "sha256": "e946684cba021fe011dee02015b1d5ade5202d95e378d00e27540dcc30f37f2c",
-     "bytes": 8308
+     "sha256": "9b4306703351a0ad3cb07b7d37de7a22bd4a5eedfe0e6d9ea57389441ddcb272",
+     "bytes": 8302
     }
    ]
   },
@@ -662,14 +662,14 @@
     {
      "path": "lessons/lesson-5.5.ipynb",
      "format": "ipynb",
-     "sha256": "505f9d92bfbc291c41736a341eb2196564de81226d64c99744441d06d5f25384",
-     "bytes": 12557
+     "sha256": "e4b4b72ec30ade1da88abbb581ac315ac79bc78aa7d8e77638b53b8276cd0129",
+     "bytes": 12715
     },
     {
      "path": "lessons/lesson-5.5.py",
      "format": "py",
-     "sha256": "7accc5bcd0eac555d7934575802087722116819b4e24fc0024d5501b42d91045",
-     "bytes": 7126
+     "sha256": "7f072c9e917d30d110dcce46fa88f7b3c86349ce808184a5e92c23f30899e1a9",
+     "bytes": 7284
     }
    ]
   },
@@ -683,7 +683,7 @@
     {
      "path": "lessons/lesson-5.6.ipynb",
      "format": "ipynb",
-     "sha256": "430bd5b79b5a551f578d1032533cfacc6702c9351735d5b5ac80f7d0e9766972",
+     "sha256": "324660c92789669160ec2e618bd5dede263cd375edb1d2a4b7a9143c4e836fe0",
      "bytes": 17167
     },
     {
@@ -704,7 +704,7 @@
     {
      "path": "lessons/lesson-5.9.ipynb",
      "format": "ipynb",
-     "sha256": "d8fd53fd9e6777083745c5f797cc908d096100d4b1c3ba3007f509e0b336b900",
+     "sha256": "13fb294d1295ae76c8e5ea3366c7a1a76c72f7647a69b94cfa53e2b211717335",
      "bytes": 8095
     },
     {
@@ -725,7 +725,7 @@
     {
      "path": "lessons/lesson-6.1.ipynb",
      "format": "ipynb",
-     "sha256": "1223b3c381f7cec17220702e0a588e3e4ee02b1daf1767cd5274af890156eb3a",
+     "sha256": "7d20c80b27c71ef6b3f3635d2a56c6680cf8054a587486f347180f445b464791",
      "bytes": 14629
     },
     {
@@ -746,14 +746,14 @@
     {
      "path": "lessons/lesson-6.2.ipynb",
      "format": "ipynb",
-     "sha256": "72fd165e2241e81bc20ae418ad388b0a699e9251a41765e5c9a1cb9167443b17",
-     "bytes": 10377
+     "sha256": "5367e9e740c6318b3a800f266ffd615b21660ec2334a5344683826859a86d3ed",
+     "bytes": 10363
     },
     {
      "path": "lessons/lesson-6.2.py",
      "format": "py",
-     "sha256": "56c06d0e6019323df96cc029e38e301e6719ea681d3d78acea590a4a057ae54b",
-     "bytes": 5483
+     "sha256": "ecc27e97ace1381b3389daca02bc86df8e0717a8e486fc5288277a54989c7738",
+     "bytes": 5469
     }
    ]
   },
@@ -767,7 +767,7 @@
     {
      "path": "lessons/lesson-6.3.ipynb",
      "format": "ipynb",
-     "sha256": "9a7ad4ed2fec293dc750c2c5725f868b48f390458a5747c4b48d2a2ef977cc4d",
+     "sha256": "ebeb1c7023a288d5b0e38dd22d719db8e6df247390ff8845e2c6b61d260d75f5",
      "bytes": 10272
     },
     {
@@ -788,7 +788,7 @@
     {
      "path": "lessons/lesson-6.4.ipynb",
      "format": "ipynb",
-     "sha256": "d86a7d1a716e597bc362d1f270ce733021fadc413c15ddb4915afb05e5363e6f",
+     "sha256": "91fc9b8e90b54e7ab0576674672d026da7c922890b06a9e7404d5a52945f18b6",
      "bytes": 15199
     },
     {
@@ -809,7 +809,7 @@
     {
      "path": "lessons/lesson-6.5.ipynb",
      "format": "ipynb",
-     "sha256": "163c28f73066bdacdc37155f52908afc6c890d99f5b8404840a4bf284f6231e5",
+     "sha256": "4533836df9787a862ab7078e686889940210ab565387aaabb6e2fa19d88d263b",
      "bytes": 14552
     },
     {
@@ -830,7 +830,7 @@
     {
      "path": "lessons/lesson-6.6.ipynb",
      "format": "ipynb",
-     "sha256": "e93aa62be5f43f9bc7b1de58fc4ef2e5cb95694122ffcefc0e85e2cc48fe121a",
+     "sha256": "42406204d15f64dc3d65710bb41f48f5062d1984b4c3f7a79090344f26125564",
      "bytes": 12856
     },
     {
@@ -851,7 +851,7 @@
     {
      "path": "lessons/lesson-6.7.ipynb",
      "format": "ipynb",
-     "sha256": "bd9bfcb85fca34ec0ff1d969cc6590e8abe636843d21898a3f425c49c5d10218",
+     "sha256": "a2ad34ddbf20108237c226de7d455d7fb218e69240d2304f1b4944574f577607",
      "bytes": 14469
     },
     {
@@ -872,7 +872,7 @@
     {
      "path": "lessons/lesson-7.3.ipynb",
      "format": "ipynb",
-     "sha256": "fc5f75da4bae6ca485e5d6705ea224856377cda156a3b63e38fa1cbce26d800c",
+     "sha256": "3870ce81d074d76e63445ada28c88bf46529b32e570a51f9b374dcaaa279f441",
      "bytes": 28579
     },
     {

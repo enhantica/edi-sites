@@ -10,7 +10,7 @@ The [application layout](https://easydiffraction.org/application/workspace/) and
 
 ## Open and save files
 
-**Open project…** accepts a folder or zip archive. When importing a structure or measured pattern, select the file in your browser's file chooser.
+**Load project** opens a project folder or a zip archive. When importing a structure or measured pattern, select the file in your browser's file chooser.
 
 Choose your browser:
 

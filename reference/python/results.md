@@ -17,7 +17,7 @@ print(result.rwp)
 print(result.reduced_chi_square)
 ```
 
-Check the status before interpreting a result as converged. Rwp and reduced χ² depend on the data, uncertainties, fitted range and free parameters. See [fit quality](https://easydiffraction.org/user-guide/analysis-workflow/analysis/#fit-quality) for the shared interpretation.
+Check the status before interpreting a result as converged. R<sub>wp</sub> and reduced χ² depend on the data, uncertainties, fitted range and free parameters. See [fit quality](https://easydiffraction.org/user-guide/analysis-workflow/analysis/#fit-quality) for the shared interpretation.
 
 ## Values and uncertainties
 

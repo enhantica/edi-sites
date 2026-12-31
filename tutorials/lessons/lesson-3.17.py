@@ -16,7 +16,7 @@
 # %% [markdown]
 # ## Starting state
 #
-# Start from a new empty project. The nanocrystalline CeO₂ of the size-strain round robin measured in Le Mans with the Cu Kα doublet, whose small crystallites broaden its lines. The instrument file `lemans.irf` is the one lesson 3.15 exports from the standard, published with the sample case as `pd-xray-cwl_ceo2-round-robin_sample-lemans`. Downloads from the collection: pd-xray-cwl_ceo2-round-robin_sample-lemans, pd-xray-cwl_ceo2-round-robin_sample-broadened and pd-xray-cwl_ceo2-round-robin_sample-sample-data.
+# Start from a new empty project. The nanocrystalline CeO₂ of the size-strain round robin measured in Le Mans with the Cu Kα doublet, whose small crystallites broaden its lines. The instrument file `lemans.irf` is the one lesson 3.15 exports from the standard, published with the example as `pd-xray-cwl_ceo2-round-robin-lemans`. Downloads from the collection: pd-xray-cwl_ceo2-round-robin-lemans, pd-xray-cwl_ceo2-round-robin-broadened and pd-xray-cwl_ceo2-round-robin-sample-data.
 #
 
 # %% [markdown]
@@ -32,15 +32,15 @@ import easydiffraction as edi
 import shutil
 
 # The provided instrument file, saved under the name Part 1 of lesson 3.15 exports.
-irf = shutil.copy(edi.download_data('pd-xray-cwl_ceo2-round-robin_sample-lemans', destination='data'), 'lemans.irf')
+irf = shutil.copy(edi.download_data('pd-xray-cwl_ceo2-round-robin-lemans', destination='data'), 'lemans.irf')
 project = edi.Project(name='ceo2_sample')
-path = edi.download_data('pd-xray-cwl_ceo2-round-robin_sample-broadened', destination='data')
+path = edi.download_data('pd-xray-cwl_ceo2-round-robin-broadened', destination='data')
 project.structures.add_from_edi_path(path)
 sample = edi.ExperimentFactory.from_scratch(
     name='sample', sample_form='powder', beam_mode='constant wavelength', radiation_probe='xray',
 )
 sample.load_instrument_file(irf)
-path = edi.download_data('pd-xray-cwl_ceo2-round-robin_sample-sample-data', destination='data')
+path = edi.download_data('pd-xray-cwl_ceo2-round-robin-sample-data', destination='data')
 sample.data = edi.ExperimentFactory.from_data_path(
     name='observations', data_path=path, beam_mode='constant wavelength', radiation_probe='xray',
 ).data

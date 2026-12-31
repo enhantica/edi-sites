@@ -16,9 +16,9 @@
 # %% [markdown]
 # ## Starting state
 #
-# The CeO₂ size-strain round robin measured in Le Mans with the Cu Kα doublet: its annealed standard, whose lines are as narrow as the instrument makes them. Lesson 3.17, Part 2, fits the round robin's nanocrystalline sample with the instrument file this lesson exports.
+# The CeO₂ size-strain round robin measured in Le Mans with the Cu Kα doublet. The example holds its annealed standard, whose lines are as narrow as the instrument makes them, and its nanocrystalline sample. This lesson uses the standard. Lesson 3.17, Part 2, fits the sample with the instrument file this lesson exports.
 #
-# - Case `pd-xray-cwl_ceo2-round-robin`: `analysis/analysis.edi`, `experiments/standard.edi`, `project.edi`, `structures/annealed.edi`
+# - Case `pd-xray-cwl_ceo2-round-robin`: `analysis/analysis.edi`, `experiments/sample.edi`, `experiments/standard.edi`, `project.edi`, `structures/annealed.edi`, `structures/broadened.edi`
 
 # %% [markdown]
 # ## Steps
@@ -27,7 +27,7 @@
 import easydiffraction as edi
 
 # %% [markdown]
-# <a id="step-01"></a>1. Part 1, for instrument scientists: open the CeO₂ standard. An instrument scientist does this part once per instrument configuration and gives the instrument file to the users. A standard's cell is known, so it is fixed, never fitted. With a certified standard, fix the value on its certificate: for NIST SRM 674b ceria, a = 5.41153 (30) Å (certificate, Table 3). The round robin's annealed ceria is not a certified standard, and its paper gives only a ≈ 5.41 Å, so this lesson assumes the SRM 674b value for it, an approximation. With the known Cu Kα1 and Kα2 wavelengths, the zero shift and the sample displacement carry the angle calibration. At a synchrotron or a constant-wavelength neutron source, fit the wavelength against the fixed cell instead.
+# <a id="step-01"></a>1. Part 1, for instrument scientists: open the CeO₂ example with its standard. An instrument scientist does this part once per instrument configuration and gives the instrument file to the users. A standard's cell is known, so it is fixed, never fitted. With a certified standard, fix the value on its certificate: for NIST SRM 674b ceria, a = 5.41153 (30) Å (certificate, Table 3). The round robin's annealed ceria is not a certified standard, and its paper gives only a ≈ 5.41 Å, so this lesson assumes the SRM 674b value for it, an approximation. With the known Cu Kα1 and Kα2 wavelengths, the zero shift and the sample displacement carry the angle calibration. At a synchrotron or a constant-wavelength neutron source, fit the wavelength against the fixed cell instead.
 
 # %%
 path = edi.download_data('pd-xray-cwl_ceo2-round-robin', destination='data')
@@ -39,6 +39,8 @@ standard = project.experiments['standard']
 # <a id="step-02"></a>2. Fit the standard's instrument terms. The fit varies 14 parameters of the standard.
 
 # %%
+# Fit the first experiment, the standard, alone
+project.analysis.fitting_mode = 'single'
 project.analysis.fit()
 project.display.fit.results()
 
@@ -59,7 +61,7 @@ print(open('lemans.irf', encoding='utf-8').read())
 # %% [markdown]
 # ## Result
 #
-# - Part 1, the standard: **Success**, 14 free parameters, reduced χ² 4.77, Rwp 9.3 %.
+# - Part 1, the standard: **Success**, 14 free parameters, reduced χ² 4.65, Rwp 9.2 %.
 # - A rerun on another computer can differ by 1 in the last digit shown. Numbers of parameters and points match exactly.
 
 # %% [markdown]

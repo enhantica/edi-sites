@@ -73,12 +73,12 @@ result = project.analysis.fit()
 project.display.fit.results()
 
 # %% [markdown]
-# <a id="step-06"></a>6. Read the neutron result. The reduced χ², about 3.92, and the total Rwp, about 5.8 %, describe the whole joint fit. Both start from the same weighted χ² sum: over the points of both patterns, Σ w (y meas − y calc)² / σ², where w is the joint-fit weight of the point's experiment and σ the s.u. of y meas. The pooled reduced χ² divides that sum by the degrees of freedom, all the points less the free parameters. The pooled Rwp divides it by the weighted sum of the squared measured intensities, Σ w y meas² / σ², and takes the square root. Each experiment also has its own Rwp and χ², worked out from its points alone, without its weight.
+# <a id="step-06"></a>6. Read the neutron result. The reduced χ², about 3.18, and the total Rwp, about 5.2 %, describe the whole joint fit. Both start from the same weighted χ² sum: over the points of both patterns, Σ w (y meas − y calc)² / σ², where w is the joint-fit weight of the point's experiment and σ the s.u. of y meas. The pooled reduced χ² divides that sum by the degrees of freedom, all the points less the free parameters. The pooled Rwp divides it by the weighted sum of the squared measured intensities, Σ w y meas² / σ², and takes the square root. Each experiment also has its own Rwp and χ², worked out from its points alone, without its weight.
 
 # %%
-# The whole fit: reduced χ² about 3.92, Rwp about 5.8 %
+# The whole fit: reduced χ² about 3.18, Rwp about 5.2 %
 print('joint fit: reduced χ²', round(result.reduced_chi_square, 2), 'Rwp', round(result.rwp * 100, 2), '%')
-# The neutron data alone: Rwp about 4.5 %, then the χ² sum of its points
+# The neutron data alone: Rwp about 3.6 %, then the χ² sum of its points
 for bank in result.banks:
     if bank.name == 'd1a':
         print(bank.name, bank.n_points, 'points, Rwp', round(bank.rwp * 100, 2), '%, χ²', round(bank.chi_square))
@@ -88,7 +88,7 @@ project.display.pattern('d1a')
 # <a id="step-07"></a>7. Read the X-ray result.
 
 # %%
-# The X-ray data: Rwp about 8.7 %, higher than the neutron one
+# The X-ray data: Rwp about 8.6 %, higher than the neutron one
 for bank in result.banks:
     if bank.name == 'lab':
         print(bank.name, bank.n_points, 'points, Rwp', round(bank.rwp * 100, 2), '%, χ²', round(bank.chi_square))
@@ -97,11 +97,11 @@ project.display.pattern('lab')
 # %% [markdown]
 # ## Result
 #
-# - The whole joint fit: reduced χ² about 3.92 and Rwp about 5.8 %.
+# - The whole joint fit: reduced χ² about 3.18 and Rwp about 5.2 %.
 # - Each experiment's row: the experiment, its points, its Rwp as a fraction, then the χ² sum of its points.
-# - `d1a 2910 0.044974 15457.6 …` from saved `pbso4/analysis/analysis.edi`: the neutron data, Rwp 4.5 %.
-# - `lab 5799 0.0871064 18442.7 …` from saved `pbso4/analysis/analysis.edi`: the X-ray data, Rwp 8.7 %.
-# - Compare your numbers within 0.1 %. Python prints the χ² of **d1a** as 15456 straight after its fit; the saved command-line row gives 15457.6, 0.01 % apart. The reduced χ² and each Rwp agree to the digits shown.
+# - `d1a 2910 0.0356597 9717.96 …` from saved `pbso4/analysis/analysis.edi`: the neutron data, Rwp 3.6 %.
+# - `lab 5799 0.0856527 17832.3 …` from saved `pbso4/analysis/analysis.edi`: the X-ray data, Rwp 8.6 %.
+# - Compare your numbers within 0.1 %. Python prints the χ² of **d1a** as 9718 straight after its fit; the saved command-line row gives 9717.96. The reduced χ² and each Rwp agree to the digits shown.
 
 # %% [markdown]
 # ## Next

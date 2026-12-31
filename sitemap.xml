@@ -145,6 +145,9 @@
         <loc>https://easydiffraction.org/application/experiment/scattering-source/</loc>
       </url>
       <url>
+        <loc>https://easydiffraction.org/application/experiment/surface-roughness/</loc>
+      </url>
+      <url>
         <loc>https://easydiffraction.org/application/project/</loc>
       </url>
       <url>
@@ -152,6 +155,9 @@
       </url>
       <url>
         <loc>https://easydiffraction.org/application/project/get-started/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/application/project/project-experiments/</loc>
       </url>
       <url>
         <loc>https://easydiffraction.org/application/project/recent-projects/</loc>
@@ -661,6 +667,30 @@
         <loc>https://easydiffraction.org/physics/rietveld/</loc>
       </url>
       <url>
+        <loc>https://easydiffraction.org/physics/verification/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/physics/verification/pd-neut-cwl_CeB6_two-k/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/physics/verification/pd-neut-cwl_LaB6_combined/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/physics/verification/pd-neut-cwl_YAP-Al2O3_combined/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/physics/verification/pd-neut-tof-xray-cwl_SrCo2Fe16O27_study/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/physics/verification/pd-neut-tof_Si_combined/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/physics/verification/pd-neut-tof_peak-shapes/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/physics/verification/pd-xray-cwl_PbSO4_combined/</loc>
+      </url>
+      <url>
         <loc>https://easydiffraction.org/python/</loc>
       </url>
       <url>
@@ -875,5 +905,8 @@
       </url>
       <url>
         <loc>https://easydiffraction.org/user-guide/tutorials/</loc>
+      </url>
+      <url>
+        <loc>https://easydiffraction.org/user-guide/undo-and-redo/</loc>
       </url>
 </urlset>

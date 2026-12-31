@@ -71,7 +71,7 @@ show_constraint('adp_13', tensor.adp_13)
 show_constraint('adp_23', tensor.adp_23)
 
 # %% [markdown]
-# <a id="step-05"></a>5. Compare with an isotropic site in LBCO. La is isotropic: its **Biso** value is 0.5 Å². Y2 in **beta** has a tensor and no **Iso/eq** value in the app. Changing Y2 to **Biso** converts the tensor to one scalar, about 0.4998 Å². Restore the original beta tensor before fitting. Python and the terminal use a separate in-memory project for this comparison.
+# <a id="step-05"></a>5. Compare with an isotropic site in LBCO. La is isotropic: its **Biso** value is 0.5 Å². Y2 in **β** has a tensor and no **Iso/eq** value in the app. Changing Y2 to **Biso** converts the tensor to one scalar, about 0.4998 Å². Restore the original β tensor before fitting. Python and the terminal use a separate in-memory project for this comparison.
 
 # %%
 control_path = edi.download_data('pd-neut-cwl_lbco_simulation', destination='data')
