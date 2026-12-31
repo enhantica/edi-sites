@@ -2226,6 +2226,239 @@
           }
         ]
       }
+    },
+    {
+      "version": "26.21",
+      "date": "2026-12-31",
+      "commit": "9179b52769cf75b32d742c5e55b053eb8adf90fa",
+      "notes": {
+        "Added": [
+          {
+            "title": "Undo and redo edits and the first data load.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web"
+            ],
+            "link": false
+          },
+          {
+            "title": "Open GSAS, MAUD, TOPAS, Jana2006 and Jana2020 projects.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "Export powder projects to TOPAS, MAUD, GSAS-II and Jana2020.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "Load Bruker, PANalytical, Rigaku, STOE and older ILL data, and choose how files become experiments.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web"
+            ],
+            "link": false
+          },
+          {
+            "title": "Fit X-ray surface roughness, and use isotopes such as \u00b9\u00b9B and \u2077Li in neutron fits.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "See what Auto fit tried, kept or took back, or watch it work.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web"
+            ],
+            "link": false
+          },
+          {
+            "title": "Recover an unsaved project after the app closes unexpectedly.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop"
+            ],
+            "link": false
+          },
+          {
+            "title": "Pick atoms in a periodic table, and save patterns as CSV or a structure as CIF.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web"
+            ],
+            "link": false
+          }
+        ],
+        "Changed": [
+          {
+            "title": "Auto fit chooses what to free when nothing is ticked, and marks values that cannot be true.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python"
+            ],
+            "link": false
+          },
+          {
+            "title": "Combined replaces Auto and Fast descent and ladder; scans that used Fast descent and ladder can end at other values.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "Le Bail and joint fits are improved and can end at other values.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "Patterns can change: corrected X-ray values of some elements, Eu\u00b2\u207a for a magnetic Eu, and atoms given at an equivalent point.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "Data without usable uncertainties get counting errors, and masked points are left out.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "After loading or replacing data, choose Joint again.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web"
+            ],
+            "link": false
+          },
+          {
+            "title": "Instrument files end in .edi. 26.20 cannot open projects saved with Combined or other new features.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "Import or export FullProf time-of-flight projects with extinction again.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          }
+        ],
+        "Fixed": [
+          {
+            "title": "Archives with linked data open again, and saved fits keep their patterns and uncertainties.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "Opening a project while another loads no longer closes the app.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web"
+            ],
+            "link": false
+          },
+          {
+            "title": "Pawley, time-of-flight and scan fits are faster.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "Stop keeps your earlier values, and Save protects changes made outside the app.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web"
+            ],
+            "link": false
+          },
+          {
+            "title": "Tables fit narrow windows, and the window opens at its last size.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop"
+            ],
+            "link": false
+          }
+        ]
+      }
     }
   ]
 }

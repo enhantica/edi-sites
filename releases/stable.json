@@ -475,153 +475,99 @@
       }
     },
     {
-      "version": "2026.11.35",
-      "date": "2026-12-17",
-      "commit": "e5a3178b29fdc5535a5df3017e55104ff2d28046",
+      "version": "2026.11.36",
+      "date": "2026-12-31",
+      "commit": "9179b52769cf75b32d742c5e55b053eb8adf90fa",
       "notes": {
         "Added": [
           {
-            "title": "This update is EasyDiffraction 26.20: releases are now numbered by year (26.17, 27.1, ...)",
-            "pull_request": 442
+            "title": "This update is EasyDiffraction 26.21: releases are now numbered by year (26.17, 27.1, ...)",
+            "pull_request": 536
+          },
+          {
+            "title": "Undo and redo edits and the first data load.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web"
+            ],
+            "link": false
+          },
+          {
+            "title": "Open GSAS, MAUD, TOPAS, Jana2006 and Jana2020 projects.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "Export powder projects to TOPAS, MAUD, GSAS-II and Jana2020.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "Load Bruker, PANalytical, Rigaku, STOE and older ILL data, and choose how files become experiments.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web"
+            ],
+            "link": false
+          },
+          {
+            "title": "Fit X-ray surface roughness, and use isotopes such as \u00b9\u00b9B and \u2077Li in neutron fits.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "See what Auto fit tried, kept or took back, or watch it work.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web"
+            ],
+            "link": false
+          },
+          {
+            "title": "Recover an unsaved project after the app closes unexpectedly.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop"
+            ],
+            "link": false
+          },
+          {
+            "title": "Pick atoms in a periodic table, and save patterns as CSV or a structure as CIF.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web"
+            ],
+            "link": false
           }
         ],
         "Fixed": [
           {
-            "title": "On Windows, the structure view draws bonds, axes and other cylinders again.",
-            "pull_request": 442,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "After a fit, a cell length the file writes in full is shown rounded by its uncertainty, like every other parameter.",
-            "pull_request": 442,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "A field shows one help pop-up at a time.",
-            "pull_request": 442,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Saving a project keeps a linked web series linked instead of copying it.",
-            "pull_request": 442,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "A web address whose file is missing gives a clear message.",
-            "pull_request": 442,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "A closed magnetic search no longer blocks the next one.",
-            "pull_request": 442,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "The load window refuses a DIFC of zero or less, as loading does.",
-            "pull_request": 442,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Closing a project while its scan view is shown no longer reports an error.",
-            "pull_request": 442,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "The evolution chart's filter says All experiments when there are no banks.",
-            "pull_request": 442,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "Stop keeps its small icon beside Auto fit.",
-            "pull_request": 442,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "GSAS instrument files with non-English characters load on Windows.",
-            "pull_request": 442,
-            "interfaces": [
-              "desktop",
-              "python",
-              "cli-python",
-              "cli-standalone"
-            ],
-            "link": false
-          },
-          {
-            "title": "Lesson 5.6 draws its measured versus calculated chart with EasyDiffraction's own view, so it needs no extra package.",
-            "pull_request": 442,
-            "interfaces": [
-              "python"
-            ],
-            "link": false
-          },
-          {
-            "title": "From folder with Copy ticked copies every file into the project.",
-            "pull_request": 442,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "The app no longer closes unexpectedly when a second project is opened while the first one is still loading.",
-            "pull_request": 442,
-            "interfaces": [
-              "desktop",
-              "web"
-            ],
-            "link": false
-          },
-          {
-            "title": "The assistant opens the Extra tab when it sets the peak cutoff.",
-            "pull_request": 442,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "Reports and exported CIF files name the release version, and saved reports stay current after an update.",
-            "pull_request": 442,
+            "title": "Archives with linked data open again, and saved fits keep their patterns and uncertainties.",
+            "pull_request": 536,
             "interfaces": [
               "desktop",
               "web",
@@ -632,16 +578,8 @@
             "link": false
           },
           {
-            "title": "With software drawing, the sidebar tables show current values after a fit.",
-            "pull_request": 442,
-            "interfaces": [
-              "desktop"
-            ],
-            "link": false
-          },
-          {
-            "title": "Reflection tables keep the h k l columns in view.",
-            "pull_request": 442,
+            "title": "Opening a project while another loads no longer closes the app.",
+            "pull_request": 536,
             "interfaces": [
               "desktop",
               "web"
@@ -649,16 +587,8 @@
             "link": false
           },
           {
-            "title": "Lesson pages offer Open in Google Colab again.",
-            "pull_request": 442,
-            "interfaces": [
-              "python"
-            ],
-            "link": false
-          },
-          {
-            "title": "Lessons 1.3, 2.5 and 3.1 match what the app shows, and lessons use fit and free throughout.",
-            "pull_request": 442,
+            "title": "Pawley, time-of-flight and scan fits are faster.",
+            "pull_request": 536,
             "interfaces": [
               "desktop",
               "web",
@@ -669,35 +599,106 @@
             "link": false
           },
           {
-            "title": "A project whose linked data folder was moved, renamed or deleted opens, names the folder and offers Locate folder.",
-            "pull_request": 442,
+            "title": "Stop keeps your earlier values, and Save protects changes made outside the app.",
+            "pull_request": 536,
             "interfaces": [
-              "desktop"
+              "desktop",
+              "web"
             ],
             "link": false
           },
           {
-            "title": "A project whose experiments have no measured data names them when it opens and on the Fit button, and each experiment can load its data file again.",
-            "pull_request": 442,
+            "title": "Tables fit narrow windows, and the window opens at its last size.",
+            "pull_request": 536,
             "interfaces": [
-              "desktop",
-              "web"
+              "desktop"
             ],
             "link": false
           }
         ],
         "Changed": [
           {
-            "title": "The web app downloads faster: its files are built for size.",
-            "pull_request": 442,
+            "title": "Auto fit chooses what to free when nothing is ticked, and marks values that cannot be true.",
+            "pull_request": 536,
             "interfaces": [
+              "desktop",
+              "web",
+              "python"
+            ],
+            "link": false
+          },
+          {
+            "title": "Combined replaces Auto and Fast descent and ladder; scans that used Fast descent and ladder can end at other values.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "Le Bail and joint fits are improved and can end at other values.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "Patterns can change: corrected X-ray values of some elements, Eu\u00b2\u207a for a magnetic Eu, and atoms given at an equivalent point.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "Data without usable uncertainties get counting errors, and masked points are left out.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "After loading or replacing data, choose Joint again.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
               "web"
             ],
             "link": false
           },
           {
-            "title": "Lessons 5.7, 5.8 and 5.10, which repeat another program's results, moved from the tutorials to the verification cases.",
-            "pull_request": 442,
+            "title": "Instrument files end in .edi. 26.20 cannot open projects saved with Combined or other new features.",
+            "pull_request": 536,
+            "interfaces": [
+              "desktop",
+              "web",
+              "python",
+              "cli-python",
+              "cli-standalone"
+            ],
+            "link": false
+          },
+          {
+            "title": "Import or export FullProf time-of-flight projects with extinction again.",
+            "pull_request": 536,
             "interfaces": [
               "desktop",
               "web",

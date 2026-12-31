@@ -7,36 +7,36 @@
   <Name>org.easydiffraction.app</Name>
   <DisplayName>EasyDiffraction</DisplayName>
   <Description>Calculate diffraction patterns and fit a structural model to your data.</Description>
-  <Version>26.20</Version>
-  <ReleaseDate>2026-12-17</ReleaseDate>
+  <Version>26.21</Version>
+  <ReleaseDate>2026-12-31</ReleaseDate>
   <Default>true</Default>
   <ForcedInstallation>true</ForcedInstallation>
   <RequiresAdminRights>false</RequiresAdminRights>
   <Replaces>org.easyscience.edi</Replaces>
   <SortingPriority>200</SortingPriority>
   <Script>installscript.qs</Script>
-  <UpdateFile CompressedSize="99353405" OS="Any" UncompressedSize="285213700" />
-  <ContentSha1>d7befcc90b01036e217617940fb8dbd50f504854</ContentSha1>
+  <UpdateFile CompressedSize="99833343" OS="Any" UncompressedSize="286190787" />
+  <ContentSha1>2832f36275b614104bf3a1e1065cbaca3c7edb14</ContentSha1>
   <DownloadableArchives>bin.7z,lib.7z,libexec.7z,share.7z,content.7z</DownloadableArchives>
-  <SHA1>15d568abb01be715d80921fa1d50647491ce5c2c</SHA1>
+  <SHA1>a4e40dc89880dfc98740565570c1eeb667c4c9f6</SHA1>
  </PackageUpdate>
  <PackageUpdate>
   <Name>org.easydiffraction.app.assistant</Name>
   <DisplayName>AI assistant: ChatGPT</DisplayName>
   <Description>Optional runtime for the ChatGPT assistant in EasyDiffraction.</Description>
-  <Version>26.19</Version>
-  <ReleaseDate>2026-12-15</ReleaseDate>
+  <Version>26.21</Version>
+  <ReleaseDate>2026-12-31</ReleaseDate>
   <Dependencies>org.easydiffraction.app</Dependencies>
   <Default>false</Default>
   <RequiresAdminRights>false</RequiresAdminRights>
   <Replaces>org.easyscience.edi.assistant</Replaces>
   <SortingPriority>100</SortingPriority>
   <Script>assistantscript.qs</Script>
-  <UpdateFile CompressedSize="121594459" OS="Any" UncompressedSize="524037931" />
-  <ContentSha1>ddab1c6fae05b28371329e19dca97a0e7f0617f5</ContentSha1>
+  <UpdateFile CompressedSize="121519053" OS="Any" UncompressedSize="524037931" />
+  <ContentSha1>3a7e4de86f8e8fa4a30378a33f83f71d86ece64d</ContentSha1>
   <DownloadableArchives>libexec.7z,content.7z</DownloadableArchives>
   <UserInterfaces>AssistantForm.ui,ProgressForm.ui,DoneForm.ui</UserInterfaces>
-  <SHA1>af08f3a928aeab245a0c51eee821ab7c8c7906be</SHA1>
+  <SHA1>834e7050223be09e0790446fce86008e650c500f</SHA1>
  </PackageUpdate>
  <PackageUpdate>
   <Name>org.easydiffraction.app.claude</Name>
@@ -72,18 +72,18 @@
   <Name>org.easydiffraction.app.maintenancetool</Name>
   <DisplayName>Maintenance tool</DisplayName>
   <Description>Updates and removes EasyDiffraction.</Description>
-  <Version>26.19</Version>
-  <ReleaseDate>2026-12-15</ReleaseDate>
+  <Version>26.21</Version>
+  <ReleaseDate>2026-12-31</ReleaseDate>
   <Virtual>true</Virtual>
   <ForcedInstallation>true</ForcedInstallation>
   <RequiresAdminRights>false</RequiresAdminRights>
   <Replaces>org.easyscience.edi.maintenancetool</Replaces>
   <SortingPriority>150</SortingPriority>
   <Script>maintenancescript.qs</Script>
-  <UpdateFile CompressedSize="13139923" OS="Any" UncompressedSize="38946528" />
-  <ContentSha1>2c71277f5985dc677e7e83e4d0b8aa20713bd8ab</ContentSha1>
+  <UpdateFile CompressedSize="13139924" OS="Any" UncompressedSize="38946528" />
+  <ContentSha1>0413d54599afc3199837b36ba0c0a995f8c6d334</ContentSha1>
   <DownloadableArchives>maintenancetool.7z</DownloadableArchives>
-  <SHA1>43465f7b49c61e6075444e96dd88369851562a9e</SHA1>
+  <SHA1>89784a4dde76c54f976bad6435e0286698ce2adb</SHA1>
  </PackageUpdate>
  <PackageUpdate>
   <Name>org.easydiffraction.app.voice</Name>
