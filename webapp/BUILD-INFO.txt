@@ -1,5 +1,5 @@
 EasyDiffraction web app
-edi: v26.20-3-g9179b5276
+edi: v26.21-1-g665467f0d
 Qt: 6.11.2 (wasm_multithread); Emscripten: 4.0.7
 Size optimization: 1
-multithread (multithread-3d08e10f7c85/): crysta 31831bc06682a7f410a50f479d684c56df6621b9; edi_app.wasm 104684208 bytes (33591284 gzip -9)
+multithread (multithread-54ca6d13ea5a/): crysta 31831bc06682a7f410a50f479d684c56df6621b9; edi_app.wasm 104684239 bytes (33589454 gzip -9)
